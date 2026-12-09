@@ -1,0 +1,185 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anatomia · Интерактивный атлас</title>
+<style>
+:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#203a37;background:#f6f5ef;--ink:#183f39;--muted:#536b64;--line:#d4dbd1}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button,select,input{border:1px solid var(--line);border-radius:7px;padding:.58em .83em;color:inherit;background:#fff}button,select{cursor:pointer}button:hover{background:#e9efe7}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd7839}button:disabled{opacity:.5;cursor:default}header{background:var(--ink);color:white;display:flex;align-items:center;gap:24px;padding:15px 3.2vw;flex-wrap:wrap}header strong{font:30px Georgia,serif;letter-spacing:-1px}header small{color:#cbdbd4}nav{margin-left:auto;display:flex;gap:5px}nav button{color:white;background:transparent;border-color:transparent}nav button.on{background:#f4f3e9;color:var(--ink)}nav button:hover{color:var(--ink)}main{max-width:1740px;margin:auto;padding:20px 2.5vw}.layout{display:grid;grid-template-columns:minmax(188px,.85fr) minmax(280px,2.8fr) minmax(230px,1fr);gap:15px;align-items:start}.panel{background:#fdfdf8;border:1px solid var(--line);border-radius:12px;padding:16px}h1,h2,h3,p{margin:0 0 12px}h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.025em}h1{font-size:32px}h2{font-size:25px}h3{font-size:15px}.small,small{font-size:13px;color:var(--muted);line-height:1.5}.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.stack>*{display:block;width:100%;margin:7px 0}label{font-size:13px;font-weight:600;display:block}label select{display:block;margin-top:4px;width:100%}#list{max-height:47vh;overflow:auto;margin-top:10px}#list button{width:100%;border:0;text-align:left;margin:1px 0;background:transparent;line-height:1.35;padding:9px}#list button.chosen{background:#dae9dd;color:#173b32}#list button:hover{background:#e9eee5}#list small{display:block}#stage{position:relative;height:clamp(410px,67vh,820px);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at 45% 39%,#f7f2e3,#e3e4d8 78%)}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#caption,#stageMsg{position:absolute;left:14px;top:12px;max-width:90%;background:#fffffff0;border-radius:6px;padding:5px 8px;font-size:13px;pointer-events:none}#stageMsg{top:auto;bottom:12px}#stageMsg:empty{display:none}.tools{margin-top:9px;display:flex;gap:5px;flex-wrap:wrap}.terms{display:grid;grid-template-columns:30px 1fr;gap:7px;margin:14px 0}.terms dt{color:var(--muted);font-size:12px}.terms dd{margin:0}.primary{background:var(--ink);color:white}.primary:hover{background:#2e584e}a{color:#246d5e}hr{border:0;border-top:1px solid var(--line);margin:14px 0}#choice button{width:100%;margin:4px 0;text-align:left}#review{max-height:40vh;overflow:auto}#layers label{font-weight:400;margin:5px 0}.top{display:flex;align-items:baseline;gap:15px;flex-wrap:wrap;margin:0 0 8px}.hint{font-size:13px;color:var(--muted);margin-top:8px}details{margin:12px 0}summary{cursor:pointer}dialog{border:1px solid var(--line);border-radius:14px;width:min(540px,90vw);padding:24px;color:var(--ink)}dialog::backdrop{background:#183f3955}.active{background:#dfebe1}.sidehint{display:block;color:#547267;font-size:13px;margin:6px 0}.nowrap{white-space:nowrap}[hidden]{display:none!important}#feedback{font-weight:600;margin-top:10px}header small{color:#ceded7}button:focus-visible{outline-offset:2px}
+.layout.testing{grid-template-columns:minmax(280px,2.5fr) minmax(230px,1fr)}.testing #card{grid-column:auto}@media(max-width:1000px){.layout{grid-template-columns:190px minmax(0,1fr)}#card{grid-column:1/-1}#stage{height:58vh}}@media(max-width:650px){header{gap:8px;padding:12px}header small{display:none}nav{gap:0}nav button{font-size:13px;padding:6px}.layout{display:flex;flex-direction:column}.layout>*{width:100%}#center{order:0}#card{order:1}#sidebar{order:2}main{padding:12px}#stage{height:48vh;min-height:300px}.top h1{font-size:25px}#list{max-height:35vh}.panel{padding:12px}}
+</style>
+<header><strong>Anatomia</strong><small>Атлас анатомии человека</small><nav><button id="study" class="on">Обучение</button><button id="exam">Экзамен</button><button id="about">Источники</button></nav></header>
+<main><div class="top"><h1 id="title">Нижняя конечность</h1><span class="small" id="coverage"></span></div>
+<div class="layout"><aside class="panel" id="sidebar"><h2>Каталог</h2><div class="stack">
+<label>Раздел<select id="region"></select></label><label>Сторона<select id="side"><option value="r">Правая и непарные</option><option value="l">Левая и непарные</option><option value="all">Обе стороны</option></select></label>
+<label>Названия<select id="lang"><option value="la">Латынь</option><option value="ro">Română</option><option value="ru">Русский</option><option value="en">English</option></select></label>
+<input id="search" placeholder="Название или FMA ID" aria-label="Поиск структур"></div><div id="list"></div><details open><summary>Слои</summary><div id="layers"></div></details></aside>
+<section id="center"><div id="stage"><canvas aria-label="Интерактивная модель. Поворот стрелками, масштаб клавишами плюс и минус" tabindex="0"></canvas><span id="caption"></span><span id="stageMsg" role="status"></span></div>
+<div class="tools"><button id="zoomIn" aria-label="Приблизить">＋</button><button id="zoomOut" aria-label="Отдалить">−</button><button id="home">Общий вид</button><button id="focus">Приблизить объект</button><button id="isolate">Изолировать</button><button id="reset">Показать все</button></div>
+<label id="opacityControl" class="row small" style="margin-top:10px">Видимость окружающих структур <input id="opacity" type="range" min="15" max="100" value="100" aria-label="Видимость окружающих структур"></label><p class="hint">Потяни для вращения · Колесо для масштаба · Нажми на структуру для выбора</p></section>
+<aside class="panel" id="card"><div id="info"></div><div id="quiz" hidden></div></aside></div></main>
+<dialog id="sources"><h2>Источники атласа</h2><p>BodyParts3D, © The Database Center for Life Science, CC Attribution 4.0 International. Набор 4.0, IS-A, вариант с уменьшенным числом полигонов. Исходная геометрия переведена в двоичный формат для браузера. Положение объектов сохранено в миллиметрах.</p><p><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html" target="_blank" rel="noopener">Исходные данные</a> · <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" target="_blank" rel="noopener">Лицензия</a> · <a href="https://doi.org/10.1093/nar/gkn613" target="_blank" rel="noopener">Публикация</a></p><p>OpenStax, Anatomy and Physiology 2e. В учебных карточках приведены ссылки на главы для проверки анатомических отношений. Названия на четырёх языках служат для тренировки. Экспертная рецензия переводов и мелких ориентиров пока отсутствует.</p><p>Выделение в практическом экзамене охватывает весь именованный сегмент. Неописанные ориентиры внутри сегмента не размечены.</p><button id="closeSources">Закрыть</button></dialog>
+<script>
+"use strict";
+const rawCatalog=__CATALOG__;
+const bundled=__BUNDLED__;
+const $=id=>document.getElementById(id);
+const chapters={lower:'8-4-bones-of-the-lower-limb',upper:'8-2-bones-of-the-upper-limb',girdle:'8-1-the-pectoral-girdle',legmus:'11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs',armmus:'11-5-muscles-of-the-pectoral-girdle-and-upper-limbs',sternum:'7-4-the-thoracic-cage',air:'22-1-organs-and-structures-of-the-respiratory-system',vessel:'20-5-circulatory-pathways',spleen:'21-1-anatomy-of-the-lymphatic-and-immune-systems',stomach:'23-4-the-stomach',kidney:'25-3-gross-anatomy-of-the-kidney',urine:'25-2-gross-anatomy-of-urine-transport'};
+const areas={leg:'Нижняя конечность',arm:'Верхняя конечность',thorax:'Грудная клетка и шея',abdomen:'Живот и таз',all:'Учебная подборка',skeleton:'Обзор скелета',archive:'Полный каталог BodyParts3D'};
+const layerNames={bone:'Кости',muscle:'Мышцы',tendon:'Сухожилия',cartilage:'Хрящи',organ:'Органы',vessel:'Сосуды',original:'Исходный сегмент'};
+const colors={bone:[.83,.77,.63],muscle:[.72,.32,.28],tendon:[.83,.76,.55],organ:[.71,.42,.46],vessel:[.69,.30,.32],cartilage:[.4,.65,.67],original:[.71,.68,.58]};
+const entries=rawCatalog.map(([id,fma,original,hash,region,layer,la,ro,ru,en,source,note])=>({id,fma,original,hash,region,layer:layer||'original',la,ro,ru,en:en||original,source,note,side:/\bright\b/i.test(original)?'r':/\bleft\b/i.test(original)?'l':''}));
+const index=new Map(entries.map(e=>[e.id,e])), learned=entries.filter(e=>e.region);
+const sideLabel=e=>({r:'Правая сторона',l:'Левая сторона','':'Сторона не указана'}[e.side]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ');
+const areasSelect=$('region');for(const [k,v] of Object.entries(areas))if(!['archive','skeleton'].includes(k)||entries.length>learned.length)areasSelect.add(new Option(v,k));
+let area='leg',sel=learned.find(e=>e.la==='Femur'&&e.side==='r'),solo=false,archiveSelection=null,examState=null,seq=0;
+const pinned=new Set();
+let activeLayers=new Set(Object.keys(layerNames)),visible=[],language='la',viewScale=1,yaw=.10,pitch=.04,origin=[0,0,0],extent=500;
+const geo=new Map(), pending=new Map(), callbacks=new Map();
+window.receiveMesh=(id,s)=>{const resolve=callbacks.get(id);if(resolve)resolve(s)};
+async function fetchMesh(id){
+  if(bundled[id])return bundled[id];
+  return new Promise((resolve,reject)=>{const el=document.createElement('script');callbacks.set(id,resolve);el.src='models/'+id+'.js';el.onerror=()=>{callbacks.delete(id);el.remove();reject(Error('Файл модели отсутствует в папке models'))};el.onload=()=>{callbacks.delete(id);el.remove()};document.head.append(el)});
+}
+async function decode(id){
+  const packed=Uint8Array.from(atob(await fetchMesh(id)),c=>c.charCodeAt(0));
+  const bytes=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const [nv,ni]=new Uint32Array(bytes,0,2),verts=new Float32Array(bytes,8,nv*3),faces=new Uint32Array(bytes,8+nv*12,ni);
+  const normals=new Float32Array(nv*3),lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+  for(let i=0;i<verts.length;i++){const j=i%3;lo[j]=Math.min(lo[j],verts[i]);hi[j]=Math.max(hi[j],verts[i])}
+  for(let i=0;i<ni;i+=3){const a=faces[i]*3,b=faces[i+1]*3,c=faces[i+2]*3;
+    const u=[verts[b]-verts[a],verts[b+1]-verts[a+1],verts[b+2]-verts[a+2]],v=[verts[c]-verts[a],verts[c+1]-verts[a+1],verts[c+2]-verts[a+2]];
+    const n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];
+    for(const t of [a,b,c])for(let k=0;k<3;k++)normals[t+k]+=n[k];
+  }
+  // Pick a real anterior surface vertex for the whole-segment pointer.
+  // No landmark is assigned. Store its index in this mesh, in native coordinates.
+  let anchor=0,best=Infinity;
+  for(let i=0;i<nv;i++){const c=[0,1,2].map(k=>(verts[i*3+k]-lo[k])/(hi[k]-lo[k]||1));const cost=(c[0]-.5)**2+(c[2]-.5)**2+.32*c[1];if(cost<best){best=cost;anchor=i}}
+  const flat=new Float32Array(ni*6+6);flat.set(verts.subarray(anchor*3,anchor*3+3),ni*6);
+  for(let i=0;i<ni;i++){const a=faces[i]*3,d=Math.hypot(normals[a],normals[a+1],normals[a+2])||1;for(let k=0;k<3;k++){flat[i*6+k]=verts[a+k];flat[i*6+k+3]=normals[a+k]/d}}
+  let buffer=null;if(gl){buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,flat,gl.STATIC_DRAW)}
+  geo.set(id,{buffer,lo,hi,count:ni});return geo.get(id)
+}
+function loadMesh(id){if(geo.has(id))return Promise.resolve(geo.get(id));if(!pending.has(id))pending.set(id,decode(id).finally(()=>pending.delete(id)));return pending.get(id)}
+const canvas=document.querySelector('canvas');const gl=canvas.getContext('webgl',{antialias:true,alpha:true,preserveDrawingBuffer:true});
+let prog,attr={},uni={};
+function shader(type,source){const s=gl.createShader(type);gl.shaderSource(s,source);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
+if(gl){
+  prog=gl.createProgram();
+  gl.attachShader(prog,shader(gl.VERTEX_SHADER,'attribute vec3 pos,normal; uniform vec3 origin; uniform vec4 rot; uniform vec3 scale; uniform bool marker; varying vec3 n; vec3 turn(vec3 v){float x=v.x*rot.x-v.y*rot.y;float y=v.x*rot.y+v.y*rot.x;return vec3(x,v.z*rot.z-y*rot.w,y*rot.z+v.z*rot.w);}void main(){gl_Position=vec4(turn(pos-origin)*scale,1.0);if(marker){gl_Position.z-=0.00002;gl_PointSize=16.0;}n=turn(normal);}'));
+  gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,'precision mediump float;uniform vec3 color;uniform float alpha;uniform bool pick,marker;varying vec3 n;void main(){if(marker){float r=length(gl_PointCoord-vec2(.5));if(r>.5)discard;gl_FragColor=vec4(r>.32?vec3(1.):vec3(.64,.22,.10),1.);return;}vec3 N=normalize(n);float d=abs(dot(N,normalize(vec3(-0.35,0.5,-0.82))));gl_FragColor=vec4(pick?color:color*(0.50+0.50*d),alpha);}'));
+  gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error('WebGL program');gl.useProgram(prog);
+  for(const k of ['pos','normal']){attr[k]=gl.getAttribLocation(prog,k);gl.enableVertexAttribArray(attr[k])}
+  for(const k of ['origin','rot','scale','color','pick','marker','alpha'])uni[k]=gl.getUniformLocation(prog,k);
+  gl.enable(gl.DEPTH_TEST);gl.disable(gl.DITHER);
+}
+function fit(which=visible){const loaded=which.map(e=>geo.get(e.id)).filter(Boolean);if(!loaded.length)return;
+ const low=[0,1,2].map(k=>Math.min(...loaded.map(g=>g.lo[k]))),high=[0,1,2].map(k=>Math.max(...loaded.map(g=>g.hi[k])));
+ origin=low.map((x,k)=>(x+high[k])/2);extent=Math.max(1,Math.hypot(...low.map((x,k)=>high[k]-x))*.54);viewScale=1;draw()}
+function draw(picking=false){if(!gl)return;const ratio=Math.min(devicePixelRatio||1,2),w=Math.max(1,Math.round(canvas.clientWidth*ratio)),h=Math.max(1,Math.round(canvas.clientHeight*ratio));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+ gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniform3fv(uni.origin,origin);gl.uniform4f(uni.rot,Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch));
+ const s=viewScale/extent;gl.uniform3f(uni.scale,s*Math.min(1,h/w),s*Math.min(1,w/h),1/4000);gl.uniform1i(uni.pick,picking?1:0);
+ gl.uniform1i(uni.marker,0);const opacity=Number($('opacity').value)/100;
+  const transparent=!picking&&!examState&&opacity<1;
+  const order=visible.map((e,i)=>({e,i}));if(transparent){const depth=e=>{const g=geo.get(e.id);return g?((g.lo[0]+g.hi[0])*Math.sin(yaw)+(g.lo[1]+g.hi[1])*Math.cos(yaw))*Math.cos(pitch)+(g.lo[2]+g.hi[2])*Math.sin(pitch):0};order.sort((a,b)=>Number(b.e.id===sel?.id)-Number(a.e.id===sel?.id)||depth(b.e)-depth(a.e));gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}
+  order.forEach(({e,i})=>{const g=geo.get(e.id);if(!g)return;const code=i+1;
+ const chosen=examState?.current?examState.type!=='find'&&examState.current.id===e.id:sel?.id===e.id;
+ const translucent=transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,translucent?opacity:1);
+  gl.uniform3fv(uni.color,picking?[(code&255)/255,(code>>8)/255,0]:chosen?[.21,.58,.48]:colors[e.layer]);
+ gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);gl.drawArrays(gl.TRIANGLES,0,g.count)});gl.depthMask(true);gl.disable(gl.BLEND);
+ const target=examState?.type==='visual'?examState.current:null;
+ if(target&&!picking&&visible.includes(target)&&geo.has(target.id)){const g=geo.get(target.id);gl.uniform1i(uni.marker,1);gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);gl.drawArrays(gl.POINTS,g.count,1);gl.uniform1i(uni.marker,0)} }
+function hit(x,y){if(!gl)return;draw(true);const b=canvas.getBoundingClientRect(),p=new Uint8Array(4);gl.readPixels(Math.floor((x-b.left)*canvas.width/b.width),canvas.height-1-Math.floor((y-b.top)*canvas.height/b.height),1,1,gl.RGBA,gl.UNSIGNED_BYTE,p);draw();return visible[(p[0]+256*p[1])-1]}
+let drag=null;canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,ox:e.clientX,oy:e.clientY,moved:false};canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved||=Math.hypot(e.clientX-drag.ox,e.clientY-drag.oy)>4;if(drag.moved){yaw+=dx*.009;pitch=Math.max(-1.5,Math.min(1.5,pitch+dy*.009));draw()}drag.x=e.clientX;drag.y=e.clientY};
+canvas.onpointercancel=()=>drag=null;canvas.onpointerup=e=>{if(drag&&!drag.moved){const obj=hit(e.clientX,e.clientY);if(obj&&!examState)choose(obj,false);if(obj&&examState?.current){if(examState.type==='find')check(obj[examState.lang]);else if(obj.id===examState.current.id&&$('answerOpen'))$('answerOpen').click()}}drag=null};
+function zoom(f){viewScale=Math.min(12,Math.max(.16,viewScale*f));draw()}canvas.onwheel=e=>{e.preventDefault();zoom(e.deltaY<0?1.13:.885)};canvas.addEventListener('wheel',()=>{},{passive:true});
+canvas.onkeydown=e=>{const k=e.key;if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','=','-'].includes(k))return;e.preventDefault();if(k==='ArrowLeft')yaw-=.15;if(k==='ArrowRight')yaw+=.15;if(k==='ArrowUp')pitch+=.1;if(k==='ArrowDown')pitch-=.1;if(k==='+'||k==='=')zoom(1.15);if(k==='-')zoom(.87);draw()};
+new ResizeObserver(()=>draw()).observe(canvas);
+function isSkeletal(e){return e.layer==='bone'||(/\b(vertebra|rib|phalanx|femur|tibia|fibula|patella|talus|calcaneus|scapula|radius|ulna|clavicle|humerus|sacrum|coccyx|mandible|bone|ethmoid|maxilla|vomer|atlas|axis)\b/i.test(e.original)&&!/(muscle|artery|vein|nerve|ligament|disk|process of|surface of|cartilage|head of|tendon)/i.test(e.original))}
+function regionEntries(){if(area==='skeleton')return entries.filter(isSkeletal).filter(e=>$('side').value==='all'||!e.side||e.side===$('side').value);if(area==='archive')return entries;return learned.filter(e=>(area==='all'||e.region===area)&&($('side').value==='all'||!e.side||e.side===$('side').value))}
+function active(){return regionEntries().filter(e=>activeLayers.has(e.layer))}
+function displayName(e){return e[language]||e.original}
+function list(){const q=norm($('search').value);const data=active().filter(e=>!q||[e.id,e.fma,e.original,e.la,e.ro,e.ru,e.en].filter(Boolean).some(x=>norm(x).includes(q)));const node=$('list');node.replaceChildren();
+ for(const e of data.slice(0,area==='archive'?100:data.length)){const b=document.createElement('button');b.classList.toggle('chosen',sel?.id===e.id);b.textContent=displayName(e);const sm=document.createElement('small');sm.textContent=area==='archive'?e.id+' · '+e.original:sideLabel(e);b.append(sm);b.onclick=()=>choose(e,area==='archive'||solo);node.append(b)}
+ if(!data.length)node.textContent='Совпадений нет';if(area==='archive'&&data.length>100)node.append('Первые 100 результатов. Уточни поиск.')}
+function showCard(){const e=sel,d=$('info');if(!e){d.textContent='Выбери структуру в каталоге.';return}
+ const name=displayName(e);d.innerHTML='<small>'+esc(e.region?areas[e.region]:'Каталог источника')+'</small><h2>'+esc(name)+'</h2><span class="sidehint">'+esc(sideLabel(e))+'</span>'+
+ (e.region?'<dl class="terms">'+['la','ro','en','ru'].map(k=>'<dt>'+k.toUpperCase()+'</dt><dd>'+esc(e[k])+'</dd>').join('')+'</dl><p>'+esc(e.note)+'</p>':'<p>Оригинальное название из набора BodyParts3D. Для этой записи пока нет учебной карточки.</p>')+
+ '<hr><b>'+esc(e.fma)+'</b> · '+esc(e.id)+'<p class="small">'+esc(e.original)+'</p><details><summary>Происхождение данных</summary><p class="small">BodyParts3D 4.0 IS-A · '+esc(e.id)+'.obj. Исходные координаты. SHA-256 файла OBJ</p><small style="overflow-wrap:anywhere">'+e.hash+'</small><p><a target="_blank" rel="noopener" href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html">Реестр DBCLS</a></p></details>'+
+ (e.source?'<p><a target="_blank" rel="noopener" href="https://openstax.org/books/anatomy-and-physiology-2e/pages/'+chapters[e.source]+'">Анатомическое описание · OpenStax ↗</a></p>':'');
+ if(area==='archive'){const b=document.createElement('button');b.textContent=pinned.has(e.id)?'Открепить из сцены':'Закрепить в сцене';b.onclick=pinObject;d.append(b);
+ if(pinned.size){const clear=document.createElement('button');clear.textContent='Снять закрепления ('+pinned.size+')';clear.onclick=()=>{pinned.clear();showCard();refresh(true)};d.append(clear)}}
+}
+function pinObject(){
+ if(!sel)return;if(pinned.has(sel.id))pinned.delete(sel.id);else pinned.add(sel.id);showCard();refresh(true)
+}
+function choose(e,refit){sel=e;if(area==='archive')archiveSelection=e;list();showCard();refresh(refit)}
+async function refresh(refit=true){const ticket=++seq;let group=area==='archive'?[...new Set([...pinned,archiveSelection?.id].filter(Boolean))].map(id=>index.get(id)).filter(e=>activeLayers.has(e.layer)):active();if(solo&&sel)group=group.filter(e=>e.id===sel.id);
+ visible=group;$('caption').textContent=examState?'Практикум':area==='archive'?'BodyParts3D · оригинал':'BodyParts3D · 4.0';
+ if(!gl){$('stageMsg').textContent='Для 3D включи аппаратное ускорение в браузере.';return}
+ $('stageMsg').textContent=group.some(e=>!geo.has(e.id))?'Открываю модели…':'';const results=await Promise.allSettled(group.map(e=>loadMesh(e.id)));if(ticket!==seq)return;
+ const failed=results.filter(r=>r.status==='rejected').length;$('stageMsg').textContent=failed?'Не открыто моделей: '+failed+'. Используй актуальный браузер и распакованную папку.':!group.length?'Выбери слой или структуру.':'';
+ if(geo.size>300){const keep=new Set(visible.map(e=>e.id));for(const [id,g] of geo){if(geo.size<=300)break;if(!bundled[id]&&!keep.has(id)){gl.deleteBuffer(g.buffer);geo.delete(id)}}}
+ if(refit)fit();draw()}
+function setup(){const group=regionEntries();if(!sel||!group.includes(sel)||!activeLayers.has(sel.layer))sel=group.find(e=>activeLayers.has(e.layer))||null;
+ if(area==='archive'){archiveSelection=sel}const layers=$('layers');layers.replaceChildren();
+ for(const k of new Set(group.map(e=>e.layer))){const label=document.createElement('label'),box=document.createElement('input');box.type='checkbox';box.checked=activeLayers.has(k);box.onchange=()=>{box.checked?activeLayers.add(k):activeLayers.delete(k);solo=false;setup()};label.append(box,' '+layerNames[k]);layers.append(label)}
+ $('side').disabled=area==='archive';$('title').textContent=areas[area];$('coverage').textContent=new Intl.NumberFormat('ru').format(group.length)+' '+({one:'объект',few:'объекта',many:'объектов',other:'объекта'}[new Intl.PluralRules('ru').select(group.length)]);list();showCard();refresh()}
+function reset(){solo=false;activeLayers=new Set(Object.keys(layerNames));setup()}
+$('region').onchange=()=>{area=areasSelect.value;if(area==='skeleton')$('side').value='all';sel=null;solo=false;$('search').value='';reset()};$('side').onchange=()=>{solo=false;setup()};$('lang').onchange=()=>{language=$('lang').value;list();showCard()};$('search').oninput=list;
+$('opacity').oninput=()=>draw();$('zoomIn').onclick=()=>zoom(1.2);$('zoomOut').onclick=()=>zoom(1/1.2);$('home').onclick=()=>{yaw=.1;pitch=.04;fit()};$('focus').onclick=()=>{if(sel)fit([sel])};$('isolate').onclick=()=>{if(sel){solo=true;refresh()}};$('reset').onclick=reset;
+$('about').onclick=()=>$('sources').showModal();$('closeSources').onclick=()=>$('sources').close();
+/* EXAM */
+let history=[];
+try{history=JSON.parse(localStorage.getItem('anatomia-history-v1')||'[]');if(!Array.isArray(history))history=[]}catch{history=[]}
+function shuffle(items){const result=items.slice();for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result}
+const languages={la:'Латынь',ro:'Румынский',ru:'Русский',en:'Английский'};
+function options(map,selected){return Object.entries(map).map(([k,v])=>'<option value="'+k+'" '+(k===selected?'selected':'')+'>'+esc(v)+'</option>').join('')}
+function switchMode(exam){
+ examState=exam?{}:null;$('exam').classList.toggle('on',exam);$('study').classList.toggle('on',!exam);
+ $('opacityControl').hidden=exam;$('sidebar').hidden=exam;$('info').hidden=exam;$('quiz').hidden=!exam;$('focus').hidden=exam;$('isolate').hidden=exam;$('reset').hidden=exam;
+ $('sources').open&&$('sources').close();$('about').disabled=exam;
+ document.querySelector('.layout').classList.toggle('testing',exam);
+ if(exam){$('title').textContent='Практикум';$('coverage').textContent='';solo=false;examConfig()}else{area=areasSelect.value;sel=null;solo=false;setup()}
+}
+$('study').onclick=()=>switchMode(false);$('exam').onclick=()=>{if(!examState)switchMode(true)};
+function examConfig(){examState={};visible=[];draw();$('caption').textContent='Подготовка к экзамену';$('stageMsg').textContent='Выбери тему и начни экзамен.';
+ $('quiz').innerHTML='<h2>Настроить экзамен</h2><div class="stack"><label>Раздел<select id="qArea">'+options({all:'Вся подборка',leg:areas.leg,arm:areas.arm,thorax:areas.thorax,abdomen:areas.abdomen,sternum:'Части грудины'},['archive','skeleton'].includes(area)?'all':area)+'</select></label><label>Задание<select id="qType"><option value="visual">Назвать выделенную структуру</option><option value="find">Найти структуру на модели</option><option value="translate">Перевести термин</option></select></label><label>Язык ответа<select id="qLang">'+options(languages,language)+'</select></label><label>Ответ<select id="qFormat"><option value="choice">Выбор из вариантов</option><option value="text">Ввести самостоятельно</option></select></label><label>Число вопросов<select id="qCount"><option>5</option><option>10</option><option>20</option></select></label><button class="primary" id="qStart">Начать экзамен</button></div>'+
+ (history.length?'<hr><h3>Последние результаты</h3>'+history.slice(-3).reverse().map(h=>'<p class="small">'+esc(h.date)+' · '+Number(h.score)+' / '+Number(h.total)+'</p>').join(''):'');
+ $('qType').onchange=()=>{$('qFormat').parentElement.hidden=$('qType').value==='find'};
+ $('qStart').onclick=()=>{const a=$('qArea').value,lang=$('qLang').value,type=$('qType').value;
+ const list=shuffle(learned.filter(e=>a==='all'||e.region===a||(a==='sternum'&&e.source==='sternum')));const unique=[...new Map(list.map(e=>[e[lang],e])).values()];
+ const questions=shuffle(unique).slice(0,Number($('qCount').value));examState={questions,lang,type,format:$('qFormat').value,results:[],pos:0,current:null};ask()}
+}
+function ask(){const ex=examState,e=ex.questions[ex.pos];ex.current=e;ex.answered=false;
+ $('coverage').textContent='Вопрос '+(ex.pos+1)+' из '+ex.questions.length;
+ $('stageMsg').textContent='';$('caption').textContent=ex.type==='visual'?'Выделено зелёным':ex.type==='find'?'Выбери объект на модели':'Перевод термина';
+ ++seq;visible=ex.type!=='translate'?learned.filter(p=>p.region===e.region&&(!p.side||p.side===(e.side||'r'))):[];
+ const token=seq;if(ex.type!=='translate'){Promise.all(visible.map(p=>loadMesh(p.id))).then(()=>{if(token!==seq)return;yaw=.1;pitch=.04;fit(visible);draw()}).catch(()=>{if(token===seq){$('stageMsg').textContent='Модель не загрузилась. Вернись в обучение или выбери перевод.'}})}else draw();
+ const prompt=ex.type==='translate'?e[ex.lang==='ru'?'la':'ru']:ex.type==='find'?e[ex.lang]:'Какая структура выделена?';
+ $('quiz').innerHTML='<small>'+languages[ex.lang]+' · '+(ex.type==='translate'?'Перевод':'Определение структуры')+'</small><h2>'+esc(prompt)+'</h2>'+
+ (ex.type==='visual'?'<p class="small">Назови выделенную часть. Нажми на точку или на кнопку «Ответить». Сторону тела добавлять не нужно.</p><button id="showTarget">Рассмотреть отдельно</button>':'')+
+ '<div id="choice"></div><p id="feedback" role="status"></p><button class="primary" hidden id="nextQ">Дальше</button>';
+ if($('showTarget'))$('showTarget').onclick=()=>{++seq;visible=[e];loadMesh(e.id).then(()=>{if(examState===ex&&ex.current===e)fit([e])})};
+ if(ex.type==='find'){$('choice').textContent='Поверни модель и нажми на названную структуру.';return}
+ if(ex.type==='visual'){const open=document.createElement('button');open.id='answerOpen';open.className='primary';open.textContent='Ответить';$('choice').before(open);$('choice').hidden=true;open.onclick=()=>{$('choice').hidden=false;open.hidden=true;$('choice').scrollIntoView({block:'nearest'})} }
+ if(ex.format==='text'){const form=document.createElement('form');form.innerHTML='<label>Твой ответ<input id="qAnswer" style="width:100%" autocomplete="off" required></label><button>Проверить</button>';form.onsubmit=evt=>{evt.preventDefault();if($('qAnswer').value.trim())check($('qAnswer').value)};$('choice').append(form)}
+ else{const others=shuffle(learned.filter(p=>p[ex.lang]!==e[ex.lang]));others.sort((a,b)=>Number(b.layer===e.layer)-Number(a.layer===e.layer));
+ const alternatives=[...new Set(others.map(p=>p[ex.lang]))].slice(0,3);
+ for(const name of shuffle([e[ex.lang],...alternatives])){const b=document.createElement('button');b.textContent=name;b.onclick=()=>check(name);$('choice').append(b)}}
+}
+function check(answer){const ex=examState;if(!ex||ex.answered)return;ex.answered=true;const correct=ex.current[ex.lang],ok=norm(answer)===norm(correct);
+ ex.results.push({id:ex.current.id,answer,correct,ok});$('feedback').textContent=ok?'Верно.':'Правильный ответ — '+correct+'.';
+ $('choice').querySelectorAll('button,input').forEach(el=>el.disabled=true);$('nextQ').hidden=false;$('nextQ').textContent=ex.pos+1===ex.questions.length?'Результат':'Дальше';
+ $('nextQ').onclick=()=>{if(++ex.pos<ex.questions.length)ask();else finish()}}
+function finish(){const ex=examState;ex.current=null;const score=ex.results.filter(r=>r.ok).length,wrong=ex.results.filter(r=>!r.ok);
+ history.push({date:new Date().toLocaleDateString('ru'),score,total:ex.results.length});history=history.slice(-100);try{localStorage.setItem('anatomia-history-v1',JSON.stringify(history))}catch{}
+ ++seq;visible=[];draw();$('stageMsg').textContent='Экзамен завершён';$('coverage').textContent='';
+ $('quiz').innerHTML='<h2>Результат</h2><h1>'+score+' / '+ex.results.length+'</h1><div id="review">'+wrong.map(r=>'<p>'+esc(r.correct)+'<br><small>Твой ответ: '+esc(r.answer)+'</small></p>').join('')+'</div><div class="stack">'+(wrong.length?'<button id="repeat">Повторить ошибки</button>':'')+'<button id="again">Новый экзамен</button></div>';
+ if(wrong.length)$('repeat').onclick=()=>{ex.questions=wrong.map(r=>index.get(r.id));ex.pos=0;ex.results=[];ask()};$('again').onclick=examConfig}
+
+if(entries.length>learned.length){area='skeleton';areasSelect.value=area;$('side').value='all'}
+setup();
+</script></html>

@@ -1,0 +1,147 @@
+knee_0|Tibia|Tibie|Большеберцовая кость
+knee_1|Fibula|Fibulă|Малоберцовая кость
+knee_2|Patella|Patelă|Надколенник
+knee_3|Femur|Femur|Бедренная кость
+knee_4|Cartilago articularis|Cartilaj articular|Суставной хрящ дистального отдела бедренной кости
+knee_5|Fossa intercondylaris|Fosă intercondiliană|Межмыщелковая ямка
+knee_8 knee_9 knee_10|Condylus lateralis ossis femoris|Condilul lateral al femurului|Латеральный мыщелок бедренной кости
+knee_14 knee_15|Condylus medialis ossis femoris|Condilul medial al femurului|Медиальный мыщелок бедренной кости
+knee_18|Facies patellaris ossis femoris|Fața patelară a femurului|Надколенниковая поверхность бедренной кости
+knee_19|Meniscus articularis|Menisc articular|Мениск коленного сустава
+kidney_0|Capsula fibrosa renis|Capsula fibroasă a rinichiului|Фиброзная капсула почки
+kidney_1|Hilum renale|Hilul renal|Ворота почки
+kidney_2 kidney_3 kidney_4 kidney_5 kidney_6 kidney_7 kidney_8 kidney_9 kidney_10 kidney_11 kidney_12|Pyramis renalis|Piramidă renală|Почечная пирамида
+kidney_13|Columna renalis|Coloană renală|Почечный столб
+kidney_14|Cortex renalis|Cortex renal|Корковое вещество почки
+uterus_1|Corpus uteri|Corpul uterului|Тело матки
+uterus_2|Fundus uteri|Fundul uterului|Дно матки
+uterus_5|Paries posterior uteri|Peretele posterior al uterului|Задняя стенка матки
+uterus_6|Paries anterior uteri|Peretele anterior al uterului|Передняя стенка матки
+uterus_7|Cervix uteri|Colul uterin|Шейка матки
+tube_0|Ampulla tubae uterinae|Ampula trompei uterine|Ампула маточной трубы
+tube_1|Isthmus tubae uterinae|Istmul trompei uterine|Перешеек маточной трубы
+tube_2|Fimbriae tubae uterinae|Fimbriile trompei uterine|Бахромки маточной трубы
+tube_3|Infundibulum tubae uterinae|Infundibulul trompei uterine|Воронка маточной трубы
+ovary_0|Ovarium sinistrum|Ovarul stâng|Левый яичник
+lung_31|Carina tracheae|Carina traheei|Киль трахеи
+lung_32|Cartilago thyroidea|Cartilaj tiroid|Щитовидный хрящ
+lung_34|Cartilago cricoidea|Cartilaj cricoid|Перстневидный хрящ
+lung_36|Bronchus principalis sinister|Bronhia principală stângă|Левый главный бронх
+lung_64|Trachea|Trahee|Трахея
+pancreas_0|Cauda pancreatis|Coada pancreasului|Хвост поджелудочной железы
+pancreas_1|Corpus pancreatis|Corpul pancreasului|Тело поджелудочной железы
+pancreas_2|Processus uncinatus pancreatis|Procesul uncinat al pancreasului|Крючковидный отросток поджелудочной железы
+pancreas_3|Caput pancreatis|Capul pancreasului|Головка поджелудочной железы
+pancreas_4|Collum pancreatis|Colul pancreasului|Шейка поджелудочной железы
+liver_0|Impressio gastrica|Impresiune gastrică|Желудочное вдавление
+liver_2|Impressio renalis|Impresiune renală|Почечное вдавление
+liver_3|Impressio duodenalis|Impresiune duodenală|Двенадцатиперстнокишечное вдавление
+liver_5|Porta hepatis|Hilul ficatului|Ворота печени
+liver_8|Area nuda hepatis|Aria nudă a ficatului|Голое поле печени
+liver_9|Facies diaphragmatica hepatis|Fața diafragmatică a ficatului|Диафрагмальная поверхность печени
+liver_14|Lobus quadratus hepatis|Lobul pătrat al ficatului|Квадратная доля печени
+liver_19|Lobus caudatus hepatis|Lobul caudat al ficatului|Хвостатая доля печени
+liver_20|Ligamentum coronarium hepatis|Ligamentul coronar al ficatului|Венечная связка печени
+liver_21|Ligamentum falciforme hepatis|Ligamentul falciform al ficatului|Серповидная связка печени
+liver_24|Ligamentum teres hepatis|Ligamentul rotund al ficatului|Круглая связка печени
+large_0|Flexura coli dextra|Flexura colică dreaptă|Правый изгиб ободочной кишки
+large_1|Colon transversum|Colon transvers|Поперечная ободочная кишка
+large_2|Colon ascendens|Colon ascendent|Восходящая ободочная кишка
+large_3|Appendix vermiformis|Apendice vermiform|Червеобразный отросток
+large_4|Colon descendens|Colon descendent|Нисходящая ободочная кишка
+large_5|Valva ileocaecalis|Valvă ileocecală|Илеоцекальный клапан
+large_6|Caecum|Cec|Слепая кишка
+large_7|Rectum|Rect|Прямая кишка
+large_8|Colon sigmoideum|Colon sigmoid|Сигмовидная ободочная кишка
+large_9|Flexura coli sinistra|Flexura colică stângă|Левый изгиб ободочной кишки
+small_0|Pars superior duodeni|Partea superioară a duodenului|Верхняя часть двенадцатиперстной кишки
+small_2|Pars descendens duodeni|Partea descendentă a duodenului|Нисходящая часть двенадцатиперстной кишки
+small_4|Pars ascendens duodeni|Partea ascendentă a duodenului|Восходящая часть двенадцатиперстной кишки
+small_5|Pars horizontalis duodeni|Partea orizontală a duodenului|Горизонтальная часть двенадцатиперстной кишки
+small_6|Jejunum|Jejun|Тощая кишка
+small_7|Ileum|Ileon|Подвздошная кишка
+node_0|Vas lymphaticum afferens|Vas limfatic aferent|Приносящий лимфатический сосуд
+node_1|Capsula nodi lymphatici|Capsula ganglionului limfatic|Капсула лимфатического узла
+node_3|Vas lymphaticum efferens|Vas limfatic eferent|Выносящий лимфатический сосуд
+node_4|Medulla nodi lymphatici|Medulara ganglionului limfatic|Мозговое вещество лимфатического узла
+eye_5|Pupilla|Pupilă|Зрачок
+eye_6|Cornea|Cornee|Роговица
+eye_7|Corpus ciliare|Corp ciliar|Ресничное тело
+eye_8|Musculus ciliaris|Mușchi ciliar|Ресничная мышца
+eye_12|Choroidea|Coroidă|Сосудистая оболочка глаза
+eye_13|Iris|Iris|Радужка
+eye_14|Lens|Cristalin|Хрусталик
+eye_18|Retina|Retină|Сетчатка
+eye_19|Fovea centralis|Fovea centrală|Центральная ямка сетчатки
+eye_20|Macula lutea|Pată galbenă|Жёлтое пятно сетчатки
+eye_22|Sclera|Scleră|Склера
+skin_0|Cutis|Piele|Кожа
+FJ2422|Cavitas ventriculi sinistri|Cavitatea ventriculului stâng|Полость левого желудочка
+FJ2423|Cavitas ventriculi dextri|Cavitatea ventriculului drept|Полость правого желудочка
+FJ2424|Cavitas atrii dextri|Cavitatea atriului drept|Полость правого предсердия
+FJ2425|Cavitas atrii sinistri|Cavitatea atriului stâng|Полость левого предсердия
+FJ2420|Cuspis anterior valvae mitralis|Cuspa anterioară a valvei mitrale|Передняя створка митрального клапана
+FJ2432|Cuspis posterior valvae mitralis|Cuspa posterioară a valvei mitrale|Задняя створка митрального клапана
+FJ2421|Cuspis anterior valvae tricuspidalis|Cuspa anterioară a valvei tricuspide|Передняя створка трёхстворчатого клапана
+FJ2433|Cuspis posterior valvae tricuspidalis|Cuspa posterioară a valvei tricuspide|Задняя створка трёхстворчатого клапана
+FJ2436|Cuspis septalis valvae tricuspidalis|Cuspa septală a valvei tricuspide|Перегородочная створка трёхстворчатого клапана
+FJ2419|Musculus papillaris anterior ventriculi dextri|Mușchiul papilar anterior al ventriculului drept|Передняя сосочковая мышца правого желудочка
+FJ2430|Musculus papillaris posterior ventriculi dextri|Mușchiul papilar posterior al ventriculului drept|Задняя сосочковая мышца правого желудочка
+FJ2437|Musculus papillaris septalis ventriculi dextri|Mușchiul papilar septal al ventriculului drept|Перегородочная сосочковая мышца правого желудочка
+FJ1520 FJ1520M|Pars ascendens musculi trapezii|Partea ascendentă a trapezului|Восходящая часть трапециевидной мышцы
+FJ1521 FJ1521M|Pars descendens musculi trapezii|Partea descendentă a trapezului|Нисходящая часть трапециевидной мышцы
+FJ1554 FJ1554M|Pars transversa musculi trapezii|Partea transversală a trapezului|Поперечная часть трапециевидной мышцы
+FJ1536 FJ1536M|Musculus rhomboideus major|Mușchiul romboid mare|Большая ромбовидная мышца
+FJ1537 FJ1537M|Musculus rhomboideus minor|Mușchiul romboid mic|Малая ромбовидная мышца
+FJ1541 FJ1541M|Musculus serratus posterior inferior|Mușchiul dințat posterior inferior|Нижняя задняя зубчатая мышца
+FJ1542 FJ1542M|Musculus serratus posterior superior|Mușchiul dințat posterior superior|Верхняя задняя зубчатая мышца
+FJ1527 FJ1527M|Musculus iliocostalis lumborum|Mușchiul iliocostal lombar|Подвздошно-рёберная мышца поясницы
+FJ1535 FJ1535M|Musculus longissimus thoracis|Mușchiul lung dorsal toracic|Длиннейшая мышца груди
+FJ1538 FJ1538M|Musculus semispinalis capitis|Mușchiul semispinal al capului|Полуостистая мышца головы
+FJ1545 FJ1545M|Musculus splenius capitis|Mușchiul splenius al capului|Ременная мышца головы
+FJ1730|Ventriculus tertius|Ventriculul al treilea|Третий желудочек мозга
+FJ1731|Ventriculus quartus|Ventriculul al patrulea|Четвёртый желудочек мозга
+FJ1767|Ventriculus lateralis sinister|Ventriculul lateral stâng|Левый боковой желудочек мозга
+FJ1814|Ventriculus lateralis dexter|Ventriculul lateral drept|Правый боковой желудочек мозга
+FJ1478|Caput longum musculi bicipitis brachii|Capul lung al mușchiului biceps brahial|Длинная головка двуглавой мышцы плеча
+FJ1512|Caput breve musculi bicipitis brachii|Capul scurt al mușchiului biceps brahial|Короткая головка двуглавой мышцы плеча
+FJ1418|Musculus gluteus maximus|Mușchiul fesier mare|Большая ягодичная мышца
+FJ1419|Musculus gluteus medius|Mușchiul fesier mijlociu|Средняя ягодичная мышца
+FJ1420|Musculus gluteus minimus|Mușchiul fesier mic|Малая ягодичная мышца
+FJ1496|Musculus flexor carpi radialis|Mușchiul flexor radial al carpului|Лучевой сгибатель запястья
+FJ1502|Musculus palmaris longus|Mușchiul palmar lung|Длинная ладонная мышца
+FJ1475 FJ1499|Musculus flexor digitorum superficialis|Mușchiul flexor superficial al degetelor|Поверхностный сгибатель пальцев
+FJ1497|Musculus flexor digitorum profundus|Mușchiul flexor profund al degetelor|Глубокий сгибатель пальцев
+FJ1498|Musculus flexor pollicis longus|Mușchiul flexor lung al policelui|Длинный сгибатель большого пальца кисти
+FJ1503|Musculus pronator quadratus|Mușchiul pronator pătrat|Квадратный пронатор
+FJ1394|Caput laterale musculi gastrocnemii|Capul lateral al gastrocnemianului|Латеральная головка икроножной мышцы
+FJ1397|Caput mediale musculi gastrocnemii|Capul medial al gastrocnemianului|Медиальная головка икроножной мышцы
+FJ1437|Musculus soleus|Mușchiul solear|Камбаловидная мышца
+FJ1414|Musculus flexor digitorum longus|Mușchiul flexor lung al degetelor|Длинный сгибатель пальцев стопы
+FJ1415|Musculus flexor hallucis longus|Mușchiul flexor lung al halucelui|Длинный сгибатель большого пальца стопы
+FJ1430|Musculus popliteus|Mușchiul popliteu|Подколенная мышца
+FJ1440|Musculus tibialis posterior|Mușchiul tibial posterior|Задняя большеберцовая мышца
+FJ3135 FJ3140|Ductus deferens|Canal deferent|Семявыносящий проток
+FJ3136 FJ3141|Epididymis|Epididim|Придаток яичка
+FJ3137 FJ3143|Glandula vesiculosa|Veziculă seminală|Семенной пузырёк
+FJ3138 FJ3142|Testis|Testicul|Яичко
+FJ3139|Prostata|Prostată|Предстательная железа
+FJ3132|Corpus cavernosum penis|Corpul cavernos al penisului|Пещеристое тело полового члена
+FJ3133|Corpus spongiosum penis|Corpul spongios al penisului|Губчатое тело полового члена
+FJ3134|Glans penis|Glandul penisului|Головка полового члена
+FJ1796|Hypophysis|Hipofiză|Гипофиз
+FJ3129 FJ3130|Glandula suprarenalis|Glandă suprarenală|Надпочечник
+FJ1895|Pancreas|Pancreas|Поджелудочная железа
+FJ3441|Vena cava inferior|Vena cavă inferioară|Нижняя полая вена
+FJ3645|Vena cava superior|Vena cavă superioară|Верхняя полая вена
+FJ1932|Aorta abdominalis|Aortă abdominală|Брюшная аорта
+FJ1931|Aorta thoracica|Aortă toracică|Грудная аорта
+FJ2817|Vesica biliaris|Vezică biliară|Жёлчный пузырь
+FJ3131|Diaphragma|Diafragmă|Диафрагма
+FJ3144 FJ3146|Ureter|Ureter|Мочеточник
+FJ2566|Colon ascendens|Colon ascendent|Восходящая ободочная кишка
+FJ2573|Duodenum|Duoden|Двенадцатиперстная кишка
+FJ1424|Ligamentum plantare longum|Ligament plantar lung|Длинная подошвенная связка
+lung_49|Bronchus principalis dexter|Bronhia principală dreaptă|Правый главный бронх
+lung_33|Cartilagines tracheales|Cartilajele traheale|Хрящи трахеи
+lung_35|Cartilago epiglottica|Cartilaj epiglotic|Хрящ надгортанника

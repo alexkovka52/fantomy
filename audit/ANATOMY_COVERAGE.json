@@ -1,0 +1,58 @@
+{
+  "geometry_objects": 2442,
+  "new_geometry": 0,
+  "unique_nonempty_normalized_identifiers": 1832,
+  "missing_ontology": 15,
+  "files_without_topic": 507,
+  "files_without_note": 2399,
+  "four_languages": 377,
+  "files_identical_payload_groups": [
+    [
+      "FJ1846",
+      "FJ2013"
+    ],
+    [
+      "FJ1916",
+      "FJ2386"
+    ],
+    [
+      "FJ1924",
+      "FJ2394"
+    ],
+    [
+      "FJ2440",
+      "FJ2769"
+    ],
+    [
+      "FJ2772",
+      "FJ3201"
+    ]
+  ],
+  "ontology_ids_shared_between_meshes": 250,
+  "missing_bodyparts3d_relation_concepts": 530,
+  "counts_by_system": {
+    "skeletal": 215,
+    "joints6": 20,
+    "muscular": 375,
+    "tendon6": 11,
+    "digestive6": 111,
+    "resp6": 65,
+    "urinary6": 20,
+    "reprod6": 27,
+    "endo6": 4,
+    "cardio6": 1001,
+    "lymph6": 7,
+    "neuro6": 65,
+    "sense6": 23,
+    "skin6": 1,
+    "multi": 22
+  },
+  "scenes": 59,
+  "exam_scenes": 52,
+  "triangles": 8455507,
+  "clinically_validated_count": null,
+  "official_terminology_total": null,
+  "complete_description_count": null,
+  "missing_segmentation_count": null,
+  "independently_reviewed_translations": null
+}

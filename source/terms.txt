@@ -1,0 +1,30 @@
+# mesh ids | region | layer | LA | RO | RU | EN | source | note
+FJ3365 FJ3259|leg|bone|Femur|Femur|Бедренная кость|Femur|lower|Кость бедра. Её дистальный конец участвует в образовании коленного сустава.
+FJ3387 FJ3282|leg|bone|Tibia|Tibie|Большеберцовая кость|Tibia|lower|Расположена с медиальной стороны голени. Её верхняя суставная поверхность сочленяется с бедренной костью.
+FJ3366 FJ3260|leg|bone|Fibula|Fibulă|Малоберцовая кость|Fibula|lower|Тонкая кость латеральной стороны голени. Её нижний конец образует латеральную лодыжку.
+FJ3381 FJ3275|leg|bone|Patella|Patelă|Надколенник|Patella|lower|Сесамовидная кость в сухожилии четырёхглавой мышцы бедра. Сочленяется с бедренной костью.
+FJ3385 FJ3280|leg|bone|Talus|Talus|Таранная кость|Talus|lower|Кость предплюсны, которая вместе с костями голени образует голеностопный сустав.
+FJ3360 FJ3256|leg|bone|Calcaneus|Calcaneu|Пяточная кость|Calcaneus|lower|Образует костную основу пятки. К её задней поверхности прикрепляется пяточное сухожилие.
+FJ1405 FJ1405M|leg|tendon|Tendo calcaneus|Tendon calcanean|Пяточное сухожилие|Calcaneal tendon|legmus|Соединяет икроножную и камбаловидную мышцы с пяточной костью.
+FJ1433|leg|muscle|Musculus rectus femoris|Mușchiul drept femural|Прямая мышца бедра|Rectus femoris muscle|legmus|Входит в четырёхглавую мышцу бедра. Пересекает тазобедренный и коленный суставы.
+FJ1434|leg|muscle|Musculus sartorius|Mușchiul croitor|Портняжная мышца|Sartorius muscle|legmus|Проходит косо по передней поверхности бедра до медиальной поверхности проксимального отдела большеберцовой кости.
+FJ3362 FJ3237|arm|bone|Clavicula|Claviculă|Ключица|Clavicle|girdle|Соединяет грудину с акромионом лопатки.
+FJ3384 FJ3279|arm|bone|Scapula|Scapulă|Лопатка|Scapula|girdle|Плоская кость плечевого пояса. Её суставная впадина сочленяется с головкой плечевой кости.
+FJ3368 FJ3262|arm|bone|Humerus|Humerus|Плечевая кость|Humerus|upper|Кость плеча между плечевым и локтевым суставами.
+FJ3349 FJ3277|arm|bone|Radius|Radius|Лучевая кость|Radius|upper|Кость предплечья со стороны большого пальца в анатомической позиции.
+FJ3391 FJ3286|arm|bone|Ulna|Ulnă|Локтевая кость|Ulna|upper|Расположена с медиальной стороны предплечья в анатомической позиции.
+FJ1506 FJ1506M|arm|muscle|Musculus supraspinatus|Mușchiul supraspinos|Надостная мышца|Supraspinatus muscle|armmus|Занимает надостную ямку лопатки. Её сухожилие входит в состав вращательной манжеты плеча.
+FJ1478|arm|muscle|Caput longum musculi bicipitis brachii|Capul lung al mușchiului biceps brahial|Длинная головка двуглавой мышцы плеча|Long head of biceps brachii|armmus|Одна из двух головок двуглавой мышцы плеча. Начинается в области надсуставного бугорка лопатки.
+FJ1512|arm|muscle|Caput breve musculi bicipitis brachii|Capul scurt al mușchiului biceps brahial|Короткая головка двуглавой мышцы плеча|Short head of biceps brachii|armmus|Начинается от клювовидного отростка лопатки.
+FJ3290|thorax|bone|Manubrium sterni|Manubriul sternului|Рукоятка грудины|Manubrium of sternum|sternum|Верхний отдел грудины. В области угла грудины соединяется с её телом.
+FJ3178|thorax|bone|Corpus sterni|Corpul sternului|Тело грудины|Body of sternum|sternum|Средняя и наиболее протяжённая часть грудины.
+FJ3153|thorax|bone|Processus xiphoideus|Proces xifoid|Мечевидный отросток|Xiphoid process|sternum|Нижняя часть грудины.
+FJ2541|thorax|organ|Trachea|Trahee|Трахея|Trachea|air|Проводит воздух от гортани к главным бронхам.
+FJ2808|thorax|cartilage|Cartilago thyroidea|Cartilaj tiroid|Щитовидный хрящ|Thyroid cartilage|air|Крупный хрящ передней стенки гортани.
+FJ3411|thorax|vessel|Arcus aortae|Arcul aortei|Дуга аорты|Aortic arch|vessel|Соединяет восходящую аорту с её нисходящей частью.
+FJ3413|thorax|vessel|Aorta ascendens|Aortă ascendentă|Восходящая аорта|Ascending aorta|vessel|Начальный отдел аорты, выходящий из левого желудочка.
+FJ2966|thorax|vessel|Truncus pulmonalis|Trunchi pulmonar|Лёгочный ствол|Pulmonary trunk|vessel|Выходит из правого желудочка и делится на лёгочные артерии.
+FJ2561|abdomen|organ|Splen|Splină|Селезёнка|Spleen|spleen|Лимфоидный орган в левой верхней части брюшной полости.
+FJ2564|abdomen|organ|Gaster|Stomac|Желудок|Stomach|stomach|Полый орган пищеварительной системы между пищеводом и двенадцатиперстной кишкой.
+FJ3147 FJ3145|abdomen|organ|Ren|Rinichi|Почка|Kidney|kidney|Парный забрюшинный орган у задней стенки брюшной полости.
+FJ3149|abdomen|organ|Vesica urinaria|Vezică urinară|Мочевой пузырь|Urinary bladder|urine|Полый орган малого таза, в котором накапливается моча.

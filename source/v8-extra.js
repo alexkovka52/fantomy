@@ -1,0 +1,69 @@
+Object.assign(i18n4,{left8:'Слева|Stânga|Left|Sinistra',right8:'Справа|Dreapta|Right|Dextra',below8:'Снизу|Inferior|Inferior|Inferior',undo8:'Отменить|Anulează|Undo|Revoca',redo8:'Повторить|Refă|Redo|Itera',name8:'Название ракурса|Numele vederii|View name|Nomen aspectus',rename8:'Переименовать|Redenumește|Rename|Renomina',delete8:'Удалить|Șterge|Delete|Dele',resumeQuiz8:'Продолжить экзамен|Continuă examenul|Resume quiz|Perge examen',return8:'Вернуть модель|Recentrează modelul|Bring model back|Restitue exemplar'});
+const cube8=document.createElement('canvas');cube8.id='cube8';cube8.width=cube8.height=160;cube8.tabIndex=0;$('viewport4').append(cube8);const ctx8=cube8.getContext('2d');let faces8=[],motion8=0;
+const faceDefs8=[['left8',0,1],['right8',0,-1],['front8',1,-1],['back8',1,1],['above8',2,1],['below8',2,-1]];
+function project8(v){const x=v[0]*Math.cos(yaw)-v[1]*Math.sin(yaw),y=v[0]*Math.sin(yaw)+v[1]*Math.cos(yaw);return [80+40*x,80-40*(v[2]*Math.cos(pitch)-y*Math.sin(pitch)),y*Math.cos(pitch)+v[2]*Math.sin(pitch)]}
+function paint8(){if(!ctx8)return;ctx8.clearRect(0,0,160,160);faces8=[];for(const [key,axis,sign] of faceDefs8){const center=[0,0,0];center[axis]=sign;const mid=project8(center);if(mid[2]>.0001)continue;
+ const other=[0,1,2].filter(k=>k!==axis),corners=[[-1,-1],[1,-1],[1,1],[-1,1]].map(pair=>{const v=center.slice();other.forEach((k,i)=>v[k]=pair[i]);return project8(v)});
+ const path=new Path2D();corners.forEach((v,i)=>i?path.lineTo(v[0],v[1]):path.moveTo(v[0],v[1]));path.closePath();ctx8.fillStyle=['#c7d8c6','#e3eadb','#adc5b8'][axis];ctx8.fill(path);ctx8.strokeStyle='#506c62';ctx8.stroke(path);ctx8.textAlign='center';ctx8.fillStyle='#183f39';ctx8.font='bold 15px sans-serif';if(mid[2]<-.28)ctx8.fillText(tr(key).slice(0,3),mid[0],mid[1]+5);faces8.push({path,center,other,corners})}}
+function animate8(goal){cancelAnimationFrame(motion8);const from=cam8(),start=performance.now(),da=Math.atan2(Math.sin(goal.yaw-from.yaw),Math.cos(goal.yaw-from.yaw));function step(t){const u=Math.min(1,(t-start)/220),v=1-(1-u)**3;putCam8({yaw:from.yaw+da*v,pitch:from.pitch+(goal.pitch-from.pitch)*v,origin:from.origin.map((x,i)=>x+(goal.origin[i]-x)*v),viewScale:from.viewScale+(goal.viewScale-from.viewScale)*v,extent:from.extent+(goal.extent-from.extent)*v});if(u<1)motion8=requestAnimationFrame(step);else remember8()}if(matchMedia('(prefers-reduced-motion:reduce)').matches)putCam8(goal);else motion8=requestAnimationFrame(step)}
+function directionTo8(v){const len=Math.hypot(...v);animate8({...cam8(),yaw:Math.hypot(v[0],v[1])<.01?0:Math.atan2(-v[0],-v[1]),pitch:-Math.asin(v[2]/len)})}
+cube8.onclick=e=>{const box=cube8.getBoundingClientRect(),x=(e.clientX-box.left)*160/box.width,y=(e.clientY-box.top)*160/box.height;
+ for(const f of faces8){if(!ctx8.isPointInPath(f.path,x,y))continue;const [a,b,,d]=f.corners,ux=b[0]-a[0],uy=b[1]-a[1],vx=d[0]-a[0],vy=d[1]-a[1],det=ux*vy-uy*vx;if(Math.abs(det)<.1)continue;const s=((x-a[0])*vy-(y-a[1])*vx)/det,t=(ux*(y-a[1])-uy*(x-a[0]))/det;const v=f.center.slice();[s,t].forEach((n,i)=>v[f.other[i]]=n<.18?-1:n>.82?1:0);directionTo8(v);break}};
+orient8.onchange=()=>{const f=faceDefs8.find(a=>a[0]===orient8.value);if(f){const v=[0,0,0];v[f[1]]=f[2];directionTo8(v)}orient8.selectedIndex=0};
+const oldDraw8=draw;draw=function(picking=false){oldDraw8(picking);if(!picking)paint8()};
+const oldFocus8=focus8.onclick;focus8.onclick=()=>{if(!state4.id)return;const initial=cam8();oldFocus8();const desired=cam8();putCam8(initial);animate8(desired)};
+canvas.addEventListener('pointerdown',()=>cancelAnimationFrame(motion8),true);
+const viewName8=document.createElement('input'),viewList8=document.createElement('select'),rename8=button4('',()=>{const v=userViews8[viewList8.value];if(v&&viewName8.value.trim()){v.name=viewName8.value.trim();storeViews8()}}),delete8=button4('',()=>{userViews8.splice(+viewList8.value,1);storeViews8()});
+let userViews8=json8('atlas8-views')||[];guide8.append(viewName8,viewList8,rename8,delete8);
+function storeViews8(){save4('atlas8-views',JSON.stringify(userViews8));showViews8()}
+function showViews8(){const n=viewList8.selectedIndex;viewList8.replaceChildren(...userViews8.map((v,i)=>new Option(v.name,String(i))));viewList8.selectedIndex=Math.min(Math.max(n,0),userViews8.length-1);restoreView8.disabled=rename8.disabled=delete8.disabled=!userViews8.length}
+saveView8.onclick=()=>{if(!visible.length)return;userViews8.push({name:viewName8.value.trim()||sceneTitle4(state4.key),state:snapshot8()});storeViews8();viewList8.selectedIndex=userViews8.length-1;viewName8.value=''};
+restoreView8.onclick=()=>{const v=userViews8[viewList8.value];if(v)restore8(v.state)};
+const oldSnapshot8=snapshot8;snapshot8=function(){return {...oldSnapshot8(),when:Date.now(),cut:direction6.value,offset:offset6.value,opacity:$('opacity').value}};
+const oldRestore8=restore8;restore8=async function(s){await oldRestore8(s);if(s){direction6.value=s.cut||'off6';offset6.value=s.offset||50;if(direction6.value!=='off6'&&state4.mode==='solo'){cutBox6.hidden=false;slice6()}$('opacity').value=s.opacity||100;draw()}};
+const undoStack8=[],redoStack8=[];let applying8=false;
+function checkpoint8(){if(resting8||state4.quiz||applying8||!visible.length)return;const s=snapshot8();delete s.when;const key=JSON.stringify(s);if(undoStack8.at(-1)?.key!==key){undoStack8.push({key,s});if(undoStack8.length>24)undoStack8.shift()}redoStack8.length=0}
+async function travel8(back){const src=back?undoStack8:redoStack8,dst=back?redoStack8:undoStack8;if(!src.length)return;const current=snapshot8();delete current.when;dst.push({key:JSON.stringify(current),s:current});applying8=true;try{await restore8(src.pop().s)}finally{applying8=false}}
+const undo8=button4('↶',()=>travel8(true)),redo8=button4('↷',()=>travel8(false));guide8.append(undo8,redo8);
+app6.addEventListener('pointerdown',e=>{if(!guide8.contains(e.target))checkpoint8()},true);
+const resQuiz8=button4('',async()=>{const q=json8('atlas8-quiz');if(!q)return;await restore8(q.scene);examMenu5=true;state4.quiz={...q.test,order:q.ids.map(model4)};state4.id=null;state4.mode='scene';$('left4').hidden=true;next4.hidden=!state4.quiz.wait;list4();panel4();refresh5();await render4();if(state4.quiz.wait)setMsg4(tr('next'))});$('resume8').after(resQuiz8);
+function storeQuiz8(){if(!state4.quiz)return;const {order,...test}=state4.quiz;save4('atlas8-quiz',JSON.stringify({scene:snapshot8(),test,ids:order.map(e=>e.id)}))}
+window.addEventListener('pagehide',storeQuiz8);const beforeHome8=home8;home8=function(){storeQuiz8();beforeHome8()};retHome8.onclick=home8;
+const beforeFinish8=finish4;finish4=function(){beforeFinish8();save4('atlas8-quiz','null')};
+const oldText8=locale8;locale8=function(){oldText8();resQuiz8.textContent=tr('resumeQuiz8');resQuiz8.hidden=!json8('atlas8-quiz');viewName8.placeholder=tr('name8');viewName8.ariaLabel=tr('name8');rename8.textContent=tr('rename8');delete8.textContent=tr('delete8');undo8.title=tr('undo8');redo8.title=tr('redo8');showViews8();orient8.replaceChildren(new Option('◈',''),...faceDefs8.map(f=>new Option(tr(f[0]),f[0])));paint8()};
+document.addEventListener('keydown',e=>{if(resting8||state4.quiz||document.querySelector('dialog[open]')||e.target.closest('input,textarea,select'))return;const k=e.key.toLowerCase();
+ if((e.ctrlKey||e.metaKey)&&k==='z'){e.preventDefault();travel8(!e.shiftKey);return}if(e.ctrlKey||e.metaKey||e.altKey)return;
+ if(k==='r')reset8.click();if(k==='m')$('menu4').click();if(k==='i'&&state4.id){state4.mode='solo';panel4();render4()}if(k==='h'&&state4.id&&state4.mode==='scene'){hidden4.add(state4.id);render4(false)}if(k==='escape'){$('left4').hidden=true;$('right4').hidden=true}if(k==='l'){$('left4').hidden=false;openBody5()}});
+locale8();
+const sheet8=$('right4'),handle8=button4('⌃',()=>sheet8.classList.toggle('expanded8'));handle8.className='handle8';sheet8.prepend(handle8);
+let sheetY8=null;handle8.addEventListener('pointerdown',e=>{sheetY8=e.clientY;handle8.setPointerCapture(e.pointerId)});handle8.addEventListener('pointerup',e=>{if(sheetY8===null)return;const dy=e.clientY-sheetY8;sheetY8=null;if(dy>45)sheet8.hidden=true;else if(dy < -35)sheet8.classList.add('expanded8')});
+let inertia8=0,delta8=null;const downBase8=canvas.onpointerdown,moveBase8=canvas.onpointermove,upBase8=canvas.onpointerup;
+canvas.onpointerdown=e=>{cancelAnimationFrame(inertia8);delta8=null;downBase8(e)};
+canvas.onpointermove=e=>{const last=points8.get(e.pointerId);moveBase8(e);if(last&&tap8?.moved&&points8.size===1)delta8={x:e.clientX-last.x,y:e.clientY-last.y,t:performance.now(),pan:tap8.pan};else delta8=null};
+canvas.onpointerup=e=>{const delta=delta8,moving=tap8?.moved;upBase8(e);delta8=null;if(points8.size||!moving||!delta||performance.now()-delta.t>75||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ let dx=Math.max(-10,Math.min(10,delta.x))*.52,dy=Math.max(-10,Math.min(10,delta.y))*.52;function step(){if(resting8||points8.size||Math.hypot(dx,dy)<.18)return;if(delta.pan)panCamera8(dx,dy);else{yaw+=dx*.009;pitch=Math.max(-1.56,Math.min(1.56,pitch+dy*.009))}draw();dx*=.78;dy*=.78;inertia8=requestAnimationFrame(step)}inertia8=requestAnimationFrame(step)};
+const femaleIds8=new Set(Object.values(femalePools8).flatMap(m=>[...m.keys()]));
+const syncBefore8=window.syncTools6;window.syncTools6=()=>{syncBefore8();if(femaleIds8.has(state4.id)&&!state4.quiz)bottom6.disabled=false};
+const bodyBefore8=bottom6.onclick;let beforeFemale8=null;
+bottom6.onclick=async()=>{if(!femaleIds8.has(state4.id)){return bodyBefore8()}if(state4.mode==='body'&&beforeFemale8){const s=beforeFemale8;beforeFemale8=null;await restore8(s);return}
+ beforeFemale8=snapshot8();useSex8('f');state4.layers=new Set(['organ','skin8']);state4.mode='body';panel4();await render4()};
+const realPanel8=panel4;panel4=function(){realPanel8();if(femaleIds8.has(state4.id)){const info=$('info4');for(const p of info.querySelectorAll('p'))if(p.textContent===tr('unavailable'))p.remove();
+ if(state4.mode==='body'){for(const k of Object.keys(femalePools8)){const row=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.checked=state4.layers.has(k);c.onchange=()=>{c.checked?state4.layers.add(k):state4.layers.delete(k);render4(false)};row.append(c,' '+tr(k));info.append(row)}}}};
+const recenter8=button4('',()=>{fit();remember8()});recenter8.id='recenter8';recenter8.hidden=true;$('viewport4').append(recenter8);
+let limits8=null;const previousRender8=render4;render4=async function(refit=true){await previousRender8(refit);const loaded=visible.map(e=>geo.get(e.id)).filter(Boolean);
+ limits8=loaded.length?[0,1,2].map(i=>[Math.min(...loaded.map(g=>g.lo[i])),Math.max(...loaded.map(g=>g.hi[i]))]):null;checkBounds8()};
+function checkBounds8(){if(!limits8||resting8||!visible.length){recenter8.hidden=true;return}
+ const w=canvas.clientWidth,h=canvas.clientHeight,s=viewScale/extent,m=Math.min(w,h),xs=[],ys=[];for(const x of limits8[0])for(const y of limits8[1])for(const z of limits8[2]){
+ const v=project8([x-origin[0],y-origin[1],z-origin[2]]);xs.push((v[0]-80)/40*s*m/w);ys.push((v[1]-80)/40*s*m/h)}
+ recenter8.hidden=!(Math.max(...xs)<-1||Math.min(...xs)>1||Math.max(...ys)<-1||Math.min(...ys)>1);recenter8.textContent=tr('return8')}
+const drawWithCube8=draw;draw=function(picking=false){drawWithCube8(picking);if(!picking)checkBounds8()};
+canvas.onkeydown=e=>{if(state4.quiz)return;const delta={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];if(delta){e.preventDefault();panCamera8(...delta);draw();remember8()}else if('+-='.includes(e.key)){e.preventDefault();zoom(e.key==='-'?1/1.15:1.15);remember8()}};
+const studyMeta8=document.createElement('small');front8.querySelector('div>div')?.append(studyMeta8);
+const lastLocale8=locale8;locale8=function(){lastLocale8();const s=json8('atlas8-last');studyMeta8.textContent=s?[s.key==='archive'?tr('whole'):sceneTitle4(s.key),s.id?name4(model4(s.id)):'',s.when?new Date(s.when).toLocaleDateString(lang4==='la'?'en':lang4):''].filter(Boolean).join(' · '):''};
+locale8();
+const tutorial8=document.createElement('dialog'),helpTitle8=document.createElement('h2'),helpText8=document.createElement('p'),helpNext8=button4('',()=>{helpStep8=(helpStep8+1)%3;helpPage8()}),helpDone8=button4('',()=>tutorial8.close());let helpStep8=0;
+Object.assign(i18n4,{helpLayers8:'Открой меню, выбери «Обзор тела» и отметь нужные слои. При касании структуры появится её карточка.|Deschide meniul, alege vederea corpului și straturile. Atinge o structură pentru a vedea detalii.|Open the menu, choose Body overview and select layers. Tap a structure to see its information.|Aperi catalogum corporis et elige strata. Tange structuram ad nomen videndum.',helpCube8:'Нажми на грань куба для стандартного ракурса или на угол для косого вида. Полный экран закрывается кнопкой справа вверху.|Apasă fața cubului sau un colț pentru vedere oblică. Ieși din ecran complet din dreapta sus.|Select a cube face for a standard view or a corner for an oblique view. Exit full screen at the top right.|Elige faciem cubi vel angulum ad aspectum mutandum. Exi supra ad dextram.'});
+function helpPage8(){helpTitle8.textContent=tr('guide8')+' · '+(helpStep8+1)+'/3';helpText8.textContent=tr(['how8','helpLayers8','helpCube8'][helpStep8]);helpNext8.textContent=tr('next');helpDone8.textContent=tr('close')}
+function showHelp8(){helpStep8=0;helpPage8();tutorial8.showModal()}
+tutorial8.append(helpTitle8,helpText8,helpNext8,helpDone8);document.body.append(tutorial8);const helpHome8=button4('',showHelp8),helpSettings8=button4('',showHelp8);front8.querySelector('div>div').append(helpHome8);$('settings5').append(helpSettings8);
+const translateHelp8=locale8;locale8=function(){translateHelp8();helpHome8.textContent=helpSettings8.textContent=tr('guide8')};locale8();

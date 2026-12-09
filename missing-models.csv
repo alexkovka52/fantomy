@@ -1,0 +1,531 @@
+﻿FMA,source_name,work_needed
+FMA10427,body wall,Find a licensed mesh matching this BodyParts3D concept
+FMA10428,thoracic wall,Find a licensed mesh matching this BodyParts3D concept
+FMA10429,wall of abdomen proper,Find a licensed mesh matching this BodyParts3D concept
+FMA10430,pelvic wall,Find a licensed mesh matching this BodyParts3D concept
+FMA11343,right foot,Find a licensed mesh matching this BodyParts3D concept
+FMA11344,left foot,Find a licensed mesh matching this BodyParts3D concept
+FMA11345,right forearm,Find a licensed mesh matching this BodyParts3D concept
+FMA11346,left forearm,Find a licensed mesh matching this BodyParts3D concept
+FMA12514,right eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA12515,left eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA13362,right lobe of liver,Find a licensed mesh matching this BodyParts3D concept
+FMA13363,left lobe of liver,Find a licensed mesh matching this BodyParts3D concept
+FMA13373,right pectoralis major,Find a licensed mesh matching this BodyParts3D concept
+FMA13374,left pectoralis major,Find a licensed mesh matching this BodyParts3D concept
+FMA13478,vertebral column,Find a licensed mesh matching this BodyParts3D concept
+FMA14541,cecum,Find a licensed mesh matching this BodyParts3D concept
+FMA14615,wall of small intestine,Find a licensed mesh matching this BodyParts3D concept
+FMA14618,wall of ileum,Find a licensed mesh matching this BodyParts3D concept
+FMA14619,wall of large intestine,Find a licensed mesh matching this BodyParts3D concept
+FMA14627,anterior abdominal wall,Find a licensed mesh matching this BodyParts3D concept
+FMA14628,posterior abdominal wall,Find a licensed mesh matching this BodyParts3D concept
+FMA14665,biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA14703,visceral peritoneum,Find a licensed mesh matching this BodyParts3D concept
+FMA14764,common iliac artery,Find a licensed mesh matching this BodyParts3D concept
+FMA14775,gastroduodenal artery,Find a licensed mesh matching this BodyParts3D concept
+FMA14778,right hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA14779,left hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA14823,inferior branch of ileocolic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA14971,muscle layer of large intestine,Find a licensed mesh matching this BodyParts3D concept
+FMA15419,anterior branch of right portal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA15422,posterior branch of right portal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA15427,medial branch of left portal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA15430,lateral branch of left portal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA15748,anterior sector of right liver,Find a licensed mesh matching this BodyParts3D concept
+FMA15749,posterior sector of right liver,Find a licensed mesh matching this BodyParts3D concept
+FMA15750,anterior sector of left liver,Find a licensed mesh matching this BodyParts3D concept
+FMA15751,posterior sector of left liver,Find a licensed mesh matching this BodyParts3D concept
+FMA15809,right hemiliver,Find a licensed mesh matching this BodyParts3D concept
+FMA15810,left hemiliver,Find a licensed mesh matching this BodyParts3D concept
+FMA16203,lumbar vertebral column,Find a licensed mesh matching this BodyParts3D concept
+FMA16580,bony pelvis,Find a licensed mesh matching this BodyParts3D concept
+FMA16581,pelvic girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA16582,right pelvic girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA16583,left pelvic girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA17181,wall of distal part of ileum,Find a licensed mesh matching this BodyParts3D concept
+FMA18805,external iliac artery,Find a licensed mesh matching this BodyParts3D concept
+FMA20218,mons pubis,Find a licensed mesh matching this BodyParts3D concept
+FMA20224,right side of rib cage,Find a licensed mesh matching this BodyParts3D concept
+FMA20225,left side of rib cage,Find a licensed mesh matching this BodyParts3D concept
+FMA20226,right side of bony pelvis,Find a licensed mesh matching this BodyParts3D concept
+FMA20227,left side of bony pelvis,Find a licensed mesh matching this BodyParts3D concept
+FMA20347,anal part of perineum,Find a licensed mesh matching this BodyParts3D concept
+FMA20394,human body,Find a licensed mesh matching this BodyParts3D concept
+FMA20796,right deep femoral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA20797,left deep femoral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA22672,right thoraco-acromial artery,Find a licensed mesh matching this BodyParts3D concept
+FMA22673,left thoraco-acromial artery,Find a licensed mesh matching this BodyParts3D concept
+FMA228642,vasculature of body,Find a licensed mesh matching this BodyParts3D concept
+FMA231424,body proper,Find a licensed mesh matching this BodyParts3D concept
+FMA23218,right pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA23219,left pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA23876,skeleton (in vivo),Find a licensed mesh matching this BodyParts3D concept
+FMA23881,skeletal system,Find a licensed mesh matching this BodyParts3D concept
+FMA24138,cervical vertebral column,Find a licensed mesh matching this BodyParts3D concept
+FMA24163,skeleton of right pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA24164,skeleton of left pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA24189,back of neck,Find a licensed mesh matching this BodyParts3D concept
+FMA24217,back of thorax,Find a licensed mesh matching this BodyParts3D concept
+FMA242180,cortex of right cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA242182,cortex of left cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA242184,subcortex of right cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA242186,subcortex of left cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA242207,cortex of right frontal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA242209,cortex of left frontal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA24228,posterior part of pelvis,Find a licensed mesh matching this BodyParts3D concept
+FMA242609,right archicortex,Find a licensed mesh matching this BodyParts3D concept
+FMA242611,left archicortex,Find a licensed mesh matching this BodyParts3D concept
+FMA242625,right prefrontal cortex,Find a licensed mesh matching this BodyParts3D concept
+FMA242627,left prefrontal cortex,Find a licensed mesh matching this BodyParts3D concept
+FMA242675,ventricular system of neuraxis,Find a licensed mesh matching this BodyParts3D concept
+FMA242787,ventricular system of brain,Find a licensed mesh matching this BodyParts3D concept
+FMA24728,face,Find a licensed mesh matching this BodyParts3D concept
+FMA24816,anterior chest,Find a licensed mesh matching this BodyParts3D concept
+FMA24866,sternal part of chest,Find a licensed mesh matching this BodyParts3D concept
+FMA24880,right free upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA24881,left free upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA24882,right free lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA24883,left free lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA24895,right arm,Find a licensed mesh matching this BodyParts3D concept
+FMA24896,left arm,Find a licensed mesh matching this BodyParts3D concept
+FMA24940,right wrist,Find a licensed mesh matching this BodyParts3D concept
+FMA24941,left wrist,Find a licensed mesh matching this BodyParts3D concept
+FMA24965,right hip,Find a licensed mesh matching this BodyParts3D concept
+FMA24966,left hip,Find a licensed mesh matching this BodyParts3D concept
+FMA24968,right thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA24969,left thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA24977,right knee,Find a licensed mesh matching this BodyParts3D concept
+FMA24978,left knee,Find a licensed mesh matching this BodyParts3D concept
+FMA24980,right leg,Find a licensed mesh matching this BodyParts3D concept
+FMA24981,left leg,Find a licensed mesh matching this BodyParts3D concept
+FMA25511,intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA25558,right lateral chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA25559,left lateral chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA25571,intervertebral symphysis of axis,Find a licensed mesh matching this BodyParts3D concept
+FMA25572,right bony pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA25573,left bony pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA259054,wall of abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA259209,thoracic segment of trunk,Find a licensed mesh matching this BodyParts3D concept
+FMA259211,abdominal segment of trunk,Find a licensed mesh matching this BodyParts3D concept
+FMA259248,content of abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA260124,right orbital content,Find a licensed mesh matching this BodyParts3D concept
+FMA260127,left orbital content,Find a licensed mesh matching this BodyParts3D concept
+FMA260456,body cavity content,Find a licensed mesh matching this BodyParts3D concept
+FMA26078,third cervical intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26083,fourth cervical intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26084,fifth cervical intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26085,sixth cervical intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26086,seventh cervical intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26089,first thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26094,second thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26095,third thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26096,fourth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26097,fifth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26098,sixth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26099,seventh thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26100,eighth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26101,ninth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26102,tenth thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26103,eleventh thoracic intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26105,first lumbar intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26106,second lumbar intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26107,third lumbar intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26108,fourth lumbar intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA26109,fifth lumbar intervertebral symphysis,Find a licensed mesh matching this BodyParts3D concept
+FMA261139,right hippocampal formation,Find a licensed mesh matching this BodyParts3D concept
+FMA261141,left hippocampal formation,Find a licensed mesh matching this BodyParts3D concept
+FMA265130,respiratory tract,Find a licensed mesh matching this BodyParts3D concept
+FMA265228,pancreaticobiliary system,Find a licensed mesh matching this BodyParts3D concept
+FMA26572,thoracic part of tracheobronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA26661,right bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA26662,left bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA270201,basicranial part of head proper,Find a licensed mesh matching this BodyParts3D concept
+FMA31741,middle lobe part of right bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA31744,upper lobe part of right bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA31746,upper lobe part of left bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA31747,lower lobe part of right bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA31748,lower lobe part of left bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA33642,right shoulder,Find a licensed mesh matching this BodyParts3D concept
+FMA33644,pectoral part of right pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA33645,pectoral part of left pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA33646,scapular part of right pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA33647,scapular part of left pectoral girdle,Find a licensed mesh matching this BodyParts3D concept
+FMA3734,aorta,Find a licensed mesh matching this BodyParts3D concept
+FMA3862,anterior interventricular branch of left coronary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA43895,posterior tibial artery,Find a licensed mesh matching this BodyParts3D concept
+FMA45621,pulmonary vascular system,Find a licensed mesh matching this BodyParts3D concept
+FMA45623,systemic arterial system,Find a licensed mesh matching this BodyParts3D concept
+FMA45626,systemic venous system,Find a licensed mesh matching this BodyParts3D concept
+FMA45628,portal venous system,Find a licensed mesh matching this BodyParts3D concept
+FMA45659,lower urinary tract,Find a licensed mesh matching this BodyParts3D concept
+FMA45662,lower respiratory tract,Find a licensed mesh matching this BodyParts3D concept
+FMA45842,pulmonary arterial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA45847,portal venous tree,Find a licensed mesh matching this BodyParts3D concept
+FMA46448,frontal part of head,Find a licensed mesh matching this BodyParts3D concept
+FMA46472,nose,Find a licensed mesh matching this BodyParts3D concept
+FMA46565,skull,Find a licensed mesh matching this BodyParts3D concept
+FMA4717,anterior cardiac venous tree,Find a licensed mesh matching this BodyParts3D concept
+FMA49177,upper gastrointestinal tract,Find a licensed mesh matching this BodyParts3D concept
+FMA49179,lower gastrointestinal tract,Find a licensed mesh matching this BodyParts3D concept
+FMA49184,mouth,Find a licensed mesh matching this BodyParts3D concept
+FMA49187,occipital part of head,Find a licensed mesh matching this BodyParts3D concept
+FMA49207,wall of inflow part of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA49214,wall of inflow part of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA49894,systemic arterial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA50039,right coronary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50040,left coronary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50060,chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA50061,superficial chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA50063,anterior superficial chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA50071,right lateral superficial chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA50072,left lateral superficial chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA50082,right middle cerebral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50308,coronary sinus tree,Find a licensed mesh matching this BodyParts3D concept
+FMA50454,cerebral arterial circle,Find a licensed mesh matching this BodyParts3D concept
+FMA50561,right pontine artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50562,left pontine artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50584,right posterior cerebral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50585,left posterior cerebral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50658,right posterior choroidal artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50659,left posterior choroidal artery,Find a licensed mesh matching this BodyParts3D concept
+FMA50801,brain,Find a licensed mesh matching this BodyParts3D concept
+FMA51044,fascia lata of right thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA51045,fascia lata of left thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA52801,basicranium,Find a licensed mesh matching this BodyParts3D concept
+FMA53082,right orbit,Find a licensed mesh matching this BodyParts3D concept
+FMA53083,left orbit,Find a licensed mesh matching this BodyParts3D concept
+FMA53637,right cheek,Find a licensed mesh matching this BodyParts3D concept
+FMA53638,left cheek,Find a licensed mesh matching this BodyParts3D concept
+FMA53672,neurocranium,Find a licensed mesh matching this BodyParts3D concept
+FMA53673,viscerocranium,Find a licensed mesh matching this BodyParts3D concept
+FMA54375,nasal septum,Find a licensed mesh matching this BodyParts3D concept
+FMA54397,upper jaw,Find a licensed mesh matching this BodyParts3D concept
+FMA54398,lower jaw,Find a licensed mesh matching this BodyParts3D concept
+FMA54440,right upper eyelid,Find a licensed mesh matching this BodyParts3D concept
+FMA54441,left upper eyelid,Find a licensed mesh matching this BodyParts3D concept
+FMA54443,right lower eyelid,Find a licensed mesh matching this BodyParts3D concept
+FMA54444,left lower eyelid,Find a licensed mesh matching this BodyParts3D concept
+FMA54449,right eye,Find a licensed mesh matching this BodyParts3D concept
+FMA54450,left eye,Find a licensed mesh matching this BodyParts3D concept
+FMA54545,head proper,Find a licensed mesh matching this BodyParts3D concept
+FMA54667,right orbital compartment,Find a licensed mesh matching this BodyParts3D concept
+FMA54668,left orbital compartment,Find a licensed mesh matching this BodyParts3D concept
+FMA55021,soft palate,Find a licensed mesh matching this BodyParts3D concept
+FMA55022,uvula,Find a licensed mesh matching this BodyParts3D concept
+FMA55675,neuraxis,Find a licensed mesh matching this BodyParts3D concept
+FMA58099,wall of right eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58100,wall of left eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58105,fibrous layer of right eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58106,fibrous layer of left eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58107,vascular layer of right eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58108,vascular layer of left eyeball,Find a licensed mesh matching this BodyParts3D concept
+FMA58401,investing fascia of right upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58405,investing fascia of right free upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58406,investing fascia of left free upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58418,investing fascia of right lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58419,investing fascia of left lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58429,investing fascia of right free lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58430,investing fascia of left free lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA58448,investing fascia of right wrist,Find a licensed mesh matching this BodyParts3D concept
+FMA58449,investing fascia of left wrist,Find a licensed mesh matching this BodyParts3D concept
+FMA58575,investing fascia of right forearm,Find a licensed mesh matching this BodyParts3D concept
+FMA58576,investing fascia of left forearm,Find a licensed mesh matching this BodyParts3D concept
+FMA58742,investing fascia of right thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA58743,investing fascia of left thigh,Find a licensed mesh matching this BodyParts3D concept
+FMA59368,right lacrimal apparatus,Find a licensed mesh matching this BodyParts3D concept
+FMA59369,left lacrimal apparatus,Find a licensed mesh matching this BodyParts3D concept
+FMA59398,mandibular part of mouth,Find a licensed mesh matching this BodyParts3D concept
+FMA59399,maxillary part of mouth,Find a licensed mesh matching this BodyParts3D concept
+FMA59515,external nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59516,root of nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59517,dorsum of nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59538,cartilaginous skeleton of nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59637,internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59654,osseous skeleton of nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59655,osseous skeleton of external nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59656,osseous skeleton of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59665,septum of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59668,wall of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59671,right lateral wall of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59672,left lateral wall of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59748,right side of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59749,left side of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59754,wall of right side of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59755,wall of left side of internal nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59836,cartilaginous skeleton of external nose,Find a licensed mesh matching this BodyParts3D concept
+FMA59837,bony part of nasal septum,Find a licensed mesh matching this BodyParts3D concept
+FMA59838,cartilaginous part of nasal septum,Find a licensed mesh matching this BodyParts3D concept
+FMA59992,faucial part of mouth,Find a licensed mesh matching this BodyParts3D concept
+FMA60116,nasal skeleton,Find a licensed mesh matching this BodyParts3D concept
+FMA60118,skeleton of nasal septum,Find a licensed mesh matching this BodyParts3D concept
+FMA60325,right thumb,Find a licensed mesh matching this BodyParts3D concept
+FMA60326,left thumb,Find a licensed mesh matching this BodyParts3D concept
+FMA60327,right little finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60328,left little finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60329,right ring finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60330,left ring finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60331,right middle finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60332,left middle finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60333,right index finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60334,left index finger,Find a licensed mesh matching this BodyParts3D concept
+FMA60335,right big toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60336,left big toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60337,right second toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60338,left second toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60339,right third toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60340,left third toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60341,right fourth toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60342,left fourth toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60343,right little toe,Find a licensed mesh matching this BodyParts3D concept
+FMA60344,left little toe,Find a licensed mesh matching this BodyParts3D concept
+FMA61064,right lacrimal duct,Find a licensed mesh matching this BodyParts3D concept
+FMA61065,left lacrimal duct,Find a licensed mesh matching this BodyParts3D concept
+FMA61068,right hand proper,Find a licensed mesh matching this BodyParts3D concept
+FMA61069,left hand proper,Find a licensed mesh matching this BodyParts3D concept
+FMA61472,right pectoral part of chest,Find a licensed mesh matching this BodyParts3D concept
+FMA61473,left pectoral part of chest,Find a licensed mesh matching this BodyParts3D concept
+FMA61670,skeleton of mouth,Find a licensed mesh matching this BodyParts3D concept
+FMA61680,abdomen proper,Find a licensed mesh matching this BodyParts3D concept
+FMA61681,back of abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA61732,right parietal part of head,Find a licensed mesh matching this BodyParts3D concept
+FMA61733,left parietal part of head,Find a licensed mesh matching this BodyParts3D concept
+FMA61819,left cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA61991,trunk of right middle cerebral artery,Find a licensed mesh matching this BodyParts3D concept
+FMA61992,forebrain,Find a licensed mesh matching this BodyParts3D concept
+FMA62000,telencephalon,Find a licensed mesh matching this BodyParts3D concept
+FMA62001,diencephalon,Find a licensed mesh matching this BodyParts3D concept
+FMA62003,metencephalon,Find a licensed mesh matching this BodyParts3D concept
+FMA62009,epithalamus,Find a licensed mesh matching this BodyParts3D concept
+FMA62028,intermediate hypothalamic region,Find a licensed mesh matching this BodyParts3D concept
+FMA67292,right cerebral hemisphere,Find a licensed mesh matching this BodyParts3D concept
+FMA67687,hindbrain,Find a licensed mesh matching this BodyParts3D concept
+FMA67994,intrapulmonary part of right pulmonary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA67995,intrapulmonary part of left pulmonary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68002,intrapulmonary part of right superior pulmonary vein,Find a licensed mesh matching this BodyParts3D concept
+FMA68003,intrapulmonary part of right inferior pulmonary vein,Find a licensed mesh matching this BodyParts3D concept
+FMA68004,intrapulmonary part of left superior pulmonary vein,Find a licensed mesh matching this BodyParts3D concept
+FMA68005,intrapulmonary part of left inferior pulmonary vein,Find a licensed mesh matching this BodyParts3D concept
+FMA68016,intrahepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA68193,medial segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68194,lateral segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68196,middle lobar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68198,left upper lobar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68200,right lower lobar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68201,left lower lobar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68317,superior division of upper lobe part of left bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA68318,inferior division of upper lobe part of left bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA68319,inferomedial part of right bronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA68658,inferomedial branch of right pulmonary artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68659,apicoposterior division of right upper lobar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68843,antero-medial basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68845,right basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA68846,left basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA69566,trunk of right lateral plantar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA69567,trunk of left lateral plantar artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70347,right thyrocervical artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70348,left thyrocervical artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70351,right costocervical artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70352,left costocervical artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70441,anterior segmental hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70444,posterior segmental hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70448,medial segmental hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA70451,lateral segmental hepatic artery,Find a licensed mesh matching this BodyParts3D concept
+FMA7088,heart,Find a licensed mesh matching this BodyParts3D concept
+FMA7096,right atrium,Find a licensed mesh matching this BodyParts3D concept
+FMA7097,left atrium,Find a licensed mesh matching this BodyParts3D concept
+FMA7098,right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA7101,left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA71102,right upper urinary tract,Find a licensed mesh matching this BodyParts3D concept
+FMA71103,left upper urinary tract,Find a licensed mesh matching this BodyParts3D concept
+FMA71132,gastrointestinal tract,Find a licensed mesh matching this BodyParts3D concept
+FMA71221,axial skeleton,Find a licensed mesh matching this BodyParts3D concept
+FMA7152,alimentary system,Find a licensed mesh matching this BodyParts3D concept
+FMA7154,head,Find a licensed mesh matching this BodyParts3D concept
+FMA7155,neck,Find a licensed mesh matching this BodyParts3D concept
+FMA7157,nervous system,Find a licensed mesh matching this BodyParts3D concept
+FMA7158,respiratory system,Find a licensed mesh matching this BodyParts3D concept
+FMA7159,urinary system,Find a licensed mesh matching this BodyParts3D concept
+FMA7160,genital system,Find a licensed mesh matching this BodyParts3D concept
+FMA7161,cardiovascular system,Find a licensed mesh matching this BodyParts3D concept
+FMA7165,right side of heart,Find a licensed mesh matching this BodyParts3D concept
+FMA7166,left side of heart,Find a licensed mesh matching this BodyParts3D concept
+FMA7181,trunk,Find a licensed mesh matching this BodyParts3D concept
+FMA7184,lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA7185,right upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA71857,right hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA71858,left hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA7186,left upper limb,Find a licensed mesh matching this BodyParts3D concept
+FMA71861,anterior tributary of right hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA71862,posterior tributary of right hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA71863,lateral tributary of left hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA71864,medial tributary of left hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA7187,right lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA7188,left lower limb,Find a licensed mesh matching this BodyParts3D concept
+FMA71891,hepatic biliary tree,Find a licensed mesh matching this BodyParts3D concept
+FMA7197,liver,Find a licensed mesh matching this BodyParts3D concept
+FMA7200,small intestine,Find a licensed mesh matching this BodyParts3D concept
+FMA7201,large intestine,Find a licensed mesh matching this BodyParts3D concept
+FMA72062,pelvic skeleton,Find a licensed mesh matching this BodyParts3D concept
+FMA72063,set of cervical vertebrae,Find a licensed mesh matching this BodyParts3D concept
+FMA72064,set of thoracic vertebrae,Find a licensed mesh matching this BodyParts3D concept
+FMA72065,set of lumbar vertebrae,Find a licensed mesh matching this BodyParts3D concept
+FMA7207,jejunum,Find a licensed mesh matching this BodyParts3D concept
+FMA7208,ileum,Find a licensed mesh matching this BodyParts3D concept
+FMA7216,outflow part of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA7234,tricuspid valve,Find a licensed mesh matching this BodyParts3D concept
+FMA7235,mitral valve,Find a licensed mesh matching this BodyParts3D concept
+FMA7236,aortic valve,Find a licensed mesh matching this BodyParts3D concept
+FMA7246,pulmonary valve,Find a licensed mesh matching this BodyParts3D concept
+FMA7259,papillary muscle of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA72952,orbital part of right eye,Find a licensed mesh matching this BodyParts3D concept
+FMA72953,orbital part of left eye,Find a licensed mesh matching this BodyParts3D concept
+FMA72969,right frontal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72970,left frontal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72971,right temporal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72972,left temporal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72973,right parietal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72974,left parietal lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72979,integumentary system,Find a licensed mesh matching this BodyParts3D concept
+FMA72980,right limbic lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA72981,left limbic lobe,Find a licensed mesh matching this BodyParts3D concept
+FMA73055,anterior part of right knee,Find a licensed mesh matching this BodyParts3D concept
+FMA73056,anterior part of left knee,Find a licensed mesh matching this BodyParts3D concept
+FMA73086,right foot proper,Find a licensed mesh matching this BodyParts3D concept
+FMA73087,left foot proper,Find a licensed mesh matching this BodyParts3D concept
+FMA7309,right lung,Find a licensed mesh matching this BodyParts3D concept
+FMA7310,left lung,Find a licensed mesh matching this BodyParts3D concept
+FMA73103,posterior thoracic wall,Find a licensed mesh matching this BodyParts3D concept
+FMA7333,upper lobe of right lung,Find a licensed mesh matching this BodyParts3D concept
+FMA7337,lower lobe of right lung,Find a licensed mesh matching this BodyParts3D concept
+FMA7338,right apical bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7339,right posterior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7359,right anterior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7360,medial bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7361,lateral bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7362,right posterior basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7363,right lateral basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7364,right anterior basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7365,right medial basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7366,right superior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7370,upper lobe of left lung,Find a licensed mesh matching this BodyParts3D concept
+FMA73703,wall of right side of heart,Find a licensed mesh matching this BodyParts3D concept
+FMA73704,wall of left side of heart,Find a licensed mesh matching this BodyParts3D concept
+FMA7371,lower lobe of left lung,Find a licensed mesh matching this BodyParts3D concept
+FMA7372,apicoposterior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7373,left anterior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7374,superior lingular bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7375,inferior lingular bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7376,left superior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7377,left medial basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7378,left anterior basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7379,left lateral basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7380,left posterior basal bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7383,middle lobe of lung,Find a licensed mesh matching this BodyParts3D concept
+FMA7385,left apical bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7386,left posterior bronchopulmonary segment,Find a licensed mesh matching this BodyParts3D concept
+FMA7393,tracheobronchial tree,Find a licensed mesh matching this BodyParts3D concept
+FMA7395,right main bronchus,Find a licensed mesh matching this BodyParts3D concept
+FMA74657,integument,Find a licensed mesh matching this BodyParts3D concept
+FMA7480,rib cage,Find a licensed mesh matching this BodyParts3D concept
+FMA7481,skeletal system of thorax,Find a licensed mesh matching this BodyParts3D concept
+FMA7482,musculoskeletal system,Find a licensed mesh matching this BodyParts3D concept
+FMA7483,axial skeletal system,Find a licensed mesh matching this BodyParts3D concept
+FMA7485,sternum,Find a licensed mesh matching this BodyParts3D concept
+FMA75007,cavity of neuraxis,Find a licensed mesh matching this BodyParts3D concept
+FMA7563,body compartment,Find a licensed mesh matching this BodyParts3D concept
+FMA7647,spinal cord,Find a licensed mesh matching this BodyParts3D concept
+FMA78435,musculature of anterior abdominal wall,Find a licensed mesh matching this BodyParts3D concept
+FMA79063,deep fascial system,Find a licensed mesh matching this BodyParts3D concept
+FMA79065,patellar part of right knee,Find a licensed mesh matching this BodyParts3D concept
+FMA79066,patellar part of left knee,Find a licensed mesh matching this BodyParts3D concept
+FMA79181,skeleton of right hand proper,Find a licensed mesh matching this BodyParts3D concept
+FMA79182,skeleton of left hand proper,Find a licensed mesh matching this BodyParts3D concept
+FMA79269,content of thorax,Find a licensed mesh matching this BodyParts3D concept
+FMA79273,content of mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79274,content of superior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79275,content of inferior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79276,content of anterior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79277,content of posterior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79278,content of middle mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA79876,brainstem,Find a licensed mesh matching this BodyParts3D concept
+FMA82672,superior systemic venous tree,Find a licensed mesh matching this BodyParts3D concept
+FMA82673,inferior systemic venous tree,Find a licensed mesh matching this BodyParts3D concept
+FMA83447,myocardium of right ventricle proper,Find a licensed mesh matching this BodyParts3D concept
+FMA83448,myocardium of left ventricle proper,Find a licensed mesh matching this BodyParts3D concept
+FMA83902,midbrain tectum,Find a licensed mesh matching this BodyParts3D concept
+FMA84842,free wall of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA84850,free wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA84856,subendocardial layer of myocardium of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA84857,subendocardial layer of myocardium of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA84931,myocardium of free wall of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA84932,myocardium of free wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA85008,compartment of thorax,Find a licensed mesh matching this BodyParts3D concept
+FMA85031,compartment of abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA85055,right pulmopleural compartment,Find a licensed mesh matching this BodyParts3D concept
+FMA85056,left pulmopleural compartment,Find a licensed mesh matching this BodyParts3D concept
+FMA86056,myocardial zone 4,Find a licensed mesh matching this BodyParts3D concept
+FMA86063,myocardial zone 11,Find a licensed mesh matching this BodyParts3D concept
+FMA86064,myocardial zone 12,Find a licensed mesh matching this BodyParts3D concept
+FMA8617,right apical segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8619,right posterior segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8627,right superior segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8630,right anterior basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8631,right lateral basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8632,right posterior basal segmental artery,Find a licensed mesh matching this BodyParts3D concept
+FMA8655,right upper lobar vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8656,middle lobar vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8657,left upper lobar vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8658,lingular vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8661,right apical segmental vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8664,lateral segmental vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8665,medial segmental vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8666,apicoposterior segmental vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8671,right common basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8672,right superior basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8674,right inferior basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8676,left common basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8677,left superior basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA8679,left inferior basal vein,Find a licensed mesh matching this BodyParts3D concept
+FMA86917,musculature of abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA87178,myocardium of lateral wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA87179,myocardium of inferior wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA87542,anterior thoracic wall,Find a licensed mesh matching this BodyParts3D concept
+FMA87543,anterior chest wall,Find a licensed mesh matching this BodyParts3D concept
+FMA87552,posterior chest,Find a licensed mesh matching this BodyParts3D concept
+FMA87598,skeletal system of trunk,Find a licensed mesh matching this BodyParts3D concept
+FMA9140,thoracic vertebral column,Find a licensed mesh matching this BodyParts3D concept
+FMA9348,subaortic curtain of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9352,papillary muscle of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9473,outflow part of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9496,fibrous skeleton of heart,Find a licensed mesh matching this BodyParts3D concept
+FMA9498,fibrous ring of mitral valve,Find a licensed mesh matching this BodyParts3D concept
+FMA9533,wall of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9535,myocardium of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9550,outflow part of right atrium,Find a licensed mesh matching this BodyParts3D concept
+FMA9551,outflow part of left atrium,Find a licensed mesh matching this BodyParts3D concept
+FMA9552,inflow part of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9553,anterior wall of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9555,inferior wall of right ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9556,wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9558,myocardium of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9560,anterior wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9561,inferior wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9563,lateral wall of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9564,inflow part of left ventricle,Find a licensed mesh matching this BodyParts3D concept
+FMA9576,thorax,Find a licensed mesh matching this BodyParts3D concept
+FMA9577,abdomen,Find a licensed mesh matching this BodyParts3D concept
+FMA9578,pelvis,Find a licensed mesh matching this BodyParts3D concept
+FMA9579,perineum,Find a licensed mesh matching this BodyParts3D concept
+FMA9584,peritoneum,Find a licensed mesh matching this BodyParts3D concept
+FMA9607,thymus,Find a licensed mesh matching this BodyParts3D concept
+FMA9668,endocrine system,Find a licensed mesh matching this BodyParts3D concept
+FMA9713,right hand,Find a licensed mesh matching this BodyParts3D concept
+FMA9714,left hand,Find a licensed mesh matching this BodyParts3D concept
+FMA9826,mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9827,superior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9828,inferior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9838,anterior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9839,middle mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9840,posterior mediastinum,Find a licensed mesh matching this BodyParts3D concept
+FMA9908,peritoneal sac,Find a licensed mesh matching this BodyParts3D concept
