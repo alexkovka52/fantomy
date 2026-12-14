@@ -117,6 +117,10 @@ for(const [reg,main] of Object.entries({
    hraTitles9['vhf_'+reg+'_'+side]='muscular|lower|'+labels.join('|');
  }
 }
+for(const sex of ['F','M']){
+ hraTitles9['adipose'+sex+'11']='skin6|abd7|Подкожный жир живота · участки|Țesut adipos subcutanat abdominal · regiuni|Abdominal subcutaneous fat · regions|Tela subcutanea abdominis';
+ hraTitles9['mainbronchus'+sex+'11']='resp6|thorax7|Хрящи главных бронхов|Cartilajele bronhiilor principale|Main bronchial cartilages|Cartilagines bronchiales';
+}
 Object.assign(detailItems,hra9[1]);
 for(const [key,g] of Object.entries(hra9[0])){
  register9(key,g,hraTitles9[key]);
@@ -124,6 +128,8 @@ for(const [key,g] of Object.entries(hra9[0])){
  for(const id of g.ids){
    const e=model4(id);
    universe4.push(e);
+   // Existing lung scenes already contain a collective bronchial cartilage mesh.
+   if(g.detachedCartilage){if(g.sex==='f')femaleIds8.add(id);continue}
    if(g.detached)continue;
    (pools[g.layer]??=new Map()).set(id,e);
    if(g.sex==='f')femaleIds8.add(id);
@@ -202,6 +208,17 @@ for(const e of universe4)if(e.g?.endsWith('10')){
    const [,,ru,ro,en,la]=hraTitles9[e.g].split('|');
    if(en===e.en)Object.assign(e,{ru,ro,la,termSource:'HRA / TA2',review9:'editorial'});
  }
+}
+for(const e of Object.values(hra9[1]))if(e.g.endsWith('11')){
+ const descriptions={
+  'Cartilage of right main bronchus':['Хрящ правого главного бронха','Cartilajul bronhiei principale drepte'],
+  'Cartilage of left main bronchus':['Хрящ левого главного бронха','Cartilajul bronhiei principale stângi'],
+  'subcutaneous abdominal adipose tissue umbilicus area':['Подкожный жир живота · область пупка','Țesut adipos subcutanat abdominal · regiunea ombilicală'],
+  'subcutaneous abdominal adipose tissue RUQ area':['Подкожный жир живота · правый верхний квадрант','Țesut adipos subcutanat abdominal · cadranul superior drept'],
+  'subcutaneous abdominal adipose tissue LUQ area':['Подкожный жир живота · левый верхний квадрант','Țesut adipos subcutanat abdominal · cadranul superior stâng']
+ };
+ const pair=descriptions[e.en];
+ if(pair)Object.assign(e,{ru:pair[0],ro:pair[1],review9:'candidate',termSource:'HRA label, editorial translation'});
 }
 label9('bones','Кости|Oase|Bones|Ossa');
 label9('heart','Сердце · детали клапанов и мышц|Inimă · detalii valvulare și musculare|Heart · valve and muscle details|Cor · valvae et musculi');

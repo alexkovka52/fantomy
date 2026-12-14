@@ -118,10 +118,11 @@ function draw(picking=false){if(!gl)return;const ratio=pixel4(),w=Math.max(1,Mat
  const s=viewScale/extent;gl.uniform3f(uni.scale,s*Math.min(1,h/w),s*Math.min(1,w/h),1/4000);gl.uniform1i(uni.pick,picking?1:0);gl.uniform1f(uni.dotSize,ratio*(matchMedia('(pointer:coarse)').matches?22:16));
  gl.uniform1i(uni.marker,0);const opacity=Number($('opacity').value)/100;
   const transparent=!picking&&!examState&&opacity<1;
-  const order=visible.map((e,i)=>({e,i}));if(transparent){const depth=e=>{const g=geo.get(e.id);return g?((g.lo[0]+g.hi[0])*Math.sin(yaw)+(g.lo[1]+g.hi[1])*Math.cos(yaw))*Math.cos(pitch)+(g.lo[2]+g.hi[2])*Math.sin(pitch):0};order.sort((a,b)=>Number(b.e.id===sel?.id)-Number(a.e.id===sel?.id)||depth(b.e)-depth(a.e));gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}
-  if(window.skinFade8)order.sort((a,b)=>Number(isSkin9(a.e))-Number(isSkin9(b.e)));order.forEach(({e,i})=>{const g=geo.get(e.id);if(!g||outside10(g,w,h,s)||picking&&window.skinFade8&&isSkin9(e)&&visible.length>1)return;const code=i+1;
+  const order=window.order11?order11(visible,transparent,picking):visible.map((e,i)=>({e,i}));if(transparent){const depth=e=>{const g=geo.get(e.id);return g?((g.lo[0]+g.hi[0])*Math.sin(yaw)+(g.lo[1]+g.hi[1])*Math.cos(yaw))*Math.cos(pitch)+(g.lo[2]+g.hi[2])*Math.sin(pitch):0};order.sort((a,b)=>Number(b.e.id===sel?.id)-Number(a.e.id===sel?.id)||depth(b.e)-depth(a.e));gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}
+
+  if(transparent&&window.skinFade8)order.sort((a,b)=>Number(isSkin9(a.e))-Number(isSkin9(b.e)));order.forEach(({e,i})=>{const g=geo.get(e.id);if(!g||outside10(g,w,h,s)||picking&&window.skinFade8&&isSkin9(e)&&visible.length>1)return;const code=i+1;
  const chosen=examState?.current?examState.type!=='find'&&examState.current.id===e.id:sel?.id===e.id;
- const skinFade=!picking&&window.skinFade8&&isSkin9(e)&&visible.length>1;if(skinFade){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}const translucent=skinFade||transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,skinFade?.16:translucent?opacity:1);
+ const skinFade=!picking&&window.skinFade8&&isSkin9(e)&&visible.length>1;const faded=!picking&&!chosen&&window.faded11?.(e.id);if(skinFade||faded){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}const translucent=skinFade||faded||transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,skinFade?.16:faded?.23:translucent?opacity:1);
   gl.uniform3fv(uni.color,picking?[(code&255)/255,(code>>8)/255,0]:detail?dTint(e):chosen?[.22,.78,1]:(e.tint9||colors[e.layer]||dTint(e)));
  gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);if(g.elements){gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.elements);gl.drawElements(gl.TRIANGLES,g.count,g.type,0)}else gl.drawArrays(gl.TRIANGLES,0,g.count)});gl.depthMask(true);gl.disable(gl.BLEND);
  const target=examState?.type==='visual'?examState.current:null;
@@ -431,9 +432,9 @@ let favorites4=new Set(),onlyFav4=false;try{favorites4=new Set(JSON.parse(read4(
 const hidden4=new Set();let depth4=0;
 let qualityMode4='auto';
 let adaptive4=matchMedia('(max-width:850px)').matches?1.25:1.7,previous4=0,slow4=0,fast4=0;
-function adapt4(t){const d=t-previous4;previous4=t;if(qualityMode4!=='auto'||d>180)return;
+function adapt4(t){const d=t-previous4;previous4=t;if(qualityMode4!=='auto'||d>2000||document.hidden){slow4=fast4=0;return}
  slow4=d>35?slow4+1:0;fast4=d<19?fast4+1:0;
- if(slow4>=5){adaptive4=Math.max(.65,Math.min(adaptive4,devicePixelRatio||1)*.85);slow4=0}
+ if(slow4>=(d>180?3:5)){adaptive4=Math.max(.65,Math.min(adaptive4,devicePixelRatio||1)*.85);slow4=0}
  if(fast4>=30){adaptive4=Math.min(2,adaptive4+.1);fast4=0}}
 function pixel4(){return Math.min(devicePixelRatio||1,({low:.8,medium:1.3,high:2,auto:adaptive4})[qualityMode4]||1.5)}
 function sceneTitle4(k){const title=k==='archive'||!detailGroups[k]||!title4[k]?tr('archive'):lang4==='ru'?detailGroups[k].title:title4[k].split('|')[languages4.indexOf(lang4)-1];return (title||"").replace(/^VHF · /,'').replace(/\s*·\s*(?:♀|♂|BodyParts3D|HRA|Allen|VH_|VHF).*$/i,'')}
@@ -613,17 +614,17 @@ async function toggleFull6(on){applyFull6(on);if(on){try{await app6.requestFulls
 full6.onclick=()=>toggleFull6(!app6.classList.contains('max4'));document.addEventListener('fullscreenchange',()=>{native6=!!document.fullscreenElement;applyFull6(native6)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&app6.classList.contains('max4'))toggleFull6(false)});
 const cutBox6=document.createElement('div');cutBox6.id='cut6';const direction6=document.createElement('select'),offset6=document.createElement('input');offset6.type='range';offset6.min=0;offset6.max=100;offset6.value=50;cutBox6.append(direction6,offset6);$('viewport4').append(cutBox6);
-const sectionButton6=button4('',()=>{cutBox6.hidden=!cutBox6.hidden;if(!cutBox6.hidden&&state4.id&&state4.mode!=='solo'){state4.mode='solo';panel4();render4()}});
+const sectionButton6=button4('',()=>{cutBox6.hidden=!cutBox6.hidden;if(!cutBox6.hidden&&state4.id&&state4.mode!=='solo'&&state4.mode!=='overview'){state4.mode='solo';panel4();render4()}});
 bottom6.after(sectionButton6);cutBox6.hidden=true;
 function resetClip6(){direction6.value='off6';window.clipPlane6=[0,0,0,0];cutBox6.hidden=true}
 function slice6(){const axis={ax6:2,cor6:1,sag6:0}[direction6.value],g=geo.get(state4.id);window.clipPlane6=[0,0,0,0];if(g&&axis!==undefined){const p=window.clipPlane6;p[axis]=1;p[3]=g.lo[axis]+(g.hi[axis]-g.lo[axis])*Number(offset6.value)/100}draw()}
 direction6.onchange=offset6.oninput=slice6;
-let last6=null;window.syncTools6=function(){const id=state4.id;if(last6!==id||state4.mode!=='solo')resetClip6();last6=id;
+let last6=null;window.syncTools6=function(){const id=state4.id;if(state4.mode!=='overview'&&(last6!==id||state4.mode!=='solo'))resetClip6();last6=id;
  bottom6.disabled=!index.has(id)||!!state4.quiz;bottom6.textContent=tr(state4.mode==='body'?'backTo':'body6');bottom6.title=tr(index.has(id)?'body6':'unavailable');sectionButton6.disabled=!vesselIds6.has(id)||!!state4.quiz};
 bottom6.onclick=()=>{if(!index.has(state4.id))return;state4.mode=state4.mode==='body'?'solo':'body';panel4();render4()};
 const circ6=button4('',()=>{layers5.clear();layers5.add('bone');layers5.add('vessel');openBody5()});window.circ6=circ6;overviewButton5.after(circ6);
 const wallLink6=document.createElement('a');wallLink6.target='_blank';wallLink6.rel='noopener';wallLink6.href='https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels';cutBox6.append(wallLink6);
-function translate6(){leave6.textContent=tr('exit6');sectionButton6.textContent=direction6.ariaLabel=offset6.ariaLabel=tr('section6');circ6.textContent=tr('circulation6');wallLink6.textContent=tr('wall6');const selected=direction6.value||'off6';direction6.replaceChildren(...['off6','ax6','cor6','sag6'].map(k=>new Option(tr(k),k)));direction6.value=selected;window.syncTools6()}
+function translate6(){leave6.textContent=tr('exit6');sectionButton6.textContent=direction6.ariaLabel=offset6.ariaLabel=tr('section6');circ6.textContent=tr('circulation6');wallLink6.textContent=tr('wall6');const selected=direction6.value||'off6';direction6.replaceChildren(...['off6','ax6','cor6','sag6','oblique11'].map(k=>new Option(tr(k),k)));direction6.value=selected;window.syncTools6()}
 sys5.onchange=()=>filtered5(true);sys5.value=currentSys6();refresh5();
 Object.assign(i18n4,{related6:'Связи в BodyParts3D|Relații în BodyParts3D|BodyParts3D relationships|Relationes in BodyParts3D',parent6:'Родительская запись|Înregistrare părinte|Parent record|Structura superior',child6:'Дочерняя запись|Înregistrare subordonată|Child record|Structura subordinata',clipInfo6:'Плоскость пересекает исходную 3D-поверхность. Оси заданы относительно тела.|Planul intersectează suprafața 3D originală. Axele sunt raportate la corp.|The plane clips the original surface in body coordinates.|Planum superficiem originalem secundum axes corporis secat.'});
 const originalPanel6=panel4;
@@ -819,4 +820,5 @@ const translateHelp8=locale8;locale8=function(){translateHelp8();helpHome8.textC
 <script src="learning.js"></script>
 <script src="sync.js"></script>
 <script src="account.js"></script>
+<script src="body.js"></script>
 </html>

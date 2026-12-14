@@ -99,3 +99,16 @@
 #results4 .group10{margin:12px 0 5px}
 #atlas4 #results4 button{border-radius:0}
 @media(max-width:850px){#tree10 summary{min-height:44px}#tools4{scrollbar-width:none}#desk4:has(#left4:not([hidden])) #quick10{visibility:hidden}}
+#bodyLayers5.body11{min-width:0;gap:6px}
+.body11 small{color:var(--muted);font-size:var(--small)}
+.body11 summary{padding:10px 0;cursor:pointer}
+.body11 select,.body11 details>button{width:100%;max-width:100%;margin-block:3px}
+.row11{display:grid;grid-template-columns:minmax(0,1fr) auto 40px;align-items:center;border-bottom:1px solid var(--line);gap:3px}
+#bodyLayers5 .row11 label{font-size:var(--small);overflow-wrap:anywhere;min-height:44px}
+#bodyLayers5 .row11 input{width:17px;flex:none}
+#bodyLayers5 .row11 button{font-size:var(--small);padding:4px;min-height:40px;width:auto}
+#bodyLayers5 .row11 button[aria-pressed=true]{color:var(--cyan);border-color:currentColor}
+#results4 .result11{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:stretch;gap:2px}
+#results4 .result11 button:last-child{min-height:44px;text-align:center;font-size:19px;padding:0}
+#cut6 input{max-width:100%}
+#cut6:not([hidden]){max-height:44dvh;overflow:auto}

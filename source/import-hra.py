@@ -97,6 +97,8 @@ def import_object(key, src):
         ident = f'{key}_{mesh}'
         assert ident not in items
         extras = node.get('extras',{})
+        if 'includeOntology' in src and extras.get('ontologyid') not in src['includeOntology']:
+            continue
         name = extras.get('label') or ''
         if name=='-' or name.startswith(('VH_','SBU_')):
             name = ''
@@ -120,6 +122,8 @@ before = mode.read_bytes()
 try:
     mode.write_text('const localPacks9 = true;\n',encoding='ascii')
     subprocess.run(['node',str(root/'source/audit.cjs')],check=True)
+    for suite in ('catalog', 'body'):
+        subprocess.run(['node',str(root/'source'/f'{suite}.cjs'),'--report'],check=True)
 except BaseException:
     mode.write_bytes(before)
     raise

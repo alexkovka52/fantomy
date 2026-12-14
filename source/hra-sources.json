@@ -631,5 +631,69 @@
     "license": "CC BY 4.0",
     "sex": "m",
     "layer": "organ"
+  },
+  "adiposeF11": {
+    "file": "3d-vh-f-adipose.glb",
+    "version": "v1.0",
+    "gitBlob": "d53a69bfda862d4d96de7edb7b284c1d54fd1f4c",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/adipose-female/v1.0/raw/3d-vh-f-adipose.glb",
+    "doi": "https://doi.org/10.48539/HBM747.MSDM.942",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "adiposeM11": {
+    "file": "3d-vh-m-adipose.glb",
+    "version": "v1.0",
+    "gitBlob": "088d9b8d8d15468d565d4cc344f70a4a8c1b4b34",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/adipose-male/v1.0/raw/3d-vh-m-adipose.glb",
+    "doi": "https://doi.org/10.48539/HBM344.KNDS.959",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "mainbronchusF11": {
+    "file": "3d-vh-f-main-bronchus.glb",
+    "version": "v1.1",
+    "gitBlob": "5a75a92199d82d17b26fe5ff3f00d009391f0315",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/main-bronchus-female/v1.1/raw/3d-vh-f-main-bronchus.glb",
+    "doi": "https://doi.org/10.48539/HBM266.CXBT.375",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "resp6",
+    "includeOntology": [
+      "FMA:13143",
+      "FMA:13144"
+    ],
+    "detachedCartilage": true
+  },
+  "mainbronchusM11": {
+    "file": "3d-vh-m-main-bronchus.glb",
+    "version": "v1.1",
+    "gitBlob": "b2f01952521d24843ed3b5d325630a8f01de5dfe",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/main-bronchus-male/v1.1/raw/3d-vh-m-main-bronchus.glb",
+    "doi": "https://doi.org/10.48539/HBM373.XHXV.928",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "resp6",
+    "includeOntology": [
+      "FMA:13143",
+      "FMA:13144"
+    ],
+    "detachedCartilage": true
   }
 }

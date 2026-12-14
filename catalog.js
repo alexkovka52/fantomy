@@ -45,15 +45,19 @@ function side10(e){
  return /^right\b|\(right\)/i.test(s)||e.side==='r'?'right8':/^left\b|\(left\)/i.test(s)||e.side==='l'?'left8':'';
 }
 function type10(e){
- const sys=systems10.get(primary10(e)),name=e.original||e.en||'';
+ const sys=window.bodySystem11?.(e.id)||systems10.get(primary10(e)),name=e.original||e.en||'';
  if(e.layer==='vessel'||/\b(artery|vein|vessel|arteries|veins)\b/i.test(name))return 'vessel';
- if(e.layer==='nerve'||/\bnerve\b/i.test(name))return 'nerve';
+ if(sys==='neuro6'||e.layer==='nerve'||/\bnerve\b/i.test(name))return 'nerve';
  if(e.layer==='muscle'||sys==='muscular'||/\bmuscle\b/i.test(name))return 'muscle';
- if(e.layer==='bone'||/\bbone\b|^((left|right) )?femur$/i.test(name))return 'bone';
+ if(sys==='skeletal'||e.layer==='bone'||/\bbone\b|^((left|right) )?femur$/i.test(name))return 'bone';
  if(/\b(ligament|joint|tendon)\b/i.test(name)||sys==='joints6'||sys==='tendon6')return 'joints6';
  return sys&&sys!=='skeletal'?'organ':'parts10';
 }
 function concept10(e){
+ if(/^adipose[FM]11$/.test(e.g)){
+   const zone={'subcutaneous abdominal adipose tissue umbilicus area':'umbilicus','subcutaneous abdominal adipose tissue RUQ area':'ruq','subcutaneous abdominal adipose tissue LUQ area':'luq'}[e.en];
+   if(zone)return 'adipose:abdomen:'+zone;
+ }
  const code=(e.ontology||e.fma||'').replace(':','');
  if(/^(FMA|UBERON)\d+$/.test(code)&&e.review9!=='conflict'){
    // Protect laterality when the source has only a generic ontology term.
@@ -95,7 +99,7 @@ function groupNames10(k){
  return [detailGroups[k].title,...(title4[k]||'').split('|')].map(s=>s.replace(/\s*·\s*(♀|♂|HRA|BodyParts3D|Allen).*$/i,''));
 }
 // Only explicit concept links are used to align organ-level entries.
-const equivalents10={heartM9:'heart',heartF9:'heart',kidneyML9:'kidney',kidneyMR9:'kidneyR9',lungM9:'lung',kneeFR9:'knee',kneeML9:'kneeFL9',eyeML10:'eye',eyeMR10:'eyeR9',hipM9:'hipF9',vesselsM9:'vesselsF9',skinM9:'skin',liverM10:'liver',pancreasM10:'pancreas',smallintestineM10:'small',spinalcordM10:'spine',spleenM10:'spleenF9',thymusM10:'thymusF9',ureterML10:'ureterFL9',ureterMR10:'ureterFR9',urinarybladderM10:'bladderF9'};
+const equivalents10={mainbronchusM11:"mainbronchusF11",adiposeM11:"adiposeF11",heartM9:'heart',heartF9:'heart',kidneyML9:'kidney',kidneyMR9:'kidneyR9',lungM9:'lung',kneeFR9:'knee',kneeML9:'kneeFL9',eyeML10:'eye',eyeMR10:'eyeR9',hipM9:'hipF9',vesselsM9:'vesselsF9',skinM9:'skin',liverM10:'liver',pancreasM10:'pancreas',smallintestineM10:'small',spinalcordM10:'spine',spleenM10:'spleenF9',thymusM10:'thymusF9',ureterML10:'ureterFL9',ureterMR10:'ureterFR9',urinarybladderM10:'bladderF9'};
 for(const k of Object.keys(detailGroups)){
  if(!title4[k])continue;
  const common=equivalents10[k]||k.replace(/^(both|left|right|ru|rm|rl|lu|ll|airway|thorax)m9$/,'$1f9').replace(/M([LR]?)10$/,(_,side)=>'F'+side+'10');
@@ -145,7 +149,7 @@ function resolve10(r){
  const e=r.group&&linked?.length&&detailGroups[linked.at(-1)].ids.length>1?null:r.models.find(allowed10)||(!linked?r.models[0]:null);
  const k=r.group?(linked||r.scenes.f||r.scenes.m).at(-1):e?primary10(e):null;
  const body=e?forBody10(e):k?nativeBody10(k):null;
- const sys=systems10.get(k),region=(e&&/^FMA2447[45]$/.test(r.key)?'lower':regions10.get(k))||(e&&groups10.get(e.id)?.map(g=>regions10.get(g)).find(Boolean));
+ const sys=(e&&window.bodySystem11?.(e.id))||systems10.get(k),region=(e&&/^FMA2447[45]$/.test(r.key)?'lower':regions10.get(k))||(e&&groups10.get(e.id)?.map(g=>regions10.get(g)).find(Boolean));
  const name=r.reference?(lang4==='en'?r.en:r.la):e?name4(e):sceneTitle4(k);
  const type=e?type10(e):({skeletal:'bone',muscular:'muscle',joints6:'joints6',cardio6:'vessel',neuro6:'nerve'})[sys]||(r.reference?'parts10':'organ');
  return {r,e,k,body,sys,region,name,type,la:e?.la||r.la||(k&&groupNames10(k)[3])};
@@ -222,7 +226,7 @@ list4=function(){
      box.append(el10('small',tr(row.type),'group10'));
    }
    const b=result10(row);b.dataset.type=row.type;if(!active)b.onclick=()=>{pick4(row.e);if(!state4.quiz&&geo.has(row.e.id))focus8.onclick()};
-   box.append(b);
+   box.append(active&&window.contextLink11?contextLink11(row,b):b);
  }
  if(rows.length>state4.cap)box.append(button4(tr('more'),()=>{state4.cap+=60;list4()}));
 };
@@ -294,9 +298,10 @@ function buildTree10(){
  }
  const additional=universe4.filter(e=>allowed10(e)&&!groups10.has(e.id));
  if(additional.length)branch(tree10,tr('general10'),box=>{
-   const types=new Set(additional.map(type10));
+   const classOf=e=>window.bodySystem11?.(e.id)||type10(e);
+   const types=new Set(additional.map(classOf));
    for(const type of types)branch(box,tr(type),group=>{
-     for(const e of additional.filter(e=>type10(e)===type))group.append(button4(name4(e),()=>{tree10.open=false;open10({e,body:window.body10})}));
+     for(const e of additional.filter(e=>classOf(e)===type))group.append(button4(name4(e),()=>{tree10.open=false;open10({e,body:window.body10})}));
    });
  });
 }

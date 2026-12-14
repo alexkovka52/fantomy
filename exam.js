@@ -27,6 +27,11 @@ function options9(el,list,label){
  el.ariaLabel=tr(label);
 }
 function candidates9(){
+ if(scope9.value==='preview11'&&state4.mode==='overview'){
+   const unique=new Map();
+   for(const e of overview5())if(dEligible(model4(e.id)))unique.set(byMesh10.get(e.id).key,model4(e.id));
+   return [...unique.values()];
+ }
  if(scope9.value==='one9')return dEligible(model4(state4.id))?[model4(state4.id)]:[];
  if(scope9.value==='total9')return universe4.filter(e=>dEligible(e)&&allowed10(e));
  const keys=scope9.value==='system9'?(regional7?regions7[region7.value]:taxonomy6[sys5.value]):[state4.key];
@@ -42,7 +47,7 @@ function candidates9(){
 }
 function updateExam9(){
  options9(format9,['locate9','choice9','typed9'],'format9');
- options9(scope9,['scope9','system9','total9',...(dEligible(model4(state4.id))?['one9']:[])],'range9');
+ options9(scope9,[...(state4.mode==='overview'?['preview11']:[]),'scope9','system9','total9',...(dEligible(model4(state4.id))?['one9']:[])],'range9');
  scope9.hidden=format9.hidden=!examMenu5||!!state4.quiz;
  if(examMenu5){
    $('exam4').disabled=!state4.quiz&&!candidates9().length;

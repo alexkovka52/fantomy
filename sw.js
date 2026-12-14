@@ -1,12 +1,12 @@
 'use strict';
 // Publish shell files atomically. A new worker waits for existing study tabs
 // to close. Never intercept credentials, remote scientific sources or API data.
-const version='fantomy-shell-10.2';
+const version='fantomy-shell-11.0';
 const models='fantomy-local-models';
 const files=['./','index.html','fantomy.css','interface.css','fantomy.svg','manifest.webmanifest',
  'icon-192.png','icon-180.png','icon-512.png','icon-maskable.png','privacy.html',
  'model-mode.js','hra-data.js','hra-parts.js','source-meshes.js','term-map.js','terms.js',
- 'atlas.js','exam.js','catalog.js','learning.js','renderer.js','account.js','sync.js','nomenclature.js'];
+ 'atlas.js','exam.js','catalog.js','learning.js','renderer.js','account.js','body.js','sync.js','nomenclature.js'];
 const scope=self.registration.scope,whitelist=new Set(files.map(p=>new URL(p,scope).href));
 self.addEventListener('install',ev=>ev.waitUntil((async()=>{
  const cache=await caches.open(version);

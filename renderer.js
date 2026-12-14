@@ -16,7 +16,8 @@ function outside10(g,w,h,s){
 let markerState10;
 function drawMarkers10(){
  if(!state4.showDots||!visible.length)return;
- const selected=state4.mode==='body'?state4.id:null;
+ if(state4.mode==='overview'&&!state4.id)return;
+ const selected=['overview','body'].includes(state4.mode)?state4.id:null;
  markerBuffer10??=gl.createBuffer();
  gl.bindBuffer(gl.ARRAY_BUFFER,markerBuffer10);
  if(markerState10?.objects!==visible||markerState10.selected!==selected||markerState10.loaded!==geo.size){
@@ -83,4 +84,20 @@ document.addEventListener('visibilitychange',()=>{
 });
 function releaseMarkers10(){
  if(markerBuffer10)gl.deleteBuffer(markerBuffer10);markerState10=null;markerBuffer10=null;
+}
+// Keep original picking indices even when translucent layers draw last.
+// Non-transparent camera motion does not change the submission order.
+let submitted11;
+function order11(objects,transparent,picking){
+ const fade=!picking&&state4.mode==='overview'&&window.fadeKey11?.();
+ if(!transparent&&submitted11?.objects===objects&&submitted11.skin===window.skinFade8&&submitted11.fade===fade&&submitted11.order.length===objects.length)return submitted11.order;
+ const order=objects.map((e,i)=>({e,i}));
+ if(!transparent){
+   if(fade||window.skinFade8){
+     const rank=e=>window.skinFade8&&isSkin9(e)?2:fade&&window.faded11(e.id)?1:0;
+     order.sort((a,b)=>rank(a.e)-rank(b.e));
+   }
+   submitted11={objects,order,skin:window.skinFade8,fade};
+ }
+ return order;
 }
