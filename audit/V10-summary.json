@@ -1,0 +1,16 @@
+{
+  "models": 3634,
+  "scenes": 140,
+  "rendered": 3634,
+  "reference": 7077,
+  "localizationQueue": 2128,
+  "exam": 1496,
+  "pairs": 1207,
+  "paired": 1004,
+  "body": {
+    "bp": 1705,
+    "m": 495,
+    "f": 829
+  },
+  "problems": []
+}

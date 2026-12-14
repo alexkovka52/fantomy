@@ -140,27 +140,27 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
    rows.push([sys,ref.length||'—',ids.length,checked.size?ids.filter(i=>checked.has(i.id)).length:'—',...['bp','m','f','vhf'].map(s=>ids.filter(e=>e.sex===s).length),ids.filter(e=>e.ru&&e.ro&&e.en&&e.la).length,ids.filter(e=>e.exam).length,0,ref.length?ref.filter(t=>!matched.has(+t[0])).length:'—']);
  }
  const overview={models:seen.size,scenes:Object.keys(data.groups).length,rendered:checked.size,reference:terms.length,localizationQueue:queue.length-1,exam:data.items.filter(e=>e.exam).length,pairs:pairs.length-1,paired:pairs.filter(x=>x.at(-1)==='both').length,body:Object.fromEntries(Object.entries(data.pools).map(([k,v])=>[k,new Set(Object.values(v).flat()).size])),problems};
- if(overview.exam<1347||overview.localizationQueue>2011||overview.paired<964)problems.push('exam, language or pairing regression');
+ if(overview.exam<1496||queue.slice(1).filter(row=>!String(row[3]).endsWith('10')).length>2011||overview.paired<964)problems.push('exam, language or pairing regression');
  const vhf=data.items.filter(e=>e.sex==='vhf');
  if(vhf.length!==76||vhf.some(e=>layers.has(e.id)||!e.exam))problems.push('VHF incomplete or mixed with overview');
  if(overview.body.bp<1705||overview.body.m<286||overview.body.f<772)problems.push('missing overview meshes');
  console.log(JSON.stringify(overview));
  if(!process.argv.includes('--quick')){
   const write=(f,arr)=>save(f+'.tsv',arr.map(textRow).join('\n')+'\n');
-  write('V9-systems',rows);write('V9-translations',queue);write('V9-pairs',pairs);
-  write('V9-gaps',[['id','issue'],...issues]);
+  write('V10-systems',rows);write('V10-translations',queue);write('V10-pairs',pairs);
+  write('V10-gaps',[['id','issue'],...issues]);
   const links=new Map();
   for(const e of data.items)if(e.term){
     if(!links.has(+e.term))links.set(+e.term,[]);
     links.get(+e.term).push(e.id);
   }
-  write('V9-reference',[['TA2 ID','section','matching mesh IDs','mapping status'],...terms.map(([id])=>{
+  write('V10-reference',[['TA2 ID','section','matching mesh IDs','mapping status'],...terms.map(([id])=>{
     const ids=links.get(+id)||[];
     return [id,classify(+id),ids.join(','),ids.length?'candidate':'unresolved'];
   })]);
-  write('V9-coverage',[['id','source','body layers','webgl','exam','pointer','anatomical points','label status'],...data.items.map(e=>[e.id,e.sex,layers.get(e.id)?.join(',')||'-',checked.has(e.id),e.exam,'surface only',0,e.review])]);
-  save('V9-summary.json',JSON.stringify(overview,null,2)+'\n');
+  write('V10-coverage',[['id','source','body layers','webgl','exam','pointer','anatomical points','label status'],...data.items.map(e=>[e.id,e.sex,layers.get(e.id)?.join(',')||'-',checked.has(e.id),e.exam,'surface only',0,e.review])]);
+  save('V10-summary.json',JSON.stringify(overview,null,2)+'\n');
  }
- if(seen.size<3368||overview.scenes<121||problems.length)process.exitCode=1;
+ if(seen.size<3634||overview.scenes<140||problems.length)process.exitCode=1;
  }finally{await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

@@ -366,5 +366,270 @@
     "license": "CC BY 4.0",
     "sex": "m",
     "layer": "joints6"
+  },
+  "eyeML10": {
+    "file": "3d-vh-m-eye-l.glb",
+    "version": "v1.3",
+    "gitBlob": "73672e123890c7c88350cd5e5291bffb4034b934",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-left/v1.3/raw/3d-vh-m-eye-l.glb",
+    "doi": "https://doi.org/10.48539/HBM769.RWTZ.963",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "eyeMR10": {
+    "file": "3d-vh-m-eye-r.glb",
+    "version": "v1.3",
+    "gitBlob": "88941e449258ae38ce126c3b88fb270ec0d6afaa",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-male-right/v1.3/raw/3d-vh-m-eye-r.glb",
+    "doi": "https://doi.org/10.48539/HBM272.VPJG.573",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "intervertebraldiskF10": {
+    "file": "3d-vh-f-intervertebral-disk.glb",
+    "version": "v1.0",
+    "gitBlob": "e2da535a3b85b77e49a5f891851db8f2d76167ae",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/intervertebral-disk-female/v1.0/raw/3d-vh-f-intervertebral-disk.glb",
+    "doi": "https://doi.org/10.48539/HBM824.BNBP.227",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "joints6"
+  },
+  "intervertebraldiskM10": {
+    "file": "3d-vh-m-intervertebral-disk.glb",
+    "version": "v1.0",
+    "gitBlob": "8604e0da1e50d7b4ad78ae51d50974863071f944",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/intervertebral-disk-male/v1.0/raw/3d-vh-m-intervertebral-disk.glb",
+    "doi": "https://doi.org/10.48539/HBM747.XJJX.236",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "joints6"
+  },
+  "larynxF10": {
+    "file": "3d-vh-f-larynx.glb",
+    "version": "v1.1",
+    "gitBlob": "9e8d2afc32f487677aab252e9a711ee8e63581cd",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/larynx-female/v1.1/raw/3d-vh-f-larynx.glb",
+    "doi": "https://doi.org/10.48539/HBM525.FJHR.643",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "resp6"
+  },
+  "larynxM10": {
+    "file": "3d-vh-m-larynx.glb",
+    "version": "v1.1",
+    "gitBlob": "51ed1e9b4a3a252ce93baafcfe057565cf4c31a5",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/larynx-male/v1.1/raw/3d-vh-m-larynx.glb",
+    "doi": "https://doi.org/10.48539/HBM362.HNZB.247",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "resp6"
+  },
+  "liverM10": {
+    "file": "3d-vh-m-liver.glb",
+    "version": "v1.2",
+    "gitBlob": "9808fbac25ffb21372a49d13b3d9a01a8339e902",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/liver-male/v1.2/raw/3d-vh-m-liver.glb",
+    "doi": "https://doi.org/10.48539/HBM896.WMSL.867",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "palatinetonsilFL10": {
+    "file": "3d-vh-f-palatine-tonsil-l.glb",
+    "version": "v1.2",
+    "gitBlob": "d22c8f6e91fb947b47ba9392a4f8a377dcaade39",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-female-left/v1.2/raw/3d-vh-f-palatine-tonsil-l.glb",
+    "doi": "https://doi.org/10.48539/HBM245.VCTP.795",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "palatinetonsilFR10": {
+    "file": "3d-vh-f-palatine-tonsil-r.glb",
+    "version": "v1.2",
+    "gitBlob": "b8756b0173365d1fa12a2dbed5065469340d77e9",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-female-right/v1.2/raw/3d-vh-f-palatine-tonsil-r.glb",
+    "doi": "https://doi.org/10.48539/HBM549.HTLQ.527",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "palatinetonsilML10": {
+    "file": "3d-vh-m-palatine-tonsil-l.glb",
+    "version": "v1.2",
+    "gitBlob": "3c05b40527af8e81a8a9fac30614164b5017aae1",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-left/v1.2/raw/3d-vh-m-palatine-tonsil-l.glb",
+    "doi": "https://doi.org/10.48539/HBM366.GHGT.974",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "palatinetonsilMR10": {
+    "file": "3d-vh-m-palatine-tonsil-r.glb",
+    "version": "v1.2",
+    "gitBlob": "e8cc5a2a3a4b599eb01721b54c3ebe219e8a15c7",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/palatine-tonsil-male-right/v1.2/raw/3d-vh-m-palatine-tonsil-r.glb",
+    "doi": "https://doi.org/10.48539/HBM867.FQCX.589",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "pancreasM10": {
+    "file": "3d-vh-m-pancreas.glb",
+    "version": "v1.3",
+    "gitBlob": "992376403a68cb18df4683196703a468db43b55c",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/pancreas-male/v1.3/raw/3d-vh-m-pancreas.glb",
+    "doi": "https://doi.org/10.48539/HBM396.QWWJ.639",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "smallintestineM10": {
+    "file": "3d-vh-m-small-intestine.glb",
+    "version": "v1.2",
+    "gitBlob": "936f5a4ace62807357867e1f1f7c34b0a8b8bfd6",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/small-intestine-male/v1.2/raw/3d-vh-m-small-intestine.glb",
+    "doi": "https://doi.org/10.48539/HBM789.XTDK.794",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "spinalcordM10": {
+    "file": "3d-vh-m-spinal-cord.glb",
+    "version": "v1.1",
+    "gitBlob": "c1d901c120f1b43ed04974e3a2a7cb2106e11e22",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/spinal-cord-male/v1.1/raw/3d-vh-m-spinal-cord.glb",
+    "doi": "https://doi.org/10.48539/HBM575.VDJW.494",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "nerve"
+  },
+  "spleenM10": {
+    "file": "3d-vh-m-spleen.glb",
+    "version": "v1.3",
+    "gitBlob": "ef15fd2e38d0ababddc315b625d53c3de048adbe",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/spleen-male/v1.3/raw/3d-vh-m-spleen.glb",
+    "doi": "https://doi.org/10.48539/HBM437.LMTZ.752",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "thymusM10": {
+    "file": "3d-vh-m-thymus.glb",
+    "version": "v1.3",
+    "gitBlob": "9190b69470e44315fbaec59133ffa163af8a5677",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-male/v1.3/raw/3d-vh-m-thymus.glb",
+    "doi": "https://doi.org/10.48539/HBM923.RZCC.934",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "ureterML10": {
+    "file": "3d-vh-m-ureter-l.glb",
+    "version": "v1.2",
+    "gitBlob": "8639c42333ae736563068153356422132a9047bc",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ureter-male-left/v1.2/raw/3d-vh-m-ureter-l.glb",
+    "doi": "https://doi.org/10.48539/HBM434.VLQJ.299",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "ureterMR10": {
+    "file": "3d-vh-m-ureter-r.glb",
+    "version": "v1.2",
+    "gitBlob": "4282a5558a323e11167ad5b20a7a38e3b46871b8",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ureter-male-right/v1.2/raw/3d-vh-m-ureter-r.glb",
+    "doi": "https://doi.org/10.48539/HBM852.SVFJ.388",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "urinarybladderM10": {
+    "file": "3d-vh-m-urinary-bladder.glb",
+    "version": "v1.2",
+    "gitBlob": "fefa74e74e87d89ffdca7dc23645dc06b84ddea1",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/urinary-bladder-male/v1.2/raw/3d-vh-m-urinary-bladder.glb",
+    "doi": "https://doi.org/10.48539/HBM722.RMHQ.397",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
   }
 }

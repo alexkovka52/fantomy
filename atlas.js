@@ -41,6 +41,25 @@ async function packedMesh9({id,pack}){
   return data[id];
 }
 const hraTitles9={
+ eyeML10:'sense6|head7|Левый глаз|Ochiul stâng|Left eye|Oculus sinister',
+ eyeMR10:'sense6|head7|Правый глаз|Ochiul drept|Right eye|Oculus dexter',
+ intervertebraldiskF10:'joints6|back7|Межпозвоночные диски|Discuri intervertebrale|Intervertebral discs|Disci intervertebrales',
+ intervertebraldiskM10:'joints6|back7|Межпозвоночные диски|Discuri intervertebrale|Intervertebral discs|Disci intervertebrales',
+ larynxF10:'resp6|neck7|Гортань|Laringe|Larynx|Larynx',
+ larynxM10:'resp6|neck7|Гортань|Laringe|Larynx|Larynx',
+ liverM10:'digestive6|abd7|Печень|Ficat|Liver|Hepar',
+ palatinetonsilFL10:'lymph6|head7|Левая нёбная миндалина|Amigdala palatină stângă|Left palatine tonsil|Tonsilla palatina sinistra',
+ palatinetonsilFR10:'lymph6|head7|Правая нёбная миндалина|Amigdala palatină dreaptă|Right palatine tonsil|Tonsilla palatina dextra',
+ palatinetonsilML10:'lymph6|head7|Левая нёбная миндалина|Amigdala palatină stângă|Left palatine tonsil|Tonsilla palatina sinistra',
+ palatinetonsilMR10:'lymph6|head7|Правая нёбная миндалина|Amigdala palatină dreaptă|Right palatine tonsil|Tonsilla palatina dextra',
+ pancreasM10:'digestive6|abd7|Поджелудочная железа|Pancreas|Pancreas|Pancreas',
+ smallintestineM10:'digestive6|abd7|Тонкая кишка|Intestin subțire|Small intestine|Intestinum tenue',
+ spinalcordM10:'neuro6|back7|Спинной мозг|Măduva spinării|Spinal cord|Medulla spinalis',
+ spleenM10:'lymph6|abd7|Селезёнка|Splină|Spleen|Lien',
+ thymusM10:'lymph6|thorax7|Тимус|Timus|Thymus|Thymus',
+ ureterML10:'urinary6|abd7|Левый мочеточник и чашечки|Ureterul stâng și calicele|Left ureter and calyces|Ureter sinister et calices',
+ ureterMR10:'urinary6|abd7|Правый мочеточник и чашечки|Ureterul drept și calicele|Right ureter and calyces|Ureter dexter et calices',
+ urinarybladderM10:'urinary6|pelvis7|Мочевой пузырь|Vezica urinară|Urinary bladder|Vesica urinaria',
  ovaryR9:'reprod6|pelvis7|Правый яичник|Ovarul drept|Right ovary|Ovarium dextrum',
  tubeR9:'reprod6|pelvis7|Правая маточная труба|Tuba uterină dreaptă|Right uterine tube|Tuba uterina dextra',
  kidneyR9:'urinary6|abd7|Правая почка|Rinichiul drept|Right kidney|Ren dexter',
@@ -65,7 +84,7 @@ const hraTitles9={
  eyeR9:'sense6|head7|Правый глаз|Ochiul drept|Right eye|Oculus dexter',
  breastFL9:'skin6|thorax7|Левая молочная железа|Glanda mamară stângă|Left breast|Mamma sinistra',
  breastFR9:'skin6|thorax7|Правая молочная железа|Glanda mamară dreaptă|Right breast|Mamma dextra',
- brainF9:'neuro6|head7|Головной мозг · Allen|Encefal · Allen|Brain · Allen|Encephalon · Allen',
+ brainF9:'neuro6|head7|Головной мозг|Encefal|Brain|Encephalon',
  kidneyML9:'urinary6|abd7|Левая почка|Rinichiul stâng|Left kidney|Ren sinister',
  kidneyMR9:'urinary6|abd7|Правая почка|Rinichiul drept|Right kidney|Ren dexter'
 };
@@ -94,7 +113,7 @@ for(const [reg,main] of Object.entries({
  shank:'Голень|Gambă|Lower leg|Crus'
 })){
  for(const [side,suffix] of [['left','слева|stânga|left|sin.'],['right','справа|dreapta|right|dext.']]){
-   const labels=main.split('|').map((s,i)=>'VHF · '+s+' · '+suffix.split('|')[i]);
+   const labels=main.split('|').map((s,i)=>s+' · '+suffix.split('|')[i]);
    hraTitles9['vhf_'+reg+'_'+side]='muscular|lower|'+labels.join('|');
  }
 }
@@ -112,7 +131,7 @@ for(const [key,g] of Object.entries(hra9[0])){
  }
 }
 for(const id of detailGroups.knee.ids)humanMale9.joints6.set(id,model4(id));
-femalePools8.resp6=new Map();
+femalePools8.resp6??=new Map();
 for(const id of detailGroups.lung.ids){
  femalePools8.organ.delete(id);femalePools8.resp6.set(id,model4(id));
 }
@@ -170,6 +189,21 @@ taxonomy6.resp6=['bothf9','bothm9',...taxonomy6.resp6.filter(k=>!['bothf9','both
 for(const [k,keys] of Object.entries(taxonomy6))taxonomy6[k]=[...new Set(keys)];
 for(let i=0;i<universe4.length;i++)universe4[i]=model4(universe4[i].id);
 vocabulary9();
+// Reuse localized terms only for identical source concepts with identical English labels.
+const verifiedTerms10=new Map();
+for(const e of universe4)if(e.en&&e.ru&&e.ro&&e.la&&e.ontology?.includes(':')&&e.review9!=='conflict'&&e.review9!=='candidate'){
+ verifiedTerms10.set(e.ontology+'|'+e.en.toLowerCase(),e);
+}
+for(const e of universe4)if(e.g?.endsWith('10')){
+ const term=verifiedTerms10.get(e.ontology+'|'+e.en?.toLowerCase());
+ if(term&&!e.ru)Object.assign(e,{ru:term.ru,ro:term.ro,la:term.la,termSource:term.termSource,review9:'editorial'});
+ if(e.g.startsWith('palatinetonsil')){
+   const [,,ru,ro,en,la]=hraTitles9[e.g].split('|');
+   if(en===e.en)Object.assign(e,{ru,ro,la,termSource:'HRA / TA2',review9:'editorial'});
+ }
+}
+label9('bones','Кости|Oase|Bones|Ossa');
+label9('heart','Сердце · детали клапанов и мышц|Inimă · detalii valvulare și musculare|Heart · valve and muscle details|Cor · valvae et musculi');
 // GLB node says parenchyma, its supplied FMA code repeats the bronchus.
 // Retain geometry in the lobe. Do not assert a segment ID or examine it.
 Object.assign(detailItems.lungM9_11,{ru:'Левая нижняя доля · участок на проверке',ro:'Lobul inferior stâng · regiune în verificare',en:'Left lower lobe · region under review',la:'Lobus inferior sinister · pars incerta',review9:'conflict'});
@@ -192,7 +226,7 @@ Object.assign(i18n4,{
   display9:'Показать модель|Arată modelul|Show model|Ostende exemplar',
   part9:'Указатель поверхности сегмента|Indicator de suprafață al segmentului|Segment surface pointer|Index superficiei',
   model9:'Модель HRA по анатомическим атласам|Model HRA bazat pe atlase anatomice|HRA model based on anatomy atlases|Exemplar HRA ex tabulis anatomicis',
-  fromAllen9:'HRA · Allen. Второе полушарие отражено авторами набора.|HRA · Allen. Autorii au oglindit o emisferă.|HRA · Allen. One hemisphere was mirrored by the source authors.|HRA · Allen. Hemisphaerium ab auctoribus speculariter repetitum.',
+  fromAllen9:'HRA. Второе полушарие отражено авторами набора.|HRA. Autorii au oglindit o emisferă.|HRA. One hemisphere was mirrored by the source authors.|HRA. Hemisphaerium ab auctoribus speculariter repetitum.',
   vhfNote9:'Visible Human Female · 76 мышечных сегментов нижних конечностей доступны отдельно.|Visible Human Female · 76 de segmente musculare ale membrelor inferioare sunt disponibile separat.|Visible Human Female · 76 lower-limb muscle segments are available separately.|Visible Human Female · 76 partes musculorum membrorum inferiorum separatim praebentur.',
   detached9:'Отдельный образец VHF. Геометрия упрощена и масштабирована поставщиком. Положение относительно тела HRA не проверено.|Exemplar VHF separat. Furnizorul a simplificat și a scalat geometria. Poziția față de corpul HRA nu este verificată.|Separate VHF specimen. The provider simplified and scaled the geometry. Position relative to the HRA body is unverified.|Exemplar VHF separatum. Forma simplificata et scala mutata sunt. Situs in corpore HRA incertus est.',
   pendingLabel9:'Исходное название|Denumirea din sursă|Source label|Nomen originis'
@@ -216,8 +250,8 @@ function icon9(button,key,label=''){
  svg.append(path);button.replaceChildren(svg,label);
 }
 const note9=document.createElement('small'),muscles9=button4('',()=>{
- const female=sex8==='f';regional7=false;sys5.value='muscular';filtered5(false);
- if(female)scene4('vhf_hip_left');else filtered5(true);
+ const female=window.body10==='f';regional7=false;sys5.value='muscular';filtered5(false);
+ if(female)scene4('vhf_thigh_left');else filtered5(true);
  refresh5();
 }),clear9=button4('',()=>{layers5.clear();state4.id=null;panel4();refresh5();list4();render4(false)});
 note9.id='source9';layersBox5.after(clear9,note9,muscles9);
@@ -242,11 +276,11 @@ locale8=function(){
  local9();document.title='Fantomy';
  for(const [btn,key] of [[gear5,'gear'],[$('menu4'),'menu'],[full6,'full'],[pan8,'pan'],[reset8,'reset'],[focus8,'focus'],[$('dot4'),'dots']])icon9(btn,key);
  icon9($('startStudy8'),'study',tr('go9'));icon9($('startQuiz8'),'test',tr('test9'));
- selector8.options[1].textContent=tr('maleHra9');if(state4.key==='archive'&&!state4.quiz){$('scene4').add(new Option('— '+tr('scene')+' —',''),0);$('scene4').value='';$('scene4').options[0].disabled=true}
+ if(state4.key==='archive'&&!state4.quiz){$('scene4').add(new Option('— '+tr('scene')+' —',''),0);$('scene4').value='';$('scene4').options[0].disabled=true}
  for(const [el,k] of [[selector8,'bodySelector9'],[sys5,'allSystems'],[region7,'allRegions'],[route7,'atlas6'],[$('minus4'),'zoomOut9'],[$('plus4'),'zoomIn9'],[handle8,'expand9'],[$('settings5').querySelector('form button'),'close']])el.title=el.ariaLabel=tr(k);
  closeMenu9.textContent=tr('display9');clear9.textContent=tr('clear9');muscles9.textContent=tr('studyMuscles9');
- note9.textContent=tr(sex8==='m'?'bpNote9':sex8==='f'?'vhfNote9':'sexNote9');
- note9.hidden=clear9.hidden=selector8.hidden;muscles9.hidden=selector8.hidden||sex8==='m';
+ note9.hidden=true;clear9.hidden=layersBox5.hidden;muscles9.hidden=window.body10!=='f'||!!state4.quiz;
+ window.locale10?.();
  closeMenu9.hidden=!compact9()||resting8;
  if(resting8){study5.classList.remove('active');exams5.classList.remove('active');$('scene4').selectedIndex=-1}
  window.syncTools6();
@@ -263,13 +297,8 @@ panel4=function(){
    slider.oninput=()=>{state4.alpha9=Number(slider.value);$('opacity').value=slider.value;draw();remember8()};
    l.append(tr('transparency9'),slider);panel.append(l);
  }
- if(e.pack){
-   const p=document.createElement('p');p.textContent=source.authors.join(', ')+' · '+source.version+' · '+source.license;
-   panel.append(p);
-   if(e.detached){const note=document.createElement('p');note.textContent=tr('detached9');panel.append(note)}
-   if(e.g==='brainF9'||e.g.startsWith('breast')){const note=document.createElement('p');note.textContent=tr(e.g==='brainF9'?'fromAllen9':'model9');panel.append(note)}
- }
- if(!e[lang4]&&e.en){const summary=document.createElement('summary'),box=document.createElement('details');summary.textContent=tr('pendingLabel9')+' · EN';box.append(summary,e.en);panel.append(box)}
+ if(e.detached){const p=document.createElement('p');p.textContent=tr('isolated10');panel.append(p)}
+ window.studyPanel10?.(panel,e);
 };
 const select9=pick4;
 pick4=function(e,refit=false){
@@ -290,13 +319,15 @@ bottom6.onclick=async()=>{
 };
 const sceneBefore9=scene4;
 scene4=function(k){
- if(!detailGroups[k])return;
+ if(!detailGroups[k]||state4.quiz)return;
  bodySnapshot9=null;next4.hidden=true;
  if(!regional7&&!taxonomy6[sys5.value]?.includes(k))sys5.value=Object.keys(taxonomy6).find(t=>taxonomy6[t].includes(k))||sys5.value;const promise=sceneBefore9(k);
  if(compact9()&&!examMenu5)$('left4').hidden=true;
  refresh5();return promise;
 };
 selector8.onchange=async()=>{
+ if(state4.quiz)return;
+ window.body10=selector8.value;save4('body10',window.body10);
  const y=yaw,p=pitch,z=viewScale;
  state4.run++;visible=[];free8();layers5.clear();useSex8(selector8.value);
  for(const k of ['bone','organ',sex8==='m'?'muscle':'resp6'])if(pool5[k])layers5.add(k);
@@ -306,7 +337,7 @@ selector8.onchange=async()=>{
 };
 const previousOpen9=openBody5;
 openBody5=function(){
- if(state4.mode!=='overview'){layers5.delete('repro8');layers5.delete('breast9');if(sex8!=='m')layers5.add('resp6')}
+ if(state4.mode!=='overview'){if(window.body10)useSex8(window.body10);layers5.delete('repro8');layers5.delete('breast9');if(sex8!=='m')layers5.add('resp6')}
  return previousOpen9();
 };
 $('dot4').onclick=()=>{state4.showDots=!state4.showDots;$('dot4').setAttribute('aria-pressed',String(state4.showDots));draw();remember8()};
@@ -318,7 +349,7 @@ $('menu4').onclick=()=>{
 $('close4').onclick=()=>{sheet8.hidden=true;sheet8.classList.remove('expanded8')};
 canvas.addEventListener('pointerdown',()=>{if(compact9())$('left4').hidden=true});
 const resetHome9=home8;
-home8=function(){cancelAnimationFrame(inertia8);cancelAnimationFrame(motion8);resetHome9();packs9.clear();files9.clear();resetClip6();bodySnapshot9=null;sheet8.classList.remove('expanded8');window.quizActive9=false};
+home8=function(){cancelAnimationFrame(inertia8);cancelAnimationFrame(motion8);resetHome9();cancelUnused10([]);packs9.clear();files9.clear();resetClip6();bodySnapshot9=null;sheet8.classList.remove('expanded8');window.quizActive9=false};
 retHome8.onclick=home8;
 new ResizeObserver(()=>{if(!resting8)draw()}).observe($('model4'));
 window.addEventListener('resize',()=>{closeMenu9.hidden=!compact9()||resting8;if(compact9()&&!sheet8.hidden)$('left4').hidden=true});

@@ -1,0 +1,2129 @@
+id	reason	source name	model group	status
+FJ1252	ru ro la	Gingiva of upper jaw		legacy
+FJ1253	ru ro la	Gingiva of lower jaw		legacy
+FJ1254	ru ro la	Left lower first secondary molar tooth		legacy
+FJ1255	ru ro la	Left lower first secondary premolar tooth		legacy
+FJ1256	ru ro la	Left lower second secondary molar tooth		legacy
+FJ1257	ru ro la	Left lower second secondary premolar tooth		legacy
+FJ1258	ru ro la	Left lower central secondary incisor tooth		legacy
+FJ1259	ru ro la	Left lower lateral secondary incisor tooth		legacy
+FJ1260	ru ro la	Left lower secondary canine tooth		legacy
+FJ1261	ru ro la	Left upper first secondary molar tooth		legacy
+FJ1262	ru ro la	Left upper first secondary premolar tooth		legacy
+FJ1263	ru ro la	Left upper second secondary molar tooth		legacy
+FJ1264	ru ro la	Left upper second secondary premolar tooth		legacy
+FJ1265	ru ro la	Left upper central secondary incisor tooth		legacy
+FJ1266	ru ro la	Left upper lateral secondary incisor tooth		legacy
+FJ1267	ru ro la	Left upper secondary canine tooth		legacy
+FJ1268	ru ro la	Right lower first secondary molar tooth		legacy
+FJ1269	ru ro la	Right lower first secondary premolar tooth		legacy
+FJ1270	ru ro la	Right lower second secondary molar tooth		legacy
+FJ1271	ru ro la	Right lower second secondary premolar tooth		legacy
+FJ1272	ru ro la	Right lower central secondary incisor tooth		legacy
+FJ1273	ru ro la	Right lower lateral secondary incisor tooth		legacy
+FJ1274	ru ro la	Right lower secondary canine tooth		legacy
+FJ1275	ru ro la	Right upper second secondary molar tooth		legacy
+FJ1276	ru ro la	Right upper first secondary molar tooth		legacy
+FJ1277	ru ro la	Right upper first secondary premolar tooth		legacy
+FJ1278	ru ro la	Right upper second secondary premolar tooth		legacy
+FJ1279	ru ro la	Right upper central secondary incisor tooth		legacy
+FJ1280	ru ro la	Right upper lateral secondary incisor tooth		legacy
+FJ1281	ru ro la	Right upper secondary canine tooth		legacy
+FJ1282	ru ro la	Anterior chamber of left eyeball		legacy
+FJ1283	ru ro candidate	Left anterior ethmoidal nerve	nerves	candidate
+FJ1284	ru ro la	Check ligament of left lateral rectus		legacy
+FJ1285	ru ro candidate	Left choroid		candidate
+FJ1286	ru ro candidate	Left choroid		candidate
+FJ1287	ru ro candidate	Left corona ciliaris		candidate
+FJ1288	ru ro candidate	Left ciliary ganglion		candidate
+FJ1289	ru ro candidate	Left cornea		candidate
+FJ1290	ru ro candidate	Left frontal nerve	nerves	candidate
+FJ1291	ru ro candidate	Left common tendinous ring		candidate
+FJ1292	ru ro la	Check ligament of left medial rectus		legacy
+FJ1293	ru ro la	Inferior branch of left oculomotor nerve	nerves	legacy
+FJ1296	ru ro candidate	Left infratrochlear nerve	nerves	candidate
+FJ1297	ru ro candidate	Left iris		candidate
+FJ1298	ru ro candidate	Left lacrimal canaliculus		candidate
+FJ1299	ru ro candidate	Left lacrimal gland		candidate
+FJ1300	ru ro candidate	Left lacrimal nerve	nerves	candidate
+FJ1301	ru ro la	Left lacrimal lake		legacy
+FJ1302	ru ro candidate	Left nasolacrimal duct		candidate
+FJ1305	ru ro candidate	Left lens		candidate
+FJ1309	ru ro candidate	Left lacrimal sac		candidate
+FJ1310	ru ro candidate	Left nasociliary nerve	nerves	candidate
+FJ1311	ru ro la	Communicating branch of left nasociliary nerve with left ciliary ganglion	nerves	legacy
+FJ1312	ru ro candidate	Left ophthalmic nerve	nerves	candidate
+FJ1313	ru ro la	Left optic nerve		legacy
+FJ1315	ru ro candidate	Left posterior ethmoidal nerve	nerves	candidate
+FJ1316	ru ro la	Optic part of left retina		legacy
+FJ1317	ru ro candidate	Left sclera		candidate
+FJ1318	ru ro la	Left long ciliary nerve	nerves	legacy
+FJ1319	ru ro la	Short ciliary nerve		legacy
+FJ1320	ru ro la	Suspensory ligament of left lens		legacy
+FJ1321	ru ro la	Superior branch of left oculomotor nerve	nerves	legacy
+FJ1324	ru ro la	Tarsal plate of left upper eyelid		legacy
+FJ1325	ru ro candidate	Left supra-orbital nerve	nerves	candidate
+FJ1326	ru ro candidate	Left supratrochlear nerve	nerves	candidate
+FJ1328	ru ro la	Tarsal plate of left lower eyelid		legacy
+FJ1329	ru ro la	Trochlea of left superior oblique		legacy
+FJ1330	ru ro la	Left trochlear nerve		legacy
+FJ1331	ru ro candidate	Left vitreous body		candidate
+FJ1332	ru ro la	Anterior chamber of right eyeball		legacy
+FJ1333	ru ro candidate	Right anterior ethmoidal nerve	nerves	candidate
+FJ1334	ru ro la	Check ligament of right lateral rectus		legacy
+FJ1335	ru ro la	Check ligament of right medial rectus		legacy
+FJ1336	ru ro candidate	Right choroid		candidate
+FJ1337	ru ro candidate	Right choroid		candidate
+FJ1338	ru ro candidate	Right corona ciliaris		candidate
+FJ1339	ru ro candidate	Right ciliary ganglion		candidate
+FJ1340	ru ro candidate	Right cornea		candidate
+FJ1341	ru ro candidate	Right frontal nerve	nerves	candidate
+FJ1342	ru ro candidate	Right common tendinous ring		candidate
+FJ1343	ru ro la	Tendon of right levator palpebrae superioris	tendons	legacy
+FJ1344	ru ro la	Inferior branch of right oculomotor nerve	nerves	legacy
+FJ1347	ru ro candidate	Right infratrochlear nerve	nerves	candidate
+FJ1348	ru ro candidate	Right iris		candidate
+FJ1349	ru ro candidate	Right lacrimal canaliculus		candidate
+FJ1350	ru ro candidate	Right lacrimal gland		candidate
+FJ1351	ru ro candidate	Right lacrimal nerve	nerves	candidate
+FJ1352	ru ro la	Right lacrimal lake		legacy
+FJ1353	ru ro candidate	Right nasolacrimal duct		candidate
+FJ1356	ru ro candidate	Right lens		candidate
+FJ1360	ru ro candidate	Right lacrimal sac		candidate
+FJ1361	ru ro candidate	Right nasociliary nerve	nerves	candidate
+FJ1362	ru ro la	Communicating branch of right nasociliary nerve with right ciliary ganglion	nerves	legacy
+FJ1363	ru ro candidate	Right ophthalmic nerve	nerves	candidate
+FJ1364	ru ro la	Right optic nerve		legacy
+FJ1366	ru ro candidate	Right posterior ethmoidal nerve	nerves	candidate
+FJ1367	ru ro la	Optic part of right retina		legacy
+FJ1368	ru ro candidate	Right sclera		candidate
+FJ1369	ru ro la	Right long ciliary nerve	nerves	legacy
+FJ1370	ru ro la	Short ciliary nerve		legacy
+FJ1371	ru ro la	Suspensory ligament of right lens		legacy
+FJ1372	ru ro la	Superior branch of right oculomotor nerve	nerves	legacy
+FJ1375	ru ro la	Tarsal plate of right upper eyelid		legacy
+FJ1376	ru ro candidate	Right supra-orbital nerve	nerves	candidate
+FJ1377	ru ro candidate	Right supratrochlear nerve	nerves	candidate
+FJ1379	ru ro la	Tarsal plate of right lower eyelid		legacy
+FJ1380	ru ro la	Trochlea of right superior oblique		legacy
+FJ1381	ru ro la	Right trochlear nerve		legacy
+FJ1382	ru ro candidate	Right vitreous body		candidate
+FJ1392	ru ro la	Interosseous membrane of right leg		legacy
+FJ1392M	ru ro la	Interosseous membrane of left leg		legacy
+FJ1393	ru ro la	Lateral head of right flexor hallucis brevis		legacy
+FJ1393M	ru ro la	Lateral head of left flexor hallucis brevis		legacy
+FJ1394M	ru ro la	Lateral head of left gastrocnemius		legacy
+FJ1395	ru ro la	Long head of right biceps femoris		legacy
+FJ1395M	ru ro la	Long head of left biceps femoris		legacy
+FJ1396	ru ro la	Medial head of right flexor hallucis brevis		legacy
+FJ1396M	ru ro la	Medial head of left flexor hallucis brevis		legacy
+FJ1397M	ru ro la	Medial head of left gastrocnemius		legacy
+FJ1398	ru ro la	Oblique head of right adductor hallucis		legacy
+FJ1398M	ru ro la	Oblique head of left adductor hallucis		legacy
+FJ1423	ru ro candidate	Right iliotibial tract		candidate
+FJ1423M	ru ro candidate	Left iliotibial tract		candidate
+FJ1424M	ru ro candidate	Left long plantar ligament		candidate
+FJ1444	ru ro la	Short head of right biceps femoris		legacy
+FJ1444M	ru ro la	Short head of left biceps femoris		legacy
+FJ1445	ru ro la	Transverse head of right adductor hallucis		legacy
+FJ1445M	ru ro la	Transverse head of left adductor hallucis		legacy
+FJ1447	ru ro la	Clavicular part of right pectoralis major		legacy
+FJ1447M	ru ro la	Clavicular part of left pectoralis major		legacy
+FJ1448	ru ro candidate	Linea alba		candidate
+FJ1462	ru ro la	Set of right levatores costarum breves		legacy
+FJ1462M	ru ro la	Set of left levatores costarum breves		legacy
+FJ1463	ru ro la	Set of right levatores costarum longi		legacy
+FJ1463M	ru ro la	Set of left levatores costarum longi		legacy
+FJ1465M	ru ro candidate	Tendinous arch of levator ani	tendons	candidate
+FJ1471	ru ro la	Flexor retinaculum of right wrist		legacy
+FJ1471M	ru ro la	Flexor retinaculum of left wrist		legacy
+FJ1476	ru ro la	Interosseous membrane of right forearm		legacy
+FJ1476M	ru ro la	Interosseous membrane of left forearm		legacy
+FJ1478M	ru ro la	Long head of left biceps brachii		legacy
+FJ1481	ru ro la	Oblique head of right adductor pollicis		legacy
+FJ1481M	ru ro la	Oblique head of left adductor pollicis		legacy
+FJ1509	ru ro la	Set of dorsal interossei of right hand		legacy
+FJ1509M	ru ro la	Set of dorsal interossei of left hand		legacy
+FJ1510	ru ro la	Set of lumbricals of right hand		legacy
+FJ1510M	ru ro la	Set of lumbricals of left hand		legacy
+FJ1511	ru ro la	Set of palmar interossei of right hand		legacy
+FJ1511M	ru ro la	Set of palmar interossei of left hand		legacy
+FJ1512M	ru ro la	Short head of left biceps brachii		legacy
+FJ1514	ru ro la	Superficial head of right flexor pollicis brevis		legacy
+FJ1514M	ru ro la	Superficial head of left flexor pollicis brevis		legacy
+FJ1515	ru ro la	Transverse head of right adductor pollicis		legacy
+FJ1515M	ru ro la	Transverse head of left adductor pollicis		legacy
+FJ1581	ru ro candidate	Right intermediate tendon	tendons	candidate
+FJ1654	ru ro candidate	Right anterior cerebral artery	arteries	candidate
+FJ1654M	ru ro candidate	Left anterior cerebral artery	arteries	candidate
+FJ1655	ru ro candidate	Anterior communicating artery	arteries	candidate
+FJ1656M	ru ro candidate	Anterior inferior cerebellar artery	arteries	candidate
+FJ1657	ru ro candidate	Right anterior spinal artery	arteries	candidate
+FJ1657M	ru ro candidate	Left anterior spinal artery	arteries	candidate
+FJ1658	ru ro candidate	Right anterior choroidal artery	arteries	candidate
+FJ1658M	ru ro candidate	Left anterior choroidal artery	arteries	candidate
+FJ1659	ru ro la	Right anterior temporal artery	arteries	legacy
+FJ1659M	ru ro la	Left anterior temporal artery	arteries	legacy
+FJ1660	ru ro la	Insular part of right middle cerebral artery		legacy
+FJ1660M	ru ro la	Insular part of left middle cerebral artery		legacy
+FJ1661	ru ro la	Anterior temporal branch of right lateral occipital artery	arteries	legacy
+FJ1661M	ru ro la	Anterior temporal branch of left lateral occipital artery	arteries	legacy
+FJ1662	ru ro la	Anterolateral central branch of right middle cerebral artery	arteries	legacy
+FJ1662M	ru ro la	Anterolateral central branch of left middle cerebral artery	arteries	legacy
+FJ1663	ru ro la	Anterolateral central branch of right middle cerebral artery	arteries	legacy
+FJ1663M	ru ro la	Anterolateral central branch of left middle cerebral artery	arteries	legacy
+FJ1664M	ru ro la	Artery of central sulcus	arteries	legacy
+FJ1665M	ru ro la	Artery of central sulcus	arteries	legacy
+FJ1666	ru ro la	Artery of right postcentral sulcus	arteries	legacy
+FJ1666M	ru ro la	Artery of left postcentral sulcus	arteries	legacy
+FJ1667	ru ro la	Right anterior parietal artery	arteries	legacy
+FJ1667M	ru ro la	Left anterior parietal artery	arteries	legacy
+FJ1668	ru ro la	Artery of right precentral sulcus	arteries	legacy
+FJ1668M	ru ro la	Artery of left precentral sulcus	arteries	legacy
+FJ1669	ru ro la	Artery of right precentral sulcus	arteries	legacy
+FJ1669M	ru ro la	Artery of left precentral sulcus	arteries	legacy
+FJ1670	ru ro la	Artery of right precentral sulcus	arteries	legacy
+FJ1670M	ru ro la	Artery of left precentral sulcus	arteries	legacy
+FJ1671	ru ro la	Precuneal branch of right pericallosal artery	arteries	legacy
+FJ1671M	ru ro la	Precuneal branch of left pericallosal artery	arteries	legacy
+FJ1672	ru ro candidate	Basilar artery	arteries	candidate
+FJ1673	ru ro la	Branch of right middle cerebral artery to right angular gyrus	arteries	legacy
+FJ1673M	ru ro la	Branch of left middle cerebral artery to left angular gyrus	arteries	legacy
+FJ1674	ru ro la	Branch of right anterior choroidal artery to posterior limb of right internal capsule	arteries	legacy
+FJ1674M	ru ro la	Branch of left anterior choroidal artery to posterior limb of left internal capsule	arteries	legacy
+FJ1675	ru ro la	Right thalamogeniculate artery	arteries	legacy
+FJ1675M	ru ro la	Left thalamogeniculate artery	arteries	legacy
+FJ1676	ru ro candidate	Right callosomarginal artery	arteries	candidate
+FJ1676M	ru ro candidate	Left callosomarginal artery	arteries	candidate
+FJ1677	ru ro la	Right splenial artery	arteries	legacy
+FJ1677M	ru ro la	Left splenial artery	arteries	legacy
+FJ1678	ru ro la	Right splenial artery	arteries	legacy
+FJ1678M	ru ro la	Left splenial artery	arteries	legacy
+FJ1679	ru ro la	Hypothalamic branch of right posterior communicating artery	arteries	legacy
+FJ1679M	ru ro la	Hypothalamic branch of left posterior communicating artery	arteries	legacy
+FJ1680	ru ro la	Middle temporal branch of right lateral occipital artery	arteries	legacy
+FJ1680M	ru ro la	Middle temporal branch of left lateral occipital artery	arteries	legacy
+FJ1681	ru ro la	Intermediomedial branch of right callosomarginal artery	arteries	legacy
+FJ1681M	ru ro la	Intermediomedial branch of left callosomarginal artery	arteries	legacy
+FJ1682	ru ro candidate	Right internal carotid artery	arteries	candidate
+FJ1682M	ru ro candidate	Left internal carotid artery	arteries	candidate
+FJ1683	ru ro la	Lateral branch of right superior cerebellar artery	arteries	legacy
+FJ1683M	ru ro la	Lateral branch of left superior cerebellar artery	arteries	legacy
+FJ1684	ru ro la	Lateral branch of right pontine artery	arteries	legacy
+FJ1684M	ru ro la	Lateral branch of left pontine artery	arteries	legacy
+FJ1685	ru ro la	Right lateral frontobasal artery	arteries	legacy
+FJ1685M	ru ro la	Left lateral frontobasal artery	arteries	legacy
+FJ1686	ru ro la	Right lateral frontobasal artery	arteries	legacy
+FJ1686M	ru ro la	Left lateral frontobasal artery	arteries	legacy
+FJ1687	ru ro candidate	Right lateral occipital artery	arteries	candidate
+FJ1687M	ru ro candidate	Left lateral occipital artery	arteries	candidate
+FJ1688	ru ro la	Medial branch of right superior cerebellar artery	arteries	legacy
+FJ1688M	ru ro la	Medial branch of left superior cerebellar artery	arteries	legacy
+FJ1689	ru ro la	Medial branch of right pontine artery	arteries	legacy
+FJ1689M	ru ro la	Medial branch of left pontine artery	arteries	legacy
+FJ1690	ru ro la	Right medial frontobasal artery	arteries	legacy
+FJ1690M	ru ro la	Left medial frontobasal artery	arteries	legacy
+FJ1691	ru ro candidate	Right medial occipital artery	arteries	candidate
+FJ1691M	ru ro candidate	Left medial occipital artery	arteries	candidate
+FJ1692	ru ro la	Sphenoid part of right middle cerebral artery		legacy
+FJ1692M	ru ro la	Sphenoid part of left middle cerebral artery		legacy
+FJ1693	ru ro la	Middle temporal branch of right middle cerebral artery	arteries	legacy
+FJ1693M	ru ro la	Middle temporal branch of left middle cerebral artery	arteries	legacy
+FJ1694	ru ro la	Insular part of right middle cerebral artery		legacy
+FJ1694M	ru ro la	Insular part of left middle cerebral artery		legacy
+FJ1695	ru ro candidate	Right ophthalmic artery	arteries	candidate
+FJ1695M	ru ro candidate	Left ophthalmic artery	arteries	candidate
+FJ1696	ru ro la	Paracentral branch of right callosomarginal artery	arteries	legacy
+FJ1696M	ru ro la	Paracentral branch of left callosomarginal artery	arteries	legacy
+FJ1697	ru ro la	Paracentral branch of right callosomarginal artery	arteries	legacy
+FJ1697M	ru ro la	Paracentral branch of left callosomarginal artery	arteries	legacy
+FJ1698	ru ro la	Paracentral branch of right callosomarginal artery	arteries	legacy
+FJ1698M	ru ro la	Paracentral branch of left callosomarginal artery	arteries	legacy
+FJ1699	ru ro candidate	Right pericallosal artery	arteries	candidate
+FJ1699M	ru ro candidate	Left pericallosal artery	arteries	candidate
+FJ1700	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1700M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1701	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1701M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1702	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1702M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1703	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1703M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1704	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1704M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1705	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1705M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1706	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1706M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1707	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1707M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1708	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1708M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1709	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1709M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1710	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1710M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1711	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1711M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1712	ru ro la	Right polar temporal artery	arteries	legacy
+FJ1712M	ru ro la	Left polar temporal artery	arteries	legacy
+FJ1713	ru ro candidate	Right posterior communicating artery	arteries	candidate
+FJ1713M	ru ro candidate	Left posterior communicating artery	arteries	candidate
+FJ1714	ru ro la	Postcommunicating part of right posterior cerebral artery		legacy
+FJ1714M	ru ro la	Postcommunicating part of left posterior cerebral artery		legacy
+FJ1715	ru ro candidate	Right posterior inferior cerebellar artery	arteries	candidate
+FJ1715M	ru ro candidate	Left posterior inferior cerebellar artery	arteries	candidate
+FJ1716	ru ro la	Right posterior parietal artery	arteries	legacy
+FJ1716M	ru ro la	Left posterior parietal artery	arteries	legacy
+FJ1717	ru ro la	Posterior temporal branch of right middle cerebral artery	arteries	legacy
+FJ1717M	ru ro la	Posterior temporal branch of left middle cerebral artery	arteries	legacy
+FJ1718	ru ro la	Trunk of inferior terminal branch of right middle cerebral artery	arteries	legacy
+FJ1718M	ru ro la	Trunk of inferior terminal branch of left middle cerebral artery	arteries	legacy
+FJ1719M	ru ro la	Set of posterior temporal branches of lateral occipital artery		legacy
+FJ1720	ru ro la	Right thalamoperforating artery	arteries	legacy
+FJ1720M	ru ro la	Left thalamoperforating artery	arteries	legacy
+FJ1721	ru ro la	Posteromedial central branch of right posterior cerebral artery	arteries	legacy
+FJ1721M	ru ro la	Posteromedial central branch of left posterior cerebral artery	arteries	legacy
+FJ1722	ru ro la	Posteromedial branch of right callosomarginal artery	arteries	legacy
+FJ1722M	ru ro la	Posteromedial branch of left callosomarginal artery	arteries	legacy
+FJ1723	ru ro la	Precommunicating part of right posterior cerebral artery		legacy
+FJ1723M	ru ro la	Precommunicating part of left posterior cerebral artery		legacy
+FJ1724	ru ro la	Right prefrontal artery	arteries	legacy
+FJ1724M	ru ro la	Left prefrontal artery	arteries	legacy
+FJ1725	ru ro candidate	Right vertebral artery	arteries	candidate
+FJ1725M	ru ro candidate	Left vertebral artery	arteries	candidate
+FJ1726	ru ro candidate	Right superior cerebellar artery	arteries	candidate
+FJ1726M	ru ro candidate	Left superior cerebellar artery	arteries	candidate
+FJ1727	ru ro la	Right posterior medial choroidal artery	arteries	legacy
+FJ1727M	ru ro la	Left posterior medial choroidal artery	arteries	legacy
+FJ1728	ru ro la	Superior vermian branch of medial branch of right superior cerebellar artery	arteries	legacy
+FJ1728M	ru ro la	Superior vermian branch of medial branch of left superior cerebellar artery	arteries	legacy
+FJ1729	ru ro la	Temporo-occipital branch of right middle cerebral artery	arteries	legacy
+FJ1729M	ru ro la	Temporo-occipital branch of left middle cerebral artery	arteries	legacy
+FJ1732	ru ro candidate	Left angular gyrus		candidate
+FJ1733	ru ro candidate	Right angular gyrus		candidate
+FJ1734	ru ro candidate	Anterior commissure		candidate
+FJ1735	ru ro la	Brachium of left superior colliculus		legacy
+FJ1736	ru ro la	Brachium of right superior colliculus		legacy
+FJ1737	ru ro la	Central canal of spinal cord		legacy
+FJ1738	ru ro la	Cerebral aqueduct		legacy
+FJ1739	ru ro candidate	Left cingulate gyrus		candidate
+FJ1740	ru ro candidate	Right cingulate gyrus		candidate
+FJ1741	ru ro la	Commissure of fornix of forebrain		legacy
+FJ1742	ru ro candidate	Corpus callosum		candidate
+FJ1743	ru ro candidate	Habenula		candidate
+FJ1744	ru ro candidate	Left inferior frontal gyrus		candidate
+FJ1745	ru ro candidate	Right inferior frontal gyrus		candidate
+FJ1746	ru ro candidate	Left inferior temporal gyrus		candidate
+FJ1747	ru ro candidate	Right inferior temporal gyrus		candidate
+FJ1748	ru ro candidate	Left insula		candidate
+FJ1749	ru ro candidate	Right insula		candidate
+FJ1750	ru ro candidate	Left internal capsule		candidate
+FJ1751	ru ro candidate	Right internal capsule		candidate
+FJ1752	ru ro candidate	Interventricular foramen		candidate
+FJ1753	ru ro la	Left amygdala		legacy
+FJ1754	ru ro candidate	Left caudate nucleus		candidate
+FJ1755	ru ro la	Choroid plexus of cerebral hemisphere		legacy
+FJ1756	ru ro la	Left fornix of forebrain		legacy
+FJ1757	ru ro candidate	Left globus pallidus		candidate
+FJ1758	ru ro la	White matter of left cerebral hemisphere		legacy
+FJ1759	ru ro candidate	Left hippocampus		candidate
+FJ1760	ru ro candidate	Hypothalamus		candidate
+FJ1761	ru ro la	Brachium of left inferior colliculus		legacy
+FJ1762	ru ro candidate	Left inferior colliculus		candidate
+FJ1763	ru ro candidate	Interpeduncular fossa		candidate
+FJ1764	ru ro candidate	Lamina terminalis		candidate
+FJ1766	ru ro candidate	Left lateral geniculate body		candidate
+FJ1768	ru ro la	Mammillary body		legacy
+FJ1769	ru ro candidate	Medulla oblongata		candidate
+FJ1770	ru ro candidate	Midbrain		candidate
+FJ1774	ru ro la	Peduncle of midbrain		legacy
+FJ1775	ru ro candidate	Pons		candidate
+FJ1776	ru ro candidate	Left putamen		candidate
+FJ1777	ru ro la	Left stria medullaris of thalamus		legacy
+FJ1778	ru ro candidate	Left stria terminalis		candidate
+FJ1779	ru ro candidate	Left superior colliculus		candidate
+FJ1780	ru ro candidate	Tuber cinereum		candidate
+FJ1781	ru ro candidate	Cerebellum		candidate
+FJ1782	ru ro candidate	Left thalamus		candidate
+FJ1783	ru ro la	Left fusiform gyrus		legacy
+FJ1784	ru ro la	Right fusiform gyrus		legacy
+FJ1785	ru ro candidate	Left parahippocampal gyrus		candidate
+FJ1786	ru ro candidate	Right parahippocampal gyrus		candidate
+FJ1787	ru ro candidate	Left middle frontal gyrus		candidate
+FJ1788	ru ro candidate	Right middle frontal gyrus		candidate
+FJ1789	ru ro candidate	Left middle temporal gyrus		candidate
+FJ1790	ru ro candidate	Right middle temporal gyrus		candidate
+FJ1791	ru ro candidate	Left occipital lobe		candidate
+FJ1792	ru ro candidate	Right occipital lobe		candidate
+FJ1793	ru ro la	Orbital gyrus		legacy
+FJ1794	ru ro la	Orbital gyrus		legacy
+FJ1795	ru ro la	Pineal body		legacy
+FJ1797	ru ro candidate	Left postcentral gyrus		candidate
+FJ1798	ru ro candidate	Right postcentral gyrus		candidate
+FJ1799	ru ro candidate	Posterior commissure		candidate
+FJ1800	ru ro candidate	Left precentral gyrus		candidate
+FJ1801	ru ro candidate	Right precentral gyrus		candidate
+FJ1802	ru ro candidate	Right caudate nucleus		candidate
+FJ1803	ru ro la	Choroid plexus of cerebral hemisphere		legacy
+FJ1804	ru ro la	Right fornix of forebrain		legacy
+FJ1805	ru ro candidate	Right globus pallidus		candidate
+FJ1806	ru ro la	White matter of right cerebral hemisphere		legacy
+FJ1807	ru ro candidate	Right hippocampus		candidate
+FJ1808	ru ro candidate	Hypothalamus		candidate
+FJ1809	ru ro la	Brachium of right inferior colliculus		legacy
+FJ1810	ru ro candidate	Right inferior colliculus		candidate
+FJ1811	ru ro candidate	Interpeduncular fossa		candidate
+FJ1812	ru ro candidate	Lamina terminalis		candidate
+FJ1813	ru ro candidate	Right lateral geniculate body		candidate
+FJ1815	ru ro la	Mammillary body		legacy
+FJ1816	ru ro candidate	Right medial geniculate body		candidate
+FJ1816M	ru ro candidate	Left medial geniculate body		candidate
+FJ1817	ru ro candidate	Midbrain		candidate
+FJ1821	ru ro la	Peduncle of midbrain		legacy
+FJ1822	ru ro candidate	Pons		candidate
+FJ1823	ru ro candidate	Right putamen		candidate
+FJ1824	ru ro la	Right stria medullaris of thalamus		legacy
+FJ1825	ru ro candidate	Stria terminalis		candidate
+FJ1826	ru ro candidate	Right superior colliculus		candidate
+FJ1827	ru ro candidate	Right thalamus		candidate
+FJ1828	ru ro candidate	Tuber cinereum		candidate
+FJ1829	ru ro la	Right amygdala		legacy
+FJ1830	ru ro candidate	Cerebellum		candidate
+FJ1831	ru ro candidate	Medulla oblongata		candidate
+FJ1832	ru ro la	Septum of telencephalon		legacy
+FJ1833	ru ro candidate	Left superior frontal gyrus		candidate
+FJ1834	ru ro candidate	Right superior frontal gyrus		candidate
+FJ1835	ru ro candidate	Left superior parietal lobule		candidate
+FJ1836	ru ro candidate	Right superior parietal lobule		candidate
+FJ1837	ru ro la	Anterior part of left superior temporal gyrus		legacy
+FJ1838	ru ro la	Anterior part of right superior temporal gyrus		legacy
+FJ1839	ru ro la	Posterior part of left superior temporal gyrus		legacy
+FJ1840	ru ro la	Posterior part of right superior temporal gyrus		legacy
+FJ1841	ru ro candidate	Left supramarginal gyrus		candidate
+FJ1842	ru ro candidate	Right supramarginal gyrus		candidate
+FJ1843	ru ro candidate	Tentorium cerebelli		candidate
+FJ1844	ru ro candidate	Basilar artery	arteries	candidate
+FJ1846	ru ro la	Celiac artery	arteries	legacy
+FJ1853	ru ro candidate	Hepatic portal vein	veins	candidate
+FJ1858	ru ro la	Hepatovenous segment IX		legacy
+FJ1867	ru ro la	Tributary of middle hepatic vein	veins	legacy
+FJ1874	ru ro la	Left lobe branch of left hepatic artery	arteries	legacy
+FJ1883	ru ro la	Caudate lobe tributary of left hepatic biliary tree		legacy
+FJ1893	ru ro la	Left portal vein	veins	legacy
+FJ1896	ru ro candidate	Pancreatic duct		candidate
+FJ1913	ru ro la	Right portal vein	veins	legacy
+FJ1914	ru ro la	Caudate lobe branch of right portal vein	veins	legacy
+FJ1916	ru ro la	Caudate lobe branch of right hepatic artery	arteries	legacy
+FJ1924	ru ro la	Right lobe branch of right hepatic artery	arteries	legacy
+FJ1928	ru ro candidate	Superior mesenteric artery	arteries	candidate
+FJ1933	ru ro la	Bronchial artery	arteries	legacy
+FJ1934	ru ro la	Esophageal artery	arteries	legacy
+FJ1935	ru ro la	Right superior intercostal artery	arteries	legacy
+FJ1936	ru ro candidate	Right superior epigastric artery	arteries	candidate
+FJ1937	ru ro candidate	Right internal thoracic artery	arteries	candidate
+FJ1938	ru ro candidate	Right lateral thoracic artery	arteries	candidate
+FJ1939	ru ro candidate	Right first posterior intercostal artery	arteries	candidate
+FJ1950	ru ro candidate	Right second posterior intercostal artery	arteries	candidate
+FJ1961	ru ro candidate	Posterior intercostal arteries		candidate
+FJ1967	ru ro candidate	Right subcostal artery	arteries	candidate
+FJ1969	ru ro candidate	Right musculophrenic artery	arteries	candidate
+FJ1970	ru ro la	Left superior intercostal artery	arteries	legacy
+FJ1971	ru ro candidate	Left superior epigastric artery	arteries	candidate
+FJ1972	ru ro candidate	Left internal thoracic artery	arteries	candidate
+FJ1973	ru ro candidate	Left first posterior intercostal artery	arteries	candidate
+FJ1974	ru ro candidate	Left second posterior intercostal artery	arteries	candidate
+FJ1975	ru ro candidate	Posterior intercostal arteries		candidate
+FJ1976	ru ro candidate	Left lateral thoracic artery	arteries	candidate
+FJ1977	ru ro candidate	Left subcostal artery	arteries	candidate
+FJ1979	ru ro candidate	Left musculophrenic artery	arteries	candidate
+FJ1981	ru ro la	Accessory hemiazygos vein	veins	legacy
+FJ1985	ru ro la	Set of anterior intercostal veins		legacy
+FJ1986	ru ro candidate	Left superior intercostal vein	veins	candidate
+FJ1987	ru ro candidate	Left subcostal vein	veins	candidate
+FJ1988	ru ro la	Left musculophrenic vein	veins	legacy
+FJ1991	ru ro candidate	Right superior intercostal vein	veins	candidate
+FJ1993	ru ro la	Right internal thoracic vein	veins	legacy
+FJ1994	ru ro la	Set of anterior intercostal veins		legacy
+FJ1995	ru ro candidate	Right subcostal vein	veins	candidate
+FJ1996	ru ro la	Right musculophrenic vein	veins	legacy
+FJ2011	ru ro candidate	Superior mesenteric artery	arteries	candidate
+FJ2013	ru ro la	Celiac artery	arteries	legacy
+FJ2025	ru ro la	Marginal colic artery	arteries	legacy
+FJ2034	ru ro la	Ileal branch of inferior branch of ileocolic artery	arteries	legacy
+FJ2038	ru ro candidate	Right renal artery	arteries	candidate
+FJ2041	ru ro la	Right anterior segmental artery	arteries	legacy
+FJ2042	ru ro la	Superior segmental branch of right renal artery	arteries	legacy
+FJ2043	ru ro la	Inferior segmental branch of right renal artery	arteries	legacy
+FJ2044	ru ro la	Right anterior segmental artery	arteries	legacy
+FJ2045	ru ro la	Posterior segmental branch of right renal artery	arteries	legacy
+FJ2046	ru ro candidate	Left renal artery	arteries	candidate
+FJ2049	ru ro la	Inferior segmental branch of left renal artery	arteries	legacy
+FJ2052	ru ro la	Superior segmental branch of left renal artery	arteries	legacy
+FJ2053	ru ro la	Posterior segmental branch of left renal artery	arteries	legacy
+FJ2054	ru ro la	Posterior segmental branch of left renal artery	arteries	legacy
+FJ2055	ru ro candidate	Right dorsalis pedis artery	arteries	candidate
+FJ2056	ru ro candidate	Deep dorsal vein of penis	veins	candidate
+FJ2057	ru ro la	Descending branch of right lateral circumflex femoral artery	arteries	legacy
+FJ2058	ru ro la	Distal perforating artery	arteries	legacy
+FJ2059	ru ro la	Dorsal venous arch of left foot	veins	legacy
+FJ2060	ru ro la	Dorsal venous arch of left foot	veins	legacy
+FJ2061	ru ro la	Dorsal venous arch of right foot	veins	legacy
+FJ2062	ru ro la	Dorsal venous arch of right foot	veins	legacy
+FJ2063	ru ro la	Descending branch of left lateral circumflex femoral artery	arteries	legacy
+FJ2064	ru ro la	Distal perforating artery	arteries	legacy
+FJ2065	ru ro candidate	Left anterior tibial artery	arteries	candidate
+FJ2066	ru ro candidate	Left anterior tibial recurrent artery	arteries	candidate
+FJ2067	ru ro candidate	Left arcuate artery	arteries	candidate
+FJ2068	ru ro candidate	Left deep plantar artery	arteries	candidate
+FJ2069	ru ro candidate	Left descending genicular artery	arteries	candidate
+FJ2072	ru ro la	Dorsal digital artery of foot	arteries	legacy
+FJ2073	ru ro candidate	Left dorsalis pedis artery	arteries	candidate
+FJ2074	ru ro candidate	Left femoral artery	arteries	candidate
+FJ2076	ru ro candidate	Left inferior lateral genicular artery	arteries	candidate
+FJ2077	ru ro candidate	Left inferior medial genicular artery	arteries	candidate
+FJ2078	ru ro candidate	Left lateral circumflex femoral artery	arteries	candidate
+FJ2079	ru ro candidate	Left lateral plantar artery	arteries	candidate
+FJ2080	ru ro la	Left lateral superior genicular artery	arteries	legacy
+FJ2081	ru ro candidate	Left lateral tarsal artery	arteries	candidate
+FJ2082	ru ro candidate	Left medial plantar artery	arteries	candidate
+FJ2083	ru ro la	Left medial superior genicular artery	arteries	legacy
+FJ2084	ru ro la	Left middle genicular artery	arteries	legacy
+FJ2085	ru ro candidate	Left plantar arch	arteries	candidate
+FJ2086	ru ro candidate	Left popliteal artery	arteries	candidate
+FJ2087	ru ro candidate	Left posterior tibial artery	arteries	candidate
+FJ2089	ru ro la	Left superficial medial plantar artery	arteries	legacy
+FJ2090	ru ro la	Set of perforating arteries		legacy
+FJ2091	ru ro la	Set of calcaneal branches of posterior tibial artery		legacy
+FJ2092	ru ro la	Set of common plantar digital arteries		legacy
+FJ2093	ru ro la	Set of dorsal digital arteries		legacy
+FJ2094	ru ro la	Set of perforating arteries		legacy
+FJ2095	ru ro la	Set of plantar digital arteries proper		legacy
+FJ2096	ru ro la	Plantar metatarsal artery	arteries	legacy
+FJ2097	ru ro la	Left anterior tibial vein	veins	legacy
+FJ2099	ru ro candidate	Left deep femoral vein	veins	candidate
+FJ2100	ru ro la	Set of perforating veins		legacy
+FJ2102	ru ro candidate	Left femoral vein	veins	candidate
+FJ2103	ru ro candidate	Left great saphenous vein	veins	candidate
+FJ2107	ru ro la	Left genicular vein	veins	legacy
+FJ2108	ru ro la	Left genicular vein	veins	legacy
+FJ2113	ru ro la	Tributary of plantar venous arch	veins	legacy
+FJ2115	ru ro la	Tributary of plantar venous arch	veins	legacy
+FJ2117	ru ro candidate	Left popliteal vein	veins	candidate
+FJ2118	ru ro la	Left posterior tibial vein	veins	legacy
+FJ2119	ru ro la	Set of perforating veins		legacy
+FJ2120	ru ro la	Set of plantar digital veins		legacy
+FJ2121	ru ro candidate	Left small saphenous vein	veins	candidate
+FJ2122	ru ro candidate	Left superficial epigastric vein	veins	candidate
+FJ2124	ru ro la	Left genicular vein	veins	legacy
+FJ2125	ru ro la	Left genicular vein	veins	legacy
+FJ2127	ru ro la	Set of perforating arteries		legacy
+FJ2128	ru ro la	Plantar venous arch of left foot	veins	legacy
+FJ2129	ru ro la	Plantar venous arch of right foot	veins	legacy
+FJ2130	ru ro candidate	Right anterior tibial artery	arteries	candidate
+FJ2131	ru ro candidate	Right anterior tibial recurrent artery	arteries	candidate
+FJ2132	ru ro la	Right anterior tibial vein	veins	legacy
+FJ2133	ru ro candidate	Right arcuate artery	arteries	candidate
+FJ2135	ru ro candidate	Right deep femoral vein	veins	candidate
+FJ2136	ru ro candidate	Right deep plantar artery	arteries	candidate
+FJ2137	ru ro candidate	Right descending genicular artery	arteries	candidate
+FJ2138	ru ro la	Set of perforating veins		legacy
+FJ2141	ru ro la	Dorsal digital artery of foot	arteries	legacy
+FJ2143	ru ro candidate	Right femoral artery	arteries	candidate
+FJ2144	ru ro candidate	Right femoral vein	veins	candidate
+FJ2145	ru ro candidate	Right great saphenous vein	veins	candidate
+FJ2150	ru ro candidate	Right inferior lateral genicular artery	arteries	candidate
+FJ2151	ru ro la	Right genicular vein	veins	legacy
+FJ2152	ru ro candidate	Right inferior medial genicular artery	arteries	candidate
+FJ2153	ru ro la	Right genicular vein	veins	legacy
+FJ2158	ru ro candidate	Right lateral circumflex femoral artery	arteries	candidate
+FJ2159	ru ro candidate	Right lateral plantar artery	arteries	candidate
+FJ2160	ru ro la	Tributary of plantar venous arch	veins	legacy
+FJ2162	ru ro la	Right lateral superior genicular artery	arteries	legacy
+FJ2163	ru ro candidate	Right lateral tarsal artery	arteries	candidate
+FJ2164	ru ro candidate	Right medial plantar artery	arteries	candidate
+FJ2165	ru ro la	Tributary of plantar venous arch	veins	legacy
+FJ2166	ru ro la	Right medial superior genicular artery	arteries	legacy
+FJ2167	ru ro la	Right middle genicular artery	arteries	legacy
+FJ2169	ru ro candidate	Right plantar arch	arteries	candidate
+FJ2170	ru ro candidate	Right popliteal artery	arteries	candidate
+FJ2171	ru ro candidate	Right popliteal vein	veins	candidate
+FJ2172	ru ro candidate	Right posterior tibial artery	arteries	candidate
+FJ2173	ru ro la	Right posterior tibial vein	veins	legacy
+FJ2174	ru ro la	Set of perforating veins		legacy
+FJ2175	ru ro la	Set of plantar digital veins		legacy
+FJ2176	ru ro candidate	Right small saphenous vein	veins	candidate
+FJ2178	ru ro candidate	Right superficial epigastric vein	veins	candidate
+FJ2179	ru ro la	Right superficial medial plantar artery	arteries	legacy
+FJ2181	ru ro la	Right genicular vein	veins	legacy
+FJ2182	ru ro la	Right genicular vein	veins	legacy
+FJ2183	ru ro la	Left anterior tibial vein	veins	legacy
+FJ2184	ru ro la	Left fibular vein	veins	legacy
+FJ2185	ru ro la	Set of dorsal digital veins		legacy
+FJ2186	ru ro la	Dorsal metacarpal vein	veins	legacy
+FJ2187	ru ro la	Left fibular vein	veins	legacy
+FJ2188	ru ro la	Left lateral circumflex femoral vein	veins	legacy
+FJ2189	ru ro la	Left medial circumflex femoral vein	veins	legacy
+FJ2190	ru ro la	Right fibular vein	veins	legacy
+FJ2191	ru ro la	Plantar metatarsal vein	veins	legacy
+FJ2192	ru ro la	Set of perforating veins		legacy
+FJ2193	ru ro la	Right anterior tibial vein	veins	legacy
+FJ2194	ru ro la	Right fibular vein	veins	legacy
+FJ2195	ru ro la	Set of calcaneal branches of posterior tibial artery		legacy
+FJ2196	ru ro la	Set of common plantar digital arteries		legacy
+FJ2197	ru ro la	Set of dorsal digital arteries		legacy
+FJ2198	ru ro la	Set of dorsal digital veins		legacy
+FJ2199	ru ro la	Dorsal metacarpal vein	veins	legacy
+FJ2200	ru ro la	Right fibular vein	veins	legacy
+FJ2201	ru ro la	Right lateral circumflex femoral vein	veins	legacy
+FJ2202	ru ro la	Right medial circumflex femoral vein	veins	legacy
+FJ2203	ru ro la	Set of perforating arteries		legacy
+FJ2204	ru ro la	Set of plantar digital arteries proper		legacy
+FJ2205	ru ro la	Set of plantar digital arteries proper		legacy
+FJ2206	ru ro la	Plantar metatarsal artery	arteries	legacy
+FJ2207	ru ro la	Plantar metatarsal vein	veins	legacy
+FJ2208	ru ro la	Superficial dorsal vein of penis	veins	legacy
+FJ2209	ru ro candidate	Right inferior thyroid artery	arteries	candidate
+FJ2210	ru ro candidate	Left inferior thyroid artery	arteries	candidate
+FJ2211	ru ro la	Acromial branch of left thoraco-acromial artery	arteries	legacy
+FJ2212	ru ro candidate	Left anterior circumflex humeral artery	arteries	candidate
+FJ2213	ru ro candidate	Left anterior circumflex humeral vein	veins	candidate
+FJ2214	ru ro candidate	Left anterior interosseous artery	arteries	candidate
+FJ2215	ru ro candidate	Left inferior ulnar collateral artery	arteries	candidate
+FJ2216	ru ro candidate	Left axillary artery	arteries	candidate
+FJ2217	ru ro candidate	Left axillary vein	veins	candidate
+FJ2218	ru ro candidate	Left basilic vein	veins	candidate
+FJ2219	ru ro candidate	Left brachial artery	arteries	candidate
+FJ2220	ru ro candidate	Left cephalic vein	veins	candidate
+FJ2221	ru ro candidate	Left circumflex scapular artery	arteries	candidate
+FJ2222	ru ro candidate	Left circumflex scapular vein	veins	candidate
+FJ2223	ru ro candidate	Left common interosseous artery	arteries	candidate
+FJ2224	ru ro candidate	Left costocervical trunk	arteries	candidate
+FJ2225	ru ro candidate	Left deep brachial artery	arteries	candidate
+FJ2226	ru ro candidate	Left deep cervical artery	arteries	candidate
+FJ2227	ru ro candidate	Left deep palmar arch	arteries	candidate
+FJ2228	ru ro la	Dorsal venous network of left hand		legacy
+FJ2229	ru ro la	Left deep palmar venous arch	veins	legacy
+FJ2230	ru ro la	Deltoid branch of left thoraco-acromial artery	arteries	legacy
+FJ2231	ru ro la	Dorsal carpal branch of left radial artery	arteries	legacy
+FJ2232	ru ro candidate	Left dorsal scapular artery	arteries	candidate
+FJ2233	ru ro candidate	Left lateral thoracic vein	veins	candidate
+FJ2234	ru ro candidate	Left median antebrachial vein	veins	candidate
+FJ2235	ru ro candidate	Left median cubital vein	veins	candidate
+FJ2236	ru ro candidate	Left dorsal carpal branch of ulnar artery	arteries	candidate
+FJ2237	ru ro la	Left palmar metacarpal artery	arteries	legacy
+FJ2238	ru ro la	Left palmar metacarpal vein	veins	legacy
+FJ2239	ru ro candidate	Left posterior circumflex humeral artery	arteries	candidate
+FJ2240	ru ro candidate	Left posterior circumflex humeral artery	arteries	candidate
+FJ2241	ru ro candidate	Left posterior ulnar recurrent artery	arteries	candidate
+FJ2242	ru ro candidate	Left radial artery	arteries	candidate
+FJ2243	ru ro candidate	Left radial recurrent artery	arteries	candidate
+FJ2244	ru ro la	Left radial vein	veins	legacy
+FJ2245	ru ro candidate	Left recurrent interosseous artery	arteries	candidate
+FJ2246	ru ro candidate	Left subscapular artery	arteries	candidate
+FJ2247	ru ro candidate	Left subscapular vein	veins	candidate
+FJ2248	ru ro la	Left superficial palmar arterial arch	arteries	legacy
+FJ2249	ru ro la	Left superficial palmar venous arch	veins	legacy
+FJ2250	ru ro candidate	Left suprascapular vein	veins	candidate
+FJ2251	ru ro candidate	Left suprascapular artery	arteries	candidate
+FJ2252	ru ro la	Trunk of left thoraco-acromial artery	arteries	legacy
+FJ2253	ru ro candidate	Left thoracodorsal artery	arteries	candidate
+FJ2254	ru ro candidate	Left thoracodorsal vein	veins	candidate
+FJ2255	ru ro candidate	Left thyrocervical trunk	arteries	candidate
+FJ2256	ru ro la	Left superficial cervical artery	arteries	legacy
+FJ2257	ru ro candidate	Left transverse cervical artery	arteries	candidate
+FJ2258	ru ro candidate	Left ulnar artery	arteries	candidate
+FJ2259	ru ro candidate	Left anterior ulnar recurrent artery	arteries	candidate
+FJ2260	ru ro la	Left ulnar vein	veins	legacy
+FJ2261	ru ro la	Radial collateral branch of left deep brachial artery	arteries	legacy
+FJ2262	ru ro la	Radial collateral branch of right deep brachial artery	arteries	legacy
+FJ2263	ru ro la	Acromial branch of right thoraco-acromial artery	arteries	legacy
+FJ2264	ru ro candidate	Right anterior circumflex humeral artery	arteries	candidate
+FJ2265	ru ro candidate	Right anterior circumflex humeral vein	veins	candidate
+FJ2266	ru ro candidate	Right anterior interosseous artery	arteries	candidate
+FJ2267	ru ro candidate	Right inferior ulnar collateral artery	arteries	candidate
+FJ2268	ru ro candidate	Right axillary artery	arteries	candidate
+FJ2269	ru ro candidate	Right axillary vein	veins	candidate
+FJ2270	ru ro candidate	Right basilic vein	veins	candidate
+FJ2271	ru ro candidate	Right brachial artery	arteries	candidate
+FJ2272	ru ro candidate	Right cephalic vein	veins	candidate
+FJ2273	ru ro candidate	Right circumflex scapular artery	arteries	candidate
+FJ2274	ru ro candidate	Right circumflex scapular vein	veins	candidate
+FJ2275	ru ro candidate	Right common interosseous artery	arteries	candidate
+FJ2276	ru ro candidate	Right costocervical trunk	arteries	candidate
+FJ2277	ru ro candidate	Right deep brachial artery	arteries	candidate
+FJ2278	ru ro candidate	Right deep cervical artery	arteries	candidate
+FJ2279	ru ro candidate	Right deep palmar arch	arteries	candidate
+FJ2280	ru ro la	Dorsal venous network of right hand		legacy
+FJ2281	ru ro la	Right deep palmar venous arch	veins	legacy
+FJ2282	ru ro la	Deltoid branch of right thoraco-acromial artery	arteries	legacy
+FJ2283	ru ro la	Dorsal carpal branch of right radial artery	arteries	legacy
+FJ2284	ru ro candidate	Right dorsal scapular artery	arteries	candidate
+FJ2285	ru ro candidate	Right lateral thoracic vein	veins	candidate
+FJ2286	ru ro candidate	Right median antebrachial vein	veins	candidate
+FJ2287	ru ro candidate	Right median cubital vein	veins	candidate
+FJ2288	ru ro candidate	Right dorsal carpal branch of ulnar artery	arteries	candidate
+FJ2289	ru ro la	Right palmar metacarpal artery	arteries	legacy
+FJ2290	ru ro la	Right palmar metacarpal vein	veins	legacy
+FJ2291	ru ro candidate	Right posterior circumflex humeral artery	arteries	candidate
+FJ2292	ru ro candidate	Right posterior circumflex humeral artery	arteries	candidate
+FJ2293	ru ro candidate	Right posterior ulnar recurrent artery	arteries	candidate
+FJ2294	ru ro candidate	Right radial artery	arteries	candidate
+FJ2295	ru ro candidate	Right radial recurrent artery	arteries	candidate
+FJ2296	ru ro la	Right radial vein	veins	legacy
+FJ2297	ru ro candidate	Right recurrent interosseous artery	arteries	candidate
+FJ2298	ru ro candidate	Right subscapular artery	arteries	candidate
+FJ2299	ru ro candidate	Right subscapular vein	veins	candidate
+FJ2300	ru ro la	Right superficial palmar arterial arch	arteries	legacy
+FJ2301	ru ro la	Right superficial palmar venous arch	veins	legacy
+FJ2302	ru ro candidate	Right suprascapular vein	veins	candidate
+FJ2303	ru ro candidate	Right suprascapular artery	arteries	candidate
+FJ2304	ru ro la	Trunk of right thoraco-acromial artery	arteries	legacy
+FJ2305	ru ro candidate	Right thoracodorsal artery	arteries	candidate
+FJ2306	ru ro candidate	Right thoracodorsal vein	veins	candidate
+FJ2307	ru ro candidate	Right thyrocervical trunk	arteries	candidate
+FJ2308	ru ro la	Right superficial cervical artery	arteries	legacy
+FJ2309	ru ro candidate	Right transverse cervical artery	arteries	candidate
+FJ2310	ru ro candidate	Right ulnar artery	arteries	candidate
+FJ2311	ru ro candidate	Right anterior ulnar recurrent artery	arteries	candidate
+FJ2312	ru ro la	Right ulnar vein	veins	legacy
+FJ2313	ru ro la	Left medial brachial vein	veins	legacy
+FJ2314	ru ro la	Left arteria radialis indicis	arteries	legacy
+FJ2315	ru ro la	Left first common palmar digital artery	arteries	legacy
+FJ2316	ru ro la	Left second common palmar digital artery	arteries	legacy
+FJ2317	ru ro la	Left third common palmar digital artery	arteries	legacy
+FJ2318	ru ro la	Set of dorsal digital arteries		legacy
+FJ2319	ru ro la	Proper palmar digital vein of left little finger	veins	legacy
+FJ2320	ru ro la	Left palmar metacarpal vein	veins	legacy
+FJ2321	ru ro la	Proper palmar digital vein of left little finger	veins	legacy
+FJ2322	ru ro la	Common palmar digital vein	veins	legacy
+FJ2323	ru ro la	Left palmar metacarpal vein	veins	legacy
+FJ2324	ru ro la	Proper palmar digital vein of left index finger	veins	legacy
+FJ2325	ru ro la	Proper palmar digital vein of left index finger	veins	legacy
+FJ2326	ru ro la	Proper palmar digital vein of left middle finger	veins	legacy
+FJ2327	ru ro la	Proper palmar digital vein of left ring finger	veins	legacy
+FJ2328	ru ro la	Proper palmar digital vein of left ring finger	veins	legacy
+FJ2329	ru ro la	Proper palmar digital vein of left little finger	veins	legacy
+FJ2330	ru ro la	Pectoral branch of left thoraco-acromial artery	arteries	legacy
+FJ2331	ru ro la	Middle collateral branch of left deep brachial artery	arteries	legacy
+FJ2332	ru ro la	Left arteria radialis indicis	arteries	legacy
+FJ2333	ru ro la	Medial proper palmar digital artery of left index finger	arteries	legacy
+FJ2334	ru ro la	Lateral proper palmar digital artery of left middle finger	arteries	legacy
+FJ2335	ru ro la	Lateral proper palmar digital artery of left ring finger	arteries	legacy
+FJ2336	ru ro la	Lateral proper palmar digital artery of left little finger	arteries	legacy
+FJ2337	ru ro la	Left fourth common palmar digital artery	arteries	legacy
+FJ2338	ru ro la	Left arteria princeps pollicis	arteries	legacy
+FJ2339	ru ro la	Left arteria princeps pollicis	arteries	legacy
+FJ2340	ru ro la	Proper palmar digital vein of left middle finger	veins	legacy
+FJ2341	ru ro la	Right medial brachial vein	veins	legacy
+FJ2342	ru ro la	Right arteria radialis indicis	arteries	legacy
+FJ2343	ru ro la	Right first common palmar digital artery	arteries	legacy
+FJ2344	ru ro la	Right second common palmar digital artery	arteries	legacy
+FJ2345	ru ro la	Right third common palmar digital artery	arteries	legacy
+FJ2346	ru ro la	Set of dorsal digital arteries		legacy
+FJ2347	ru ro la	Set of dorsal metacarpal arteries		legacy
+FJ2348	ru ro la	Set of dorsal metacarpal arteries		legacy
+FJ2349	ru ro la	Proper palmar digital vein of right little finger	veins	legacy
+FJ2350	ru ro la	Right palmar metacarpal vein	veins	legacy
+FJ2351	ru ro la	Proper palmar digital vein of right little finger	veins	legacy
+FJ2352	ru ro la	Common palmar digital vein	veins	legacy
+FJ2353	ru ro la	Right palmar metacarpal vein	veins	legacy
+FJ2354	ru ro la	Proper palmar digital vein of right index finger	veins	legacy
+FJ2355	ru ro la	Proper palmar digital vein of right index finger	veins	legacy
+FJ2356	ru ro la	Proper palmar digital vein of right middle finger	veins	legacy
+FJ2357	ru ro la	Proper palmar digital vein of right middle finger	veins	legacy
+FJ2358	ru ro la	Proper palmar digital vein of right ring finger	veins	legacy
+FJ2359	ru ro la	Proper palmar digital vein of right ring finger	veins	legacy
+FJ2360	ru ro la	Proper palmar digital vein of right little finger	veins	legacy
+FJ2361	ru ro la	Pectoral branch of right thoraco-acromial artery	arteries	legacy
+FJ2362	ru ro la	Middle collateral branch of right deep brachial artery	arteries	legacy
+FJ2363	ru ro la	Right arteria radialis indicis	arteries	legacy
+FJ2364	ru ro la	Medial proper palmar digital artery of right index finger	arteries	legacy
+FJ2365	ru ro la	Lateral proper palmar digital artery of right middle finger	arteries	legacy
+FJ2366	ru ro la	Lateral proper palmar digital artery of right ring finger	arteries	legacy
+FJ2367	ru ro la	Medial proper palmar digital artery of right middle finger	arteries	legacy
+FJ2368	ru ro la	Lateral proper palmar digital artery of right little finger	arteries	legacy
+FJ2369	ru ro la	Medial proper palmar digital artery of right ring finger	arteries	legacy
+FJ2370	ru ro la	Right fourth common palmar digital artery	arteries	legacy
+FJ2371	ru ro la	Right arteria princeps pollicis	arteries	legacy
+FJ2372	ru ro la	Right arteria princeps pollicis	arteries	legacy
+FJ2373	ru ro candidate	Right superior ulnar collateral artery	arteries	candidate
+FJ2374	ru ro candidate	Left superior ulnar collateral artery	arteries	candidate
+FJ2386	ru ro la	Caudate lobe branch of right hepatic artery	arteries	legacy
+FJ2394	ru ro la	Right lobe branch of right hepatic artery	arteries	legacy
+FJ2404	ru ro la	Left portal vein	veins	legacy
+FJ2405	ru ro la	Right portal vein	veins	legacy
+FJ2409	ru ro la	Hepatovenous segment VII		legacy
+FJ2414	ru ro la	Middle hepatic vein	veins	legacy
+FJ2415	ru ro candidate	Left hepatic vein	veins	candidate
+FJ2416	ru ro candidate	Right hepatic vein	veins	candidate
+FJ2417	ru ro la	Left anterior cusp of pulmonary valve		legacy
+FJ2418	ru ro la	Anterolateral head of lateral papillary muscle of left ventricle	heart	legacy
+FJ2426	ru ro la	Left posterior cusp of aortic valve	heart	legacy
+FJ2427	ru ro la	Posterior cusp of pulmonary valve	heart	legacy
+FJ2428	ru ro la	Wall of ventricle	heart	legacy
+FJ2429	ru ro la	Lateral papillary muscle of left ventricle	heart	legacy
+FJ2431	ru ro la	Right posterior cusp of aortic valve	heart	legacy
+FJ2434	ru ro la	Right anterior cusp of pulmonary valve	heart	legacy
+FJ2435	ru ro la	Anterior cusp of aortic valve	heart	legacy
+FJ2438	ru ro la	Wall of left atrium	heart	legacy
+FJ2439	ru ro la	Wall of right atrium	heart	legacy
+FJ2440	ru ro candidate	Cricoid cartilage		candidate
+FJ2441	ru ro la	Inferior lingular bronchial tree	airwayBP9	legacy
+FJ2442	ru ro la	Left medial basal segmental bronchial tree	airwayBP9	legacy
+FJ2443	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2444	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2445	ru ro la	Left lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2446	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2447	ru ro la	Left posterior segmental bronchial tree	airwayBP9	legacy
+FJ2448	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2449	ru ro la	Lateral segmental bronchial tree	airwayBP9	legacy
+FJ2451	ru ro la	Medial segmental bronchial tree	airwayBP9	legacy
+FJ2452	ru ro la	Right anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2453	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2454	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2455	ru ro la	Right lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2456	ru ro la	Right medial basal segmental bronchial tree	airwayBP9	legacy
+FJ2457	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2458	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2459	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2460	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2461	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2462	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2463	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2464	ru ro la	Left apical segmental bronchial tree	airwayBP9	legacy
+FJ2465	ru ro la	Left posterior segmental bronchial tree	airwayBP9	legacy
+FJ2466	ru ro la	Left posterior segmental bronchial tree	airwayBP9	legacy
+FJ2467	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2468	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2469	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2470	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2471	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2472	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2473	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2474	ru ro la	Left anterior segmental bronchial tree	airwayBP9	legacy
+FJ2475	ru ro la	Inferior lingular bronchial tree	airwayBP9	legacy
+FJ2476	ru ro la	Superior lingular bronchial tree	airwayBP9	legacy
+FJ2477	ru ro la	Superior lingular bronchial tree	airwayBP9	legacy
+FJ2478	ru ro la	Superior lingular bronchial tree	airwayBP9	legacy
+FJ2479	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2480	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2481	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2482	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2483	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2484	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2485	ru ro la	Left superior segmental bronchial tree	airwayBP9	legacy
+FJ2486	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2487	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2488	ru ro la	Right medial basal segmental bronchial tree	airwayBP9	legacy
+FJ2489	ru ro la	Right posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2490	ru ro la	Right lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2491	ru ro la	Right lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2492	ru ro la	Right lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2493	ru ro la	Right anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2494	ru ro la	Right anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2495	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2496	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2497	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2498	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2499	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2500	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2501	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2502	ru ro la	Right superior segmental bronchial tree	airwayBP9	legacy
+FJ2503	ru ro la	Lateral segmental bronchial tree	airwayBP9	legacy
+FJ2504	ru ro la	Lateral segmental bronchial tree	airwayBP9	legacy
+FJ2505	ru ro la	Lateral segmental bronchial tree	airwayBP9	legacy
+FJ2506	ru ro la	Medial segmental bronchial tree	airwayBP9	legacy
+FJ2507	ru ro la	Medial segmental bronchial tree	airwayBP9	legacy
+FJ2508	ru ro la	Medial segmental bronchial tree	airwayBP9	legacy
+FJ2509	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2510	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2511	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2512	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2513	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2514	ru ro la	Right anterior segmental bronchial tree	airwayBP9	legacy
+FJ2515	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2516	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2517	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2518	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2519	ru ro la	Right posterior segmental bronchial tree	airwayBP9	legacy
+FJ2520	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2521	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2522	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2523	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2524	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2525	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2526	ru ro la	Right apical segmental bronchial tree	airwayBP9	legacy
+FJ2527	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2528	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2529	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2530	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2531	ru ro la	Left posterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2532	ru ro la	Left lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2533	ru ro la	Left lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2534	ru ro la	Left lateral basal segmental bronchial tree	airwayBP9	legacy
+FJ2535	ru ro la	Left anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2536	ru ro la	Left anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2537	ru ro la	Left medial basal segmental bronchial tree	airwayBP9	legacy
+FJ2538	ru ro la	Left anterior basal segmental bronchial tree	airwayBP9	legacy
+FJ2540	ru ro la	Superior lingular bronchial tree	airwayBP9	legacy
+FJ2552	ru ro candidate	Tendinous arch of levator ani	tendons	candidate
+FJ2553	ru ro candidate	Tendinous arch of levator ani	tendons	candidate
+FJ2554	ru ro candidate	Right major alar cartilage		candidate
+FJ2555	ru ro candidate	Left major alar cartilage		candidate
+FJ2556	ru ro la	Left lateral nasal cartilage		legacy
+FJ2557	ru ro la	Septal nasal cartilage		legacy
+FJ2558	ru ro la	Right lateral nasal cartilage		legacy
+FJ2562	ru ro candidate	Splenic artery	arteries	candidate
+FJ2565	ru ro la	Appendix		legacy
+FJ2568	ru ro la	Taenia libera		legacy
+FJ2569	ru ro la	Taenia mesocolica		legacy
+FJ2570	ru ro la	Taenia omentalis		legacy
+FJ2599	ru ro la	Ileocecal junction		legacy
+FJ2629	ru ro la	Parenchyma of pancreas		legacy
+FJ2630	ru ro la	Pancreatic duct tree		legacy
+FJ2631	ru ro la	Trunk of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2632	ru ro la	First right anterior branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2633	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2634	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2635	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2636	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2637	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2638	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2639	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2640	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2641	ru ro la	Third right anterior branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2642	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2643	ru ro la	Conus branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2644	ru ro la	Conus branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2645	ru ro la	First right anterior branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2646	ru ro la	Second right anterior branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2647	ru ro la	Third right anterior branch of anterior interventricular branch of left coronary artery	arteries	legacy
+FJ2648	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	arteries	legacy
+FJ2649	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2650	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2651	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2652	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2653	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2654	ru ro la	Circumflex branch of left coronary artery	arteries	legacy
+FJ2655	ru ro candidate	Coronary sinus	veins	candidate
+FJ2656	ru ro candidate	Great cardiac vein	veins	candidate
+FJ2657	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2658	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2659	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2660	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2661	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2662	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2663	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2664	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2665	ru ro candidate	Anterior interventricular vein	veins	candidate
+FJ2667	ru ro la	Marginal branch of right coronary artery	arteries	legacy
+FJ2668	ru ro la	Marginal branch of right coronary artery	arteries	legacy
+FJ2670	ru ro la	Right conus artery	arteries	legacy
+FJ2671	ru ro la	First anterior ventricular branch of right coronary artery	arteries	legacy
+FJ2672	ru ro la	Marginal branch of right coronary artery	arteries	legacy
+FJ2673	ru ro la	First anterior ventricular branch of right coronary artery	arteries	legacy
+FJ2674	ru ro la	Marginal branch of right coronary artery	arteries	legacy
+FJ2675	ru ro la	Marginal branch of right coronary artery	arteries	legacy
+FJ2676	ru ro la	Right conus artery	arteries	legacy
+FJ2677	ru ro la	First anterior ventricular branch of right coronary artery	arteries	legacy
+FJ2678	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2679	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2680	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2681	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2682	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2683	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2684	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2685	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2686	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2687	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2688	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2689	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2690	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2691	ru ro candidate	Middle cardiac vein	veins	candidate
+FJ2692	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2693	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2694	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2695	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2696	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2697	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2698	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2699	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2700	ru ro la	Posterior interventricular branch of right coronary artery	arteries	legacy
+FJ2701	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2702	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2703	ru ro la	Left marginal vein	veins	legacy
+FJ2704	ru ro la	Left marginal vein	veins	legacy
+FJ2705	ru ro la	Left marginal vein	veins	legacy
+FJ2706	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2707	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2708	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2709	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2710	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2711	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2712	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2713	ru ro la	Posterior vein of left ventricle	veins	legacy
+FJ2714	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2715	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2716	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2717	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2718	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2719	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2720	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2721	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2722	ru ro la	First posterior ventricular branch of right coronary artery	arteries	legacy
+FJ2723	ru ro la	Trunk of right coronary artery	arteries	legacy
+FJ2724	ru ro candidate	Small cardiac vein	veins	candidate
+FJ2725	ru ro la	Anterior cardiac vein	veins	legacy
+FJ2727	ru ro la	Right marginal vein	veins	legacy
+FJ2728	ru ro la	Right marginal vein	veins	legacy
+FJ2729	ru ro la	Right marginal vein	veins	legacy
+FJ2730	ru ro la	Anterior cardiac vein	veins	legacy
+FJ2731	ru ro candidate	Small cardiac vein	veins	candidate
+FJ2732	ru ro la	Septal branch of anterior interventricular artery	arteries	legacy
+FJ2733	ru ro la	Septal branch of anterior interventricular artery	arteries	legacy
+FJ2734	ru ro la	Septal branch of anterior interventricular artery	arteries	legacy
+FJ2735	ru ro la	First septal branch of right posterior interventricular artery	arteries	legacy
+FJ2736	ru ro la	Second septal branch of right posterior interventricular artery	arteries	legacy
+FJ2737	ru ro la	Trunk of left coronary artery	arteries	legacy
+FJ2744	ru ro candidate	Left pterygomandibular raphe		candidate
+FJ2749	ru ro candidate	Pharyngeal raphe		candidate
+FJ2756	ru ro candidate	Right pterygomandibular raphe		candidate
+FJ2761	ru ro candidate	Tongue		candidate
+FJ2763	ru ro candidate	Left stylohyoid ligament		candidate
+FJ2764	ru ro candidate	Right stylohyoid ligament		candidate
+FJ2765	ru ro candidate	Left sublingual gland		candidate
+FJ2766	ru ro candidate	Left submandibular gland		candidate
+FJ2767	ru ro candidate	Right sublingual gland		candidate
+FJ2768	ru ro candidate	Right submandibular gland		candidate
+FJ2769	ru ro candidate	Cricoid cartilage		candidate
+FJ2770	ru ro candidate	Epiglottis		candidate
+FJ2771	ru ro candidate	Hyo-epiglottic ligament		candidate
+FJ2773	ru ro candidate	Left cuneiform cartilage		candidate
+FJ2775	ru ro candidate	Left arytenoid cartilage		candidate
+FJ2776	ru ro candidate	Left corniculate cartilage		candidate
+FJ2777	ru ro candidate	Left conus elasticus		candidate
+FJ2779	ru ro candidate	Left lateral thyrohyoid ligament		candidate
+FJ2786	ru ro candidate	Left thyrohyoid membrane		candidate
+FJ2787	ru ro candidate	Left vocal ligament		candidate
+FJ2789	ru ro candidate	Median cricothyroid ligament		candidate
+FJ2790	ru ro candidate	Median thyrohyoid ligament		candidate
+FJ2792	ru ro candidate	Right arytenoid cartilage		candidate
+FJ2793	ru ro candidate	Right corniculate cartilage		candidate
+FJ2794	ru ro candidate	Right conus elasticus		candidate
+FJ2795	ru ro candidate	Right cuneiform cartilage		candidate
+FJ2797	ru ro candidate	Right lateral thyrohyoid ligament		candidate
+FJ2804	ru ro candidate	Right thyrohyoid membrane		candidate
+FJ2805	ru ro candidate	Right vocal ligament		candidate
+FJ2807	ru ro candidate	Thyro-epiglottic ligament		candidate
+FJ2810	ru ro candidate	Skin		candidate
+FJ2811	ru ro candidate	External ear		candidate
+FJ2812	ru ro candidate	Eyebrow		candidate
+FJ2813	ru ro la	Hair of head		legacy
+FJ2814	ru ro la	Lip		legacy
+FJ2815	ru ro la	Pubic hair		legacy
+FJ2816	ru ro la	Caudate lobe of liver		legacy
+FJ2818	ru ro la	Hepatovenous segment II		legacy
+FJ2819	ru ro la	Hepatovenous segment III		legacy
+FJ2820	ru ro la	Hepatovenous segment IV		legacy
+FJ2821	ru ro la	Hepatovenous segment V		legacy
+FJ2822	ru ro la	Hepatovenous segment VI		legacy
+FJ2823	ru ro la	Hepatovenous segment VIII		legacy
+FJ2824	ru ro la	Hepatovenous segment VIII		legacy
+FJ2881	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2882	ru ro la	Left lateral basal segmental artery	arteries	legacy
+FJ2883	ru ro la	Left anterior basal segmental artery	arteries	legacy
+FJ2884	ru ro la	Left medial basal segmental artery	arteries	legacy
+FJ2885	ru ro la	Left medial basal segmental artery	arteries	legacy
+FJ2886	ru ro la	Left anterior basal segmental artery	arteries	legacy
+FJ2887	ru ro la	Left anterior basal segmental artery	arteries	legacy
+FJ2888	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2889	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2890	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2891	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2892	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2893	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2894	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2895	ru ro la	Left superior segmental artery	arteries	legacy
+FJ2896	ru ro la	Inferior lingular artery	arteries	legacy
+FJ2897	ru ro la	Inferior lingular artery	arteries	legacy
+FJ2898	ru ro la	Superior lingular artery	arteries	legacy
+FJ2899	ru ro la	Superior lingular artery	arteries	legacy
+FJ2900	ru ro la	Superior lingular artery	arteries	legacy
+FJ2901	ru ro la	Superior lingular artery	arteries	legacy
+FJ2902	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2903	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2904	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2905	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2906	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2907	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2908	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2909	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2910	ru ro la	Left anterior segmental artery	arteries	legacy
+FJ2911	ru ro la	Left posterior segmental artery	arteries	legacy
+FJ2912	ru ro la	Left posterior segmental artery	arteries	legacy
+FJ2913	ru ro la	Left posterior segmental artery	arteries	legacy
+FJ2914	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2915	ru ro la	Left apical segmental artery	arteries	legacy
+FJ2916	ru ro la	Left apical segmental artery	arteries	legacy
+FJ2917	ru ro la	Left apical segmental artery	arteries	legacy
+FJ2918	ru ro la	Left apical segmental artery	arteries	legacy
+FJ2919	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2920	ru ro la	Left posterior basal segmental artery	arteries	legacy
+FJ2921	ru ro la	Left lateral basal segmental artery	arteries	legacy
+FJ2922	ru ro la	Left lateral basal segmental artery	arteries	legacy
+FJ2923	ru ro la	Left lateral basal segmental artery	arteries	legacy
+FJ2924	ru ro candidate	Left pulmonary artery	arteries	candidate
+FJ2925	ru ro candidate	Left superior pulmonary vein		candidate
+FJ2926	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2927	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2928	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2929	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2930	ru ro la	Left anterior segmental vein	veins	legacy
+FJ2931	ru ro la	Left anterior segmental vein	veins	legacy
+FJ2932	ru ro la	Left anterior segmental vein	veins	legacy
+FJ2933	ru ro candidate	Left superior pulmonary vein		candidate
+FJ2934	ru ro la	Inferior lingular vein	veins	legacy
+FJ2935	ru ro la	Inferior lingular vein	veins	legacy
+FJ2936	ru ro la	Left apical segmental vein	veins	legacy
+FJ2937	ru ro la	Superior lingular vein	veins	legacy
+FJ2938	ru ro la	Superior lingular vein	veins	legacy
+FJ2939	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2940	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2941	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2942	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2943	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2944	ru ro candidate	Left inferior pulmonary vein		candidate
+FJ2945	ru ro la	Left posterior basal segmental vein	veins	legacy
+FJ2946	ru ro la	Left posterior basal segmental vein	veins	legacy
+FJ2947	ru ro la	Left apical segmental vein	veins	legacy
+FJ2948	ru ro la	Left posterior basal segmental vein	veins	legacy
+FJ2949	ru ro la	Left posterior basal segmental vein	veins	legacy
+FJ2950	ru ro candidate	Left inferior pulmonary vein		candidate
+FJ2951	ru ro la	Left lateral basal segmental vein	veins	legacy
+FJ2952	ru ro la	Left lateral basal segmental vein	veins	legacy
+FJ2953	ru ro la	Left lateral basal segmental vein	veins	legacy
+FJ2954	ru ro la	Left lateral basal segmental vein	veins	legacy
+FJ2955	ru ro candidate	Left inferior pulmonary vein		candidate
+FJ2956	ru ro la	Left anterior basal segmental vein	veins	legacy
+FJ2957	ru ro la	Left anterior basal segmental vein	veins	legacy
+FJ2958	ru ro la	Left apical segmental vein	veins	legacy
+FJ2959	ru ro la	Left anterior basal segmental vein	veins	legacy
+FJ2960	ru ro la	Left anterior basal segmental vein	veins	legacy
+FJ2961	ru ro la	Left apical segmental vein	veins	legacy
+FJ2962	ru ro la	Left apical segmental vein	veins	legacy
+FJ2963	ru ro la	Left apical segmental vein	veins	legacy
+FJ2964	ru ro la	Left apical segmental vein	veins	legacy
+FJ2965	ru ro la	Left posterior segmental vein	veins	legacy
+FJ2967	ru ro la	Apical part of right apical segmental artery	arteries	legacy
+FJ2968	ru ro la	Apical part of right posterior segmental artery	arteries	legacy
+FJ2969	ru ro la	Apical part of right posterior segmental artery	arteries	legacy
+FJ2970	ru ro la	Posterior part of right posterior segmental artery	arteries	legacy
+FJ2971	ru ro la	Posterior part of right posterior segmental artery	arteries	legacy
+FJ2972	ru ro la	Posterior part of right posterior segmental artery	arteries	legacy
+FJ2973	ru ro la	Right upper lobar artery	arteries	legacy
+FJ2974	ru ro la	Posterior branch of right anterior segmental artery	arteries	legacy
+FJ2975	ru ro la	Anterior branch of right anterior segmental artery	arteries	legacy
+FJ2976	ru ro la	Anterior branch of right anterior segmental artery	arteries	legacy
+FJ2977	ru ro la	Anterior branch of right anterior segmental artery	arteries	legacy
+FJ2978	ru ro la	Anterior part of right apical segmental artery	arteries	legacy
+FJ2979	ru ro la	Anterior branch of right anterior segmental artery	arteries	legacy
+FJ2980	ru ro la	Posterior branch of right anterior segmental artery	arteries	legacy
+FJ2981	ru ro la	Posterior branch of right anterior segmental artery	arteries	legacy
+FJ2982	ru ro la	Anterior branch of lateral segmental artery	arteries	legacy
+FJ2983	ru ro la	Posterior branch of lateral segmental artery	arteries	legacy
+FJ2984	ru ro la	Posterior branch of lateral segmental artery	arteries	legacy
+FJ2985	ru ro la	Anterior branch of lateral segmental artery	arteries	legacy
+FJ2986	ru ro la	Superior branch of medial segmental artery	arteries	legacy
+FJ2987	ru ro la	Inferior branch of medial segmental artery	arteries	legacy
+FJ2988	ru ro la	Inferior branch of medial segmental artery	arteries	legacy
+FJ2989	ru ro la	Anterior part of right apical segmental artery	arteries	legacy
+FJ2990	ru ro la	Superior branch of medial segmental artery	arteries	legacy
+FJ2991	ru ro la	Lateral branch of right superior segmental artery	arteries	legacy
+FJ2992	ru ro la	Lateral branch of right superior segmental artery	arteries	legacy
+FJ2993	ru ro la	Lateral branch of right superior segmental artery	arteries	legacy
+FJ2994	ru ro la	Medial branch of right superior segmental artery	arteries	legacy
+FJ2995	ru ro la	Medial branch of right superior segmental artery	arteries	legacy
+FJ2996	ru ro la	Medial branch of right superior segmental artery	arteries	legacy
+FJ2997	ru ro la	Superior branch of right superior segmental artery	arteries	legacy
+FJ2998	ru ro la	Superior branch of right superior segmental artery	arteries	legacy
+FJ2999	ru ro la	Superior branch of right superior segmental artery	arteries	legacy
+FJ3000	ru ro la	Anterior part of right apical segmental artery	arteries	legacy
+FJ3001	ru ro la	Lateral branch of right anterior basal segmental artery	arteries	legacy
+FJ3002	ru ro la	Basal branch of right anterior basal segmental artery	arteries	legacy
+FJ3003	ru ro la	Basal branch of right anterior basal segmental artery	arteries	legacy
+FJ3004	ru ro la	Lateral branch of right lateral basal segmental artery	arteries	legacy
+FJ3005	ru ro la	Lateral branch of right lateral basal segmental artery	arteries	legacy
+FJ3006	ru ro la	Lateral branch of right lateral basal segmental artery	arteries	legacy
+FJ3007	ru ro la	Lateral branch of right lateral basal segmental artery	arteries	legacy
+FJ3008	ru ro la	Mediobasal branch of right posterior basal segmental artery	arteries	legacy
+FJ3009	ru ro la	Accessory subsuperior branch of right posterior basal segmental artery	arteries	legacy
+FJ3010	ru ro la	Accessory subsuperior branch of right posterior basal segmental artery	arteries	legacy
+FJ3011	ru ro la	Anterior part of right apical segmental artery	arteries	legacy
+FJ3012	ru ro la	Mediobasal branch of right posterior basal segmental artery	arteries	legacy
+FJ3013	ru ro la	Laterobasal branch of right posterior basal segmental artery	arteries	legacy
+FJ3014	ru ro la	Laterobasal branch of right posterior basal segmental artery	arteries	legacy
+FJ3015	ru ro la	Apical part of right apical segmental artery	arteries	legacy
+FJ3016	ru ro la	Apical part of right apical segmental artery	arteries	legacy
+FJ3017	ru ro la	Apical part of right apical segmental artery	arteries	legacy
+FJ3018	ru ro la	Apical part of right posterior segmental artery	arteries	legacy
+FJ3019	ru ro candidate	Right pulmonary artery	arteries	candidate
+FJ3020	ru ro candidate	Right superior pulmonary vein		candidate
+FJ3021	ru ro la	Inferior part of right anterior segmental vein	veins	legacy
+FJ3022	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3023	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3024	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3025	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3026	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3027	ru ro la	Superior part of right anterior segmental vein	veins	legacy
+FJ3028	ru ro la	Right anterior segmental vein	veins	legacy
+FJ3029	ru ro la	Right anterior segmental vein	veins	legacy
+FJ3030	ru ro la	Superior part of medial segmental vein	veins	legacy
+FJ3031	ru ro la	Trunk of right apical segmental vein	veins	legacy
+FJ3032	ru ro la	Inferior part of medial segmental vein	veins	legacy
+FJ3033	ru ro la	Inferior part of medial segmental vein	veins	legacy
+FJ3034	ru ro la	Anterior part of lateral segmental vein	veins	legacy
+FJ3035	ru ro la	Anterior part of lateral segmental vein	veins	legacy
+FJ3036	ru ro la	Anterior part of lateral segmental vein	veins	legacy
+FJ3037	ru ro la	Posterior part of lateral segmental vein	veins	legacy
+FJ3038	ru ro la	Posterior part of lateral segmental vein	veins	legacy
+FJ3039	ru ro la	Posterior part of lateral segmental vein	veins	legacy
+FJ3040	ru ro candidate	Right inferior pulmonary vein		candidate
+FJ3041	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3042	ru ro la	Anterior part of right apical segmental vein	veins	legacy
+FJ3043	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3044	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3045	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3046	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3047	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3048	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3049	ru ro la	Right anterior basal segmental vein	veins	legacy
+FJ3050	ru ro la	Right superior segmental vein	veins	legacy
+FJ3051	ru ro la	Right superior segmental vein	veins	legacy
+FJ3052	ru ro la	Right superior segmental vein	veins	legacy
+FJ3053	ru ro la	Anterior part of right apical segmental vein	veins	legacy
+FJ3054	ru ro la	Right medial basal segmental vein	veins	legacy
+FJ3055	ru ro la	Right medial basal segmental vein	veins	legacy
+FJ3056	ru ro la	Right anterior basal segmental vein	veins	legacy
+FJ3057	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3058	ru ro la	Right posterior basal segmental vein	veins	legacy
+FJ3059	ru ro la	Right lateral basal segmental vein	veins	legacy
+FJ3060	ru ro la	Right lateral basal segmental vein	veins	legacy
+FJ3061	ru ro la	Right lateral basal segmental vein	veins	legacy
+FJ3062	ru ro la	Right lateral basal segmental vein	veins	legacy
+FJ3063	ru ro la	Right superior segmental vein	veins	legacy
+FJ3064	ru ro la	Apical part of right apical segmental vein	veins	legacy
+FJ3065	ru ro la	Right superior segmental vein	veins	legacy
+FJ3066	ru ro la	Right superior segmental vein	veins	legacy
+FJ3067	ru ro la	Apical part of right apical segmental vein	veins	legacy
+FJ3068	ru ro la	Apical part of right apical segmental vein	veins	legacy
+FJ3069	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3070	ru ro la	Right posterior segmental vein	veins	legacy
+FJ3071	ru ro la	Anterior superior tributary of right hepatic biliary tree		legacy
+FJ3072	ru ro la	Anterior inferior tributary of right hepatic biliary tree		legacy
+FJ3073	ru ro la	Anterior superior segmental branch of right portal vein	veins	legacy
+FJ3074	ru ro la	Anterior inferior segmental branch of right portal vein	veins	legacy
+FJ3075	ru ro la	Anterior inferior segmental hepatic artery	arteries	legacy
+FJ3076	ru ro la	Anterior superior segmental hepatic artery	arteries	legacy
+FJ3077	ru ro la	Caudate lobe branch of left hepatic artery	arteries	legacy
+FJ3078	ru ro candidate	Common hepatic artery	arteries	candidate
+FJ3079	ru ro candidate	Common hepatic duct		candidate
+FJ3080	ru ro candidate	Cystic duct		candidate
+FJ3081	ru ro la	Hepatic artery proper	arteries	legacy
+FJ3082	ru ro la	Pre-hepatic portal vein	veins	legacy
+FJ3083	ru ro la	Anterior inferior segmental tributary of middle hepatic vein	veins	legacy
+FJ3084	ru ro la	Medial inferior segmental tributary of middle hepatic vein	veins	legacy
+FJ3085	ru ro la	Medial inferior segmental tributary of middle hepatic vein	veins	legacy
+FJ3086	ru ro la	Anterior inferior segmental tributary of middle hepatic vein	veins	legacy
+FJ3088	ru ro la	Lateral superior tributary of left hepatic biliary tree		legacy
+FJ3089	ru ro la	Lateral inferior tributary of left hepatic biliary tree		legacy
+FJ3090	ru ro la	Lateral superior tributary of left hepatic biliary tree		legacy
+FJ3091	ru ro la	Lateral superior segmental hepatic artery	arteries	legacy
+FJ3092	ru ro la	Lateral inferior segmental hepatic artery	arteries	legacy
+FJ3093	ru ro la	Lateral superior segmental hepatic artery	arteries	legacy
+FJ3094	ru ro la	Left duct of caudate lobe of liver		legacy
+FJ3095	ru ro la	Trunk of left hepatic artery	arteries	legacy
+FJ3096	ru ro candidate	Left hepatic duct		candidate
+FJ3097	ru ro la	Lateral inferior segmental tributary of left hepatic vein	veins	legacy
+FJ3098	ru ro la	Lateral superior segmental tributary of left hepatic vein	veins	legacy
+FJ3099	ru ro la	Lateral inferior segmental tributary of left hepatic vein	veins	legacy
+FJ3100	ru ro la	Lateral inferior segmental tributary of left hepatic vein	veins	legacy
+FJ3101	ru ro la	Medial superior segmental tributary of left hepatic vein	veins	legacy
+FJ3102	ru ro la	Trunk of left portal vein	veins	legacy
+FJ3103	ru ro la	Medial inferior tributary of left hepatic biliary tree		legacy
+FJ3104	ru ro la	Medial superior tributary of left hepatic biliary tree		legacy
+FJ3105	ru ro la	Medial superior tributary of left hepatic biliary tree		legacy
+FJ3106	ru ro la	Medial inferior segmental hepatic artery	arteries	legacy
+FJ3107	ru ro la	Medial superior segmental hepatic artery	arteries	legacy
+FJ3108	ru ro la	Posterior inferior tributary of right hepatic biliary tree		legacy
+FJ3109	ru ro la	Posterior superior tributary of right hepatic biliary tree		legacy
+FJ3110	ru ro la	Posterior superior tributary of right hepatic biliary tree		legacy
+FJ3111	ru ro la	Posterior inferior segmental branch of right portal vein	veins	legacy
+FJ3112	ru ro la	Posterior superior segmental branch of right portal vein	veins	legacy
+FJ3113	ru ro la	Posterior superior segmental branch of right portal vein	veins	legacy
+FJ3114	ru ro la	Posterior inferior segmental hepatic artery	arteries	legacy
+FJ3115	ru ro la	Posterior superior segmental hepatic artery	arteries	legacy
+FJ3116	ru ro la	Posterior superior segmental hepatic artery	arteries	legacy
+FJ3117	ru ro la	Trunk of right hepatic artery	arteries	legacy
+FJ3118	ru ro la	Posterior inferior segmental tributary of right hepatic vein	veins	legacy
+FJ3119	ru ro la	Posterior superior segmental tributary of right hepatic vein	veins	legacy
+FJ3120	ru ro la	Posterior inferior segmental tributary of right hepatic vein	veins	legacy
+FJ3121	ru ro la	Anterior superior segmental tributary of right hepatic vein	veins	legacy
+FJ3122	ru ro la	Trunk of right portal vein	veins	legacy
+FJ3123	ru ro candidate	Right hepatic duct		candidate
+FJ3124	ru ro la	Caudate lobe branch of left portal vein	veins	legacy
+FJ3125	ru ro la	Lateral inferior segmental branch of left portal vein	veins	legacy
+FJ3126	ru ro la	Lateral superior segmental branch of left portal vein	veins	legacy
+FJ3127	ru ro la	Medial superior segmental branch of left portal vein	veins	legacy
+FJ3128	ru ro la	Medial inferior segmental branch of left portal vein	veins	legacy
+FJ3148	ru ro candidate	Urethra		candidate
+FJ3150	ru ro candidate	Left lobe of thymus		candidate
+FJ3151	ru ro candidate	Right lobe of thymus		candidate
+FJ3202	ru ro la	Intervertebral disk of axis		legacy
+FJ3203	ru ro la	Intervertebral disk of fourth thoracic vertebra		legacy
+FJ3204	ru ro la	Intervertebral disk of fifth thoracic vertebra		legacy
+FJ3205	ru ro la	Intervertebral disk of sixth thoracic vertebra		legacy
+FJ3206	ru ro la	Intervertebral disk of seventh thoracic vertebra		legacy
+FJ3207	ru ro la	Intervertebral disk of eighth thoracic vertebra		legacy
+FJ3208	ru ro la	Intervertebral disk of ninth thoracic vertebra		legacy
+FJ3209	ru ro la	Intervertebral disk of tenth thoracic vertebra		legacy
+FJ3210	ru ro la	Intervertebral disk of eleventh thoracic vertebra		legacy
+FJ3211	ru ro la	Intervertebral disk		legacy
+FJ3212	ru ro la	Intervertebral disk of first lumbar vertebra		legacy
+FJ3213	ru ro la	Intervertebral disk of third cervical vertebra		legacy
+FJ3214	ru ro la	Intervertebral disk of second lumbar vertebra		legacy
+FJ3215	ru ro la	Intervertebral disk of third lumbar vertebra		legacy
+FJ3216	ru ro la	Intervertebral disk of fourth lumbar vertebra		legacy
+FJ3217	ru ro la	Intervertebral disk of fifth lumbar vertebra		legacy
+FJ3218	ru ro la	Intervertebral disk of fourth cervical vertebra		legacy
+FJ3219	ru ro la	Intervertebral disk of fifth cervical vertebra		legacy
+FJ3220	ru ro la	Intervertebral disk of sixth cervical vertebra		legacy
+FJ3221	ru ro la	Intervertebral disk of seventh cervical vertebra		legacy
+FJ3222	ru ro la	Intervertebral disk of first thoracic vertebra		legacy
+FJ3223	ru ro la	Intervertebral disk of second thoracic vertebra		legacy
+FJ3224	ru ro la	Intervertebral disk of third thoracic vertebra		legacy
+FJ3239	ru ro la	Left first costal cartilage		legacy
+FJ3242	ru ro la	Left second costal cartilage		legacy
+FJ3245	ru ro la	Left third costal cartilage		legacy
+FJ3248	ru ro la	Left fourth costal cartilage		legacy
+FJ3251	ru ro la	Left fifth costal cartilage		legacy
+FJ3254	ru ro la	Left sixth costal cartilage		legacy
+FJ3255	ru ro la	Left seventh costal cartilage		legacy
+FJ3333	ru ro la	Right first costal cartilage		legacy
+FJ3335	ru ro la	Right second costal cartilage		legacy
+FJ3337	ru ro la	Right third costal cartilage		legacy
+FJ3339	ru ro la	Right fourth costal cartilage		legacy
+FJ3341	ru ro la	Right fifth costal cartilage		legacy
+FJ3343	ru ro la	Right sixth costal cartilage		legacy
+FJ3345	ru ro la	Right seventh costal cartilage		legacy
+FJ3396	ru ro la	Mesentery of small intestine		legacy
+FJ3397	ru ro la	Mesoappendix		legacy
+FJ3398	ru ro candidate	Transverse mesocolon		candidate
+FJ3399	ru ro candidate	Ascending branch of left colic artery	arteries	candidate
+FJ3400	ru ro candidate	Left colic vein	veins	candidate
+FJ3401	ru ro candidate	Anterior inferior pancreaticoduodenal artery	arteries	candidate
+FJ3406	ru ro la	Anterior cecal artery	arteries	legacy
+FJ3409	ru ro la	Anterior superior pancreaticoduodenal artery	arteries	legacy
+FJ3410	ru ro candidate	Appendicular artery	arteries	candidate
+FJ3414	ru ro la	Ascending branch of inferior branch of ileocolic artery	arteries	legacy
+FJ3415	ru ro la	Ileocolic vein	veins	legacy
+FJ3416	ru ro candidate	Azygos vein	veins	candidate
+FJ3417	ru ro la	Brachiocephalic artery	arteries	legacy
+FJ3418	ru ro la	Bronchial branch of arch of aorta	arteries	legacy
+FJ3419	ru ro la	Caudal pancreatic artery	arteries	legacy
+FJ3420	ru ro candidate	Splenic artery	arteries	candidate
+FJ3421	ru ro la	Celiac trunk	arteries	legacy
+FJ3426	ru ro la	Left superficial dorsal vein of penis	veins	legacy
+FJ3428	ru ro candidate	Descending branch of left colic artery	arteries	candidate
+FJ3429	ru ro candidate	Left colic vein	veins	candidate
+FJ3430	ru ro candidate	Dorsal pancreatic artery	arteries	candidate
+FJ3431	ru ro la	Set of oesophageal branches of thoracic aorta		legacy
+FJ3432	ru ro la	Trunk of gastroduodenal artery	arteries	legacy
+FJ3433	ru ro candidate	Great pancreatic artery	arteries	candidate
+FJ3434	ru ro la	Hemiazygos vein	veins	legacy
+FJ3437	ru ro la	Ileal artery	arteries	legacy
+FJ3438	ru ro la	Ileal vein	veins	legacy
+FJ3439	ru ro candidate	Ileocolic artery	arteries	candidate
+FJ3440	ru ro la	Ileocolic vein	veins	legacy
+FJ3442	ru ro candidate	Inferior mesenteric artery	arteries	candidate
+FJ3443	ru ro candidate	Inferior mesenteric vein	veins	candidate
+FJ3444	ru ro candidate	Inferior pancreatic artery	arteries	candidate
+FJ3446	ru ro candidate	Inferior pancreaticoduodenal artery	arteries	candidate
+FJ3447	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3448	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3449	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3450	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3451	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3452	ru ro la	Inferior phrenic vein	veins	legacy
+FJ3458	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3459	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3460	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3461	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3462	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3463	ru ro la	Anterior division of left renal artery	arteries	legacy
+FJ3464	ru ro candidate	Left common iliac artery	arteries	candidate
+FJ3465	ru ro candidate	Left common iliac vein	veins	candidate
+FJ3466	ru ro candidate	Left external iliac artery	arteries	candidate
+FJ3467	ru ro candidate	Left inferior suprarenal artery	arteries	candidate
+FJ3468	ru ro candidate	Left internal iliac artery	arteries	candidate
+FJ3469	ru ro candidate	Left internal iliac vein	veins	candidate
+FJ3470	ru ro candidate	Left internal iliac vein	veins	candidate
+FJ3471	ru ro candidate	Left internal iliac vein	veins	candidate
+FJ3472	ru ro candidate	Left middle suprarenal artery	arteries	candidate
+FJ3473	ru ro la	Posterior division of left renal artery	arteries	legacy
+FJ3474	ru ro la	Posterior division of left renal artery	arteries	legacy
+FJ3475	ru ro la	Posterior division of left renal artery	arteries	legacy
+FJ3476	ru ro la	Trunk of left renal artery	arteries	legacy
+FJ3477	ru ro candidate	Left renal vein	veins	candidate
+FJ3478	ru ro candidate	Left renal vein	veins	candidate
+FJ3479	ru ro candidate	Left subclavian artery	arteries	candidate
+FJ3480	ru ro candidate	Left suprarenal vein	veins	candidate
+FJ3481	ru ro la	Ureteric segment of left renal artery	arteries	legacy
+FJ3482	ru ro candidate	Left brachiocephalic vein	veins	candidate
+FJ3483	ru ro candidate	Left common carotid artery	arteries	candidate
+FJ3484	ru ro candidate	Left external iliac vein	veins	candidate
+FJ3485	ru ro candidate	Left internal jugular vein	veins	candidate
+FJ3486	ru ro candidate	Left subclavian vein	veins	candidate
+FJ3493	ru ro candidate	Left ascending lumbar vein	veins	candidate
+FJ3494	ru ro candidate	Left colic artery	arteries	candidate
+FJ3495	ru ro candidate	Left colic vein	veins	candidate
+FJ3496	ru ro candidate	Left dorsal artery of penis	arteries	candidate
+FJ3497	ru ro candidate	Left dorsal artery of penis	arteries	candidate
+FJ3499	ru ro candidate	Left gastric artery	arteries	candidate
+FJ3500	ru ro candidate	Left gastric vein	veins	candidate
+FJ3501	ru ro la	Left gastro-epiploic artery	arteries	legacy
+FJ3502	ru ro la	Left gastroepiploic vein	veins	legacy
+FJ3510	ru ro candidate	Left iliolumbar vein	veins	candidate
+FJ3511	ru ro candidate	Left inferior epigastric artery	arteries	candidate
+FJ3512	ru ro candidate	Left inferior epigastric vein	veins	candidate
+FJ3513	ru ro la	Left inferior gluteal vein	veins	legacy
+FJ3514	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3515	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3516	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3517	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3518	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3519	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3520	ru ro candidate	Left inferior phrenic artery	arteries	candidate
+FJ3522	ru ro candidate	Left external iliac vein	veins	candidate
+FJ3523	ru ro candidate	Left external iliac vein	veins	candidate
+FJ3524	ru ro candidate	Left external iliac vein	veins	candidate
+FJ3525	ru ro candidate	Left internal pudendal vein	veins	candidate
+FJ3526	ru ro la	Left lateral sacral vein	veins	legacy
+FJ3527	ru ro la	Left obturator vein	veins	legacy
+FJ3529	ru ro candidate	Left superficial epigastric artery	arteries	candidate
+FJ3530	ru ro la	Left superior epigastric vein	veins	legacy
+FJ3531	ru ro la	Left superior gluteal vein	veins	legacy
+FJ3532	ru ro candidate	Left testicular artery	arteries	candidate
+FJ3533	ru ro candidate	Left testicular vein	veins	candidate
+FJ3534	ru ro la	Marginal artery of colon	arteries	legacy
+FJ3541	ru ro candidate	Median sacral vein	veins	candidate
+FJ3542	ru ro candidate	Middle colic artery	arteries	candidate
+FJ3543	ru ro candidate	Middle colic vein	veins	candidate
+FJ3544	ru ro candidate	Splenic artery	arteries	candidate
+FJ3545	ru ro la	Pancreaticoduodenal vein	veins	legacy
+FJ3546	ru ro candidate	Posterior inferior pancreaticoduodenal artery	arteries	candidate
+FJ3553	ru ro la	Posterior cecal artery	arteries	legacy
+FJ3557	ru ro candidate	Posterior superior pancreaticoduodenal artery	arteries	candidate
+FJ3558	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3559	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3560	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3561	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3562	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3563	ru ro la	Anterior division of right renal artery	arteries	legacy
+FJ3564	ru ro candidate	Right common carotid artery	arteries	candidate
+FJ3565	ru ro candidate	Right common iliac artery	arteries	candidate
+FJ3566	ru ro candidate	Right common iliac vein	veins	candidate
+FJ3567	ru ro candidate	Right external iliac artery	arteries	candidate
+FJ3568	ru ro candidate	Right external iliac vein	veins	candidate
+FJ3569	ru ro candidate	Right internal iliac artery	arteries	candidate
+FJ3570	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3571	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3572	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3573	ru ro la	Posterior division of right renal artery	arteries	legacy
+FJ3574	ru ro la	Posterior division of right renal artery	arteries	legacy
+FJ3575	ru ro la	Posterior division of right renal artery	arteries	legacy
+FJ3576	ru ro la	Trunk of right renal artery	arteries	legacy
+FJ3577	ru ro candidate	Right renal vein	veins	candidate
+FJ3578	ru ro candidate	Right renal vein	veins	candidate
+FJ3579	ru ro candidate	Right subclavian artery	arteries	candidate
+FJ3580	ru ro candidate	Right suprarenal vein	veins	candidate
+FJ3581	ru ro la	Ureteric segment of right renal artery	arteries	legacy
+FJ3582	ru ro la	Ureteric segment of right renal artery	arteries	legacy
+FJ3583	ru ro candidate	Right brachiocephalic vein	veins	candidate
+FJ3584	ru ro candidate	Right inferior suprarenal artery	arteries	candidate
+FJ3585	ru ro candidate	Right internal jugular vein	veins	candidate
+FJ3586	ru ro candidate	Right middle suprarenal artery	arteries	candidate
+FJ3587	ru ro candidate	Right subclavian vein	veins	candidate
+FJ3589	ru ro candidate	Right ascending lumbar vein	veins	candidate
+FJ3590	ru ro candidate	Right colic artery	arteries	candidate
+FJ3591	ru ro candidate	Right colic vein	veins	candidate
+FJ3592	ru ro candidate	Right dorsal artery of penis	arteries	candidate
+FJ3593	ru ro candidate	Right dorsal artery of penis	arteries	candidate
+FJ3594	ru ro candidate	Right gastric artery	arteries	candidate
+FJ3595	ru ro candidate	Right gastric vein	veins	candidate
+FJ3596	ru ro la	Right gastro-epiploic artery	arteries	legacy
+FJ3597	ru ro la	Right gastroepiploic vein	veins	legacy
+FJ3603	ru ro candidate	Right iliolumbar vein	veins	candidate
+FJ3604	ru ro candidate	Right inferior epigastric artery	arteries	candidate
+FJ3605	ru ro candidate	Right inferior epigastric vein	veins	candidate
+FJ3606	ru ro la	Right inferior gluteal vein	veins	legacy
+FJ3607	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3608	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3609	ru ro candidate	Right internal iliac vein	veins	candidate
+FJ3610	ru ro candidate	Right internal pudendal vein	veins	candidate
+FJ3611	ru ro la	Right lateral sacral vein	veins	legacy
+FJ3612	ru ro la	Right obturator vein	veins	legacy
+FJ3614	ru ro candidate	Right superficial epigastric artery	arteries	candidate
+FJ3615	ru ro la	Right superior epigastric vein	veins	legacy
+FJ3616	ru ro la	Right superior gluteal vein	veins	legacy
+FJ3617	ru ro candidate	Right testicular artery	arteries	candidate
+FJ3618	ru ro candidate	Right testicular vein	veins	candidate
+FJ3619	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3620	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3621	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3622	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3623	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3624	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3625	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3626	ru ro candidate	Right inferior phrenic artery	arteries	candidate
+FJ3631	ru ro la	Lumbar vein	veins	legacy
+FJ3632	ru ro la	Lumbar artery	arteries	legacy
+FJ3635	ru ro la	Lumbar vein	veins	legacy
+FJ3636	ru ro la	Lumbar artery	arteries	legacy
+FJ3637	ru ro la	Right superficial dorsal vein of penis	veins	legacy
+FJ3638	ru ro la	Sigmoid artery	arteries	legacy
+FJ3639	ru ro la	Sigmoid vein	veins	legacy
+FJ3640	ru ro candidate	Splenic artery	arteries	candidate
+FJ3641	ru ro candidate	Splenic vein	veins	candidate
+FJ3644	ru ro la	Trunk of superior mesenteric artery	arteries	legacy
+FJ3646	ru ro la	Pancreaticoduodenal vein	veins	legacy
+FJ3647	ru ro candidate	Superior mesenteric vein	veins	candidate
+FJ3648	ru ro la	Superior phrenic vein	veins	legacy
+FJ3649	ru ro la	Superior phrenic vein	veins	legacy
+FJ3650	ru ro la	Superior phrenic vein	veins	legacy
+FJ3651	ru ro la	Superior phrenic vein	veins	legacy
+FJ3652	ru ro la	Superior phrenic vein	veins	legacy
+FJ3653	ru ro la	Superior phrenic vein	veins	legacy
+FJ3654	ru ro la	Superior phrenic vein	veins	legacy
+FJ3655	ru ro la	Pancreaticoduodenal vein	veins	legacy
+FJ3656	ru ro la	Superior rectal artery	arteries	legacy
+FJ3657	ru ro la	Superior rectal vein	veins	legacy
+FJ3658	ru ro la	Ascending lumbar vein	veins	legacy
+FJ3659	ru ro candidate	Inferior vena cava	veins	candidate
+knee_6	ru ro en la	VH_M_anterior_cruciate_enthesis_R	knee	legacy
+knee_7	ru ro en la	VH_M_posterior_cruciate_enthesis_R	knee	legacy
+knee_11	ru ro en la	VH_M_lateral_epicondylar_enthesis_R	knee	legacy
+knee_12	ru ro en la	VH_M_lateral_perichondular_surface_R	knee	legacy
+knee_13	ru ro la	distal-most point of medial condyle of femur	knee	legacy
+knee_16	ru ro en la	VH_M_medial_epicondylar_enthesis_R	knee	legacy
+knee_17	ru ro en la	VH_M_medial_perichondular_surface_R	knee	legacy
+liver_1	ru ro candidate	Suprarenal impression of liver	liver	candidate
+liver_4	ru ro la	esophageal impression of liver	liver	legacy
+liver_6	ru ro candidate	colic impression of liver	liver	candidate
+liver_7	ru ro la	capsule of the liver	liver	legacy
+liver_10	ru ro en la	VH_F_left_anterolateral_segment	liver	legacy
+liver_11	ru ro en la	VH_F_left_superomedial_segment	liver	legacy
+liver_12	ru ro en la	VH_F_left_superomedial_segment1	liver	legacy
+liver_13	ru ro en la	VH_F_left_inferomedial_segment	liver	legacy
+liver_15	ru ro en la	VH_F_right_anterosuperior_segment	liver	legacy
+liver_16	ru ro en la	VH_F_right_posteroinferior_segment	liver	legacy
+liver_17	ru ro en la	VH_F_right_posterosuperior_segment	liver	legacy
+liver_18	ru ro en la	VH_F_right_anteroinferior_segment	liver	legacy
+liver_22	ru ro la	triangular ligament of liver	liver	legacy
+liver_23	ru ro candidate	ligamentum venosum	liver	candidate
+liver_25	ru ro candidate	hepatoduodenal ligament	liver	candidate
+small_1	ru ro la	duodenal ampulla	small	legacy
+small_3	ru ro la	Sphincter of hepatopancreatic ampulla	small	legacy
+small_8	ru ro la	distal part of ileum	small	legacy
+node_2	ru ro la	lymph node follicle	node	legacy
+node_5	ru ro la	lymph node T cell domain	node	legacy
+node_6	ru ro la	Lymph vasculature	node	legacy
+kneeFL9_3	ru ro en la	VH_F_anterior_cruciate_enthesis_L	kneeFL9	legacy
+kneeFL9_4	ru ro en la	VH_F_posterior_cruciate_enthesis_L	kneeFL9	legacy
+kneeFL9_5	ru ro en la	VH_F_lateral_perichondular_surface_L	kneeFL9	legacy
+kneeFL9_6	ru ro en la	VH_F_lateral_epicondylar_enthesis_L	kneeFL9	legacy
+kneeFL9_7	ru ro en la	VH_F_medial_epicondylar_enthesis_L	kneeFL9	legacy
+kneeFL9_9	ru ro en la	VH_F_medial_perichondular_surface_L	kneeFL9	legacy
+kneeFL9_14	ru ro la	distal-most point of medial condyle of femur	kneeFL9	legacy
+kneeFR9_3	ru ro en la	VH_F_medial_perichondular_surface_R	kneeFR9	legacy
+kneeFR9_10	ru ro la	distal-most point of medial condyle of femur	kneeFR9	legacy
+kneeFR9_12	ru ro en la	VH_F_posterior_cruciate_enthesis_R	kneeFR9	legacy
+kneeFR9_13	ru ro en la	VH_F_anterior_cruciate_enthesis_R	kneeFR9	legacy
+kneeFR9_14	ru ro en la	VH_F_lateral_perichondular_surface_R	kneeFR9	legacy
+kneeFR9_15	ru ro en la	VH_F_lateral_epicondylar_enthesis_R	kneeFR9	legacy
+kneeFR9_16	ru ro en la	VH_F_medial_epicondylar_enthesis_R	kneeFR9	legacy
+lungM9_11	conflict	Left lower lobe · region under review	lungM9	conflict
+vesselsF9_4	ru ro candidate	Left inferior ophthalmic vein	vesselsF9	candidate
+vesselsF9_5	ru ro candidate	Left superior ophthalmic vein	vesselsF9	candidate
+vesselsF9_6	ru ro candidate	Left central retinal vein	vesselsF9	candidate
+vesselsF9_7	ru ro la	ophthalmic vein	vesselsF9	legacy
+vesselsF9_8	ru ro candidate	Right superior ophthalmic vein	vesselsF9	candidate
+vesselsF9_9	ru ro la	ophthalmic vein	vesselsF9	legacy
+vesselsF9_10	ru ro candidate	Right central retinal vein	vesselsF9	candidate
+vesselsF9_11	ru ro candidate	Right inferior ophthalmic vein	vesselsF9	candidate
+vesselsF9_12	ru ro candidate	Right central retinal artery	vesselsF9	candidate
+vesselsF9_13	ru ro candidate	ophthalmic artery	vesselsF9	candidate
+vesselsF9_14	ru ro candidate	ophthalmic artery	vesselsF9	candidate
+vesselsF9_15	ru ro candidate	Left central retinal artery	vesselsF9	candidate
+vesselsF9_16	ru ro candidate	right renal artery	vesselsF9	candidate
+vesselsF9_17	ru ro candidate	left renal artery	vesselsF9	candidate
+vesselsF9_18	ru ro candidate	left renal vein	vesselsF9	candidate
+vesselsF9_19	ru ro candidate	right renal vein	vesselsF9	candidate
+vesselsF9_20	ru ro candidate	superior mesenteric vein	vesselsF9	candidate
+vesselsF9_21	ru ro la	superior rectal artery	vesselsF9	legacy
+vesselsF9_22	ru ro candidate	Left common iliac vein	vesselsF9	candidate
+vesselsF9_23	ru ro candidate	Right common iliac vein	vesselsF9	candidate
+vesselsF9_24	ru ro candidate	Left colic vein	vesselsF9	candidate
+vesselsF9_25	ru ro candidate	Right colic vein	vesselsF9	candidate
+vesselsF9_26	ru ro la	ileocolic vein	vesselsF9	legacy
+vesselsF9_27	ru ro candidate	middle colic vein	vesselsF9	candidate
+vesselsF9_28	ru ro la	Inferior rectal vein	vesselsF9	legacy
+vesselsF9_29	ru ro la	Inferior rectal vein	vesselsF9	legacy
+vesselsF9_30	ru ro candidate	internal iliac vein	vesselsF9	candidate
+vesselsF9_31	ru ro candidate	internal iliac vein	vesselsF9	candidate
+vesselsF9_32	ru ro candidate	internal pudendal vein	vesselsF9	candidate
+vesselsF9_33	ru ro candidate	internal pudendal vein	vesselsF9	candidate
+vesselsF9_34	ru ro la	Left middle rectal vein	vesselsF9	legacy
+vesselsF9_35	ru ro la	Right middle rectal vein	vesselsF9	legacy
+vesselsF9_36	ru ro la	sigmoid vein	vesselsF9	legacy
+vesselsF9_37	ru ro la	sigmoid vein	vesselsF9	legacy
+vesselsF9_38	ru ro candidate	median sacral vein	vesselsF9	candidate
+vesselsF9_39	ru ro la	sigmoid vein	vesselsF9	legacy
+vesselsF9_40	ru ro la	Inferior pancreaticoduodenal vein	vesselsF9	legacy
+vesselsF9_41	ru ro candidate	superior mesenteric artery	vesselsF9	candidate
+vesselsF9_42	ru ro candidate	Left colic artery	vesselsF9	candidate
+vesselsF9_43	ru ro candidate	Right colic artery	vesselsF9	candidate
+vesselsF9_44	ru ro candidate	ileocolic artery	vesselsF9	candidate
+vesselsF9_45	ru ro candidate	middle colic artery	vesselsF9	candidate
+vesselsF9_46	ru ro la	Celiac trunk	vesselsF9	legacy
+vesselsF9_47	ru ro la	superior rectal artery	vesselsF9	legacy
+vesselsF9_48	ru ro candidate	superior mesenteric artery	vesselsF9	candidate
+vesselsF9_49	ru ro candidate	inferior mesenteric artery	vesselsF9	candidate
+vesselsF9_50	ru ro la	marginal colic artery	vesselsF9	legacy
+vesselsF9_51	ru ro la	sigmoid artery	vesselsF9	legacy
+vesselsF9_52	ru ro la	sigmoid artery	vesselsF9	legacy
+vesselsF9_53	ru ro la	sigmoid artery	vesselsF9	legacy
+vesselsF9_54	ru ro candidate	splenic artery	vesselsF9	candidate
+vesselsF9_55	ru ro candidate	splenic vein	vesselsF9	candidate
+vesselsF9_56	ru ro candidate	cystic artery	vesselsF9	candidate
+vesselsF9_57	ru ro la	cystic vein	vesselsF9	legacy
+vesselsF9_58	ru ro en la	VH_F_middle_hepatic_artery_branch_of_left_hepatic_artery	vesselsF9	legacy
+vesselsF9_59	ru ro la	Hepatic artery proper	vesselsF9	legacy
+vesselsF9_60	ru ro candidate	Right hepatic artery	vesselsF9	candidate
+vesselsF9_61	ru ro candidate	common hepatic artery	vesselsF9	candidate
+vesselsF9_62	ru ro en la	VH_F_posterior_segmental_right_hepatic_artery	vesselsF9	legacy
+vesselsF9_63	ru ro en la	VH_F_anterior_segmental_right_hepatic_artery	vesselsF9	legacy
+vesselsF9_64	ru ro candidate	Left hepatic artery	vesselsF9	candidate
+vesselsF9_65	ru ro candidate	hepatic portal vein	vesselsF9	candidate
+vesselsF9_66	ru ro la	Middle hepatic vein	vesselsF9	legacy
+vesselsF9_67	ru ro candidate	Left hepatic vein	vesselsF9	candidate
+vesselsF9_68	ru ro candidate	Right hepatic vein	vesselsF9	candidate
+vesselsF9_69	ru ro en la	VH_F_right_branch_of_portal_vein	vesselsF9	legacy
+vesselsF9_70	ru ro en la	VH_F_left_branch_of_portal_vein	vesselsF9	legacy
+vesselsF9_75	ru ro candidate	coronary sinus	vesselsF9	candidate
+vesselsF9_76	ru ro la	great vein of heart	vesselsF9	legacy
+vesselsF9_77	ru ro candidate	middle cardiac vein	vesselsF9	candidate
+vesselsF9_78	ru ro candidate	Oblique vein of left atrium	vesselsF9	candidate
+vesselsF9_79	ru ro la	left marginal vein	vesselsF9	legacy
+vesselsF9_80	ru ro la	Posterior vein of left ventricle	vesselsF9	legacy
+vesselsF9_81	ru ro la	Anterior cardiac vein	vesselsF9	legacy
+vesselsF9_82	ru ro candidate	small cardiac vein	vesselsF9	candidate
+vesselsF9_86	ru ro la	Anterior descending branch of left pulmonary artery	vesselsF9	legacy
+vesselsF9_87	ru ro la	circumflex branch of left coronary artery	vesselsF9	legacy
+vesselsF9_88	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	vesselsF9	legacy
+vesselsF9_89	ru ro candidate	left coronary artery	vesselsF9	candidate
+vesselsF9_90	ru ro candidate	Left marginal artery	vesselsF9	candidate
+vesselsF9_91	ru ro la	left posterior descending branch of circumflex branch of left coronary artery	vesselsF9	legacy
+vesselsF9_92	ru ro la	Posterior ventricular branch of circumflex coronary artery	vesselsF9	legacy
+vesselsF9_93	ru ro candidate	right coronary artery	vesselsF9	candidate
+vesselsF9_94	ru ro la	marginal branch of right coronary artery	vesselsF9	legacy
+vesselsF9_102	ru ro la	left common carotid artery plus branches	vesselsF9	legacy
+vesselsF9_103	ru ro la	left common carotid artery plus branches	vesselsF9	legacy
+vesselsF9_104	ru ro candidate	left subclavian artery	vesselsF9	candidate
+vesselsF9_105	ru ro candidate	left subclavian artery	vesselsF9	candidate
+vesselsF9_106	ru ro la	brachiocephalic artery	vesselsF9	legacy
+vesselsF9_107	ru ro la	brachiocephalic artery	vesselsF9	legacy
+brainF9_2	ru ro candidate	anterior olfactory nucleus	brainF9	candidate
+brainF9_3	ru ro la	piriform cortex	brainF9	legacy
+brainF9_4	ru ro la	frontal agranular insular cortex area Fl	brainF9	legacy
+brainF9_5	ru ro la	temporal agranular insular cortex area Tl	brainF9	legacy
+brainF9_6	ru ro la	head of caudate	brainF9	legacy
+brainF9_7	ru ro la	body of caudate	brainF9	legacy
+brainF9_8	ru ro la	tail of caudate	brainF9	legacy
+brainF9_10	ru ro la	nucleus accumbens	brainF9	legacy
+brainF9_11	ru ro la	external segment of globus pallidus	brainF9	legacy
+brainF9_12	ru ro la	internal segment of globus pallidus	brainF9	legacy
+brainF9_13	ru ro la	claustrum	brainF9	legacy
+brainF9_14	ru ro la	basal forebrain	brainF9	legacy
+brainF9_15	ru ro la	septal nuclei	brainF9	legacy
+brainF9_16	ru ro la	amygdaloid complex	brainF9	legacy
+brainF9_17	ru ro la	anterior amygdaloid area	brainF9	legacy
+brainF9_18	ru ro la	central nuclear group	brainF9	legacy
+brainF9_19	ru ro la	lateral nucleus	brainF9	legacy
+brainF9_20	ru ro la	basolateral nucleus basal nucleus	brainF9	legacy
+brainF9_21	ru ro la	basomedial nucleus accessory basal nucleus	brainF9	legacy
+brainF9_22	ru ro la	anterior cortical nucleus	brainF9	legacy
+brainF9_23	ru ro la	posterior cortical nucleus	brainF9	legacy
+brainF9_24	ru ro la	medial nucleus	brainF9	legacy
+brainF9_25	ru ro la	amygdalohippocampal area	brainF9	legacy
+brainF9_26	ru ro la	bed nucleus of stria terminalis	brainF9	legacy
+brainF9_27	ru ro la	thalamus	brainF9	legacy
+brainF9_28	ru ro la	anterior nuclear complex of thalamus	brainF9	legacy
+brainF9_29	ru ro la	lateral dorsal nucleus of thalamus	brainF9	legacy
+brainF9_30	ru ro la	mediodorsal nucleus of thalamus	brainF9	legacy
+brainF9_31	ru ro la	reuniens nucleus medioventral nucleus of thalamus	brainF9	legacy
+brainF9_32	ru ro la	lateral posterior nucleus of thalamus	brainF9	legacy
+brainF9_33	ru ro la	pulvinar of thalamus	brainF9	legacy
+brainF9_34	ru ro la	ventral anterior nucleus of thalamus	brainF9	legacy
+brainF9_35	ru ro la	ventral lateral nucleus of thalamus	brainF9	legacy
+brainF9_36	ru ro la	ventral posterior lateral nucleus	brainF9	legacy
+brainF9_37	ru ro la	ventral posterior medial nucleus	brainF9	legacy
+brainF9_38	ru ro la	dorsal lateral geniculate nucleus	brainF9	legacy
+brainF9_39	ru ro la	medial geniculate nuclei	brainF9	legacy
+brainF9_40	ru ro la	centromedian nucleus of thalamus	brainF9	legacy
+brainF9_41	ru ro la	parafascicular nucleus of thalamus	brainF9	legacy
+brainF9_42	ru ro la	habenular nuclei	brainF9	legacy
+brainF9_43	ru ro la	pineal body	brainF9	legacy
+brainF9_44	ru ro la	zona incerta	brainF9	legacy
+brainF9_45	ru ro la	supraoptic region of HTH	brainF9	legacy
+brainF9_46	ru ro la	preoptic region of HTH	brainF9	legacy
+brainF9_47	ru ro la	tuberal region of HTH	brainF9	legacy
+brainF9_48	ru ro la	white matter of forebrain	brainF9	legacy
+brainF9_49	ru ro candidate	anterior commissure	brainF9	candidate
+brainF9_51	ru ro la	fornix of brain	brainF9	legacy
+brainF9_52	ru ro la	mammillothalamic tract	brainF9	legacy
+brainF9_54	ru ro la	anterior horn of lateral ventricle	brainF9	legacy
+brainF9_55	ru ro la	body of lateral ventricle	brainF9	legacy
+brainF9_56	ru ro la	posterior horn of lateral ventricle	brainF9	legacy
+brainF9_57	ru ro la	inferior horn of lateral ventricle	brainF9	legacy
+brainF9_58	ru ro la	third ventricle	brainF9	legacy
+brainF9_59	ru ro la	cerebellar vermis	brainF9	legacy
+brainF9_60	ru ro la	cerebellar deep nuclei	brainF9	legacy
+brainF9_61	ru ro la	white matter of hindbrain	brainF9	legacy
+brainF9_62	ru ro la	olfactory tract	brainF9	legacy
+brainF9_64	ru ro candidate	superior frontal gyrus	brainF9	candidate
+brainF9_65	ru ro candidate	middle frontal gyrus	brainF9	candidate
+brainF9_66	ru ro candidate	triangular part of inferior frontal gyrus	brainF9	candidate
+brainF9_67	ru ro candidate	opercular part of inferior frontal gyrus	brainF9	candidate
+brainF9_68	ru ro la	gyrus rectus	brainF9	legacy
+brainF9_69	ru ro la	medial orbital gyrus	brainF9	legacy
+brainF9_70	ru ro la	intermediate orbital gyrus	brainF9	legacy
+brainF9_71	ru ro la	intermediate orbital gyrus	brainF9	legacy
+brainF9_72	ru ro la	lateral orbital gyrus	brainF9	legacy
+brainF9_73	ru ro la	anterior segment of paracentral lobule	brainF9	legacy
+brainF9_74	ru ro candidate	frontal operculum	brainF9	candidate
+brainF9_76	ru ro la	supraparietal lobule	brainF9	legacy
+brainF9_77	ru ro la	supramarginal gyrus	brainF9	legacy
+brainF9_78	ru ro la	angular gyrus	brainF9	legacy
+brainF9_79	ru ro la	precuneus cortex	brainF9	legacy
+brainF9_80	ru ro la	paracentral lobule caudal part	brainF9	legacy
+brainF9_81	ru ro candidate	superior temporal gyrus	brainF9	candidate
+brainF9_82	ru ro candidate	middle temporal gyrus	brainF9	candidate
+brainF9_83	ru ro candidate	inferior temporal gyrus	brainF9	candidate
+brainF9_84	ru ro la	occipitotemporal fusiform gyrus temporal part	brainF9	legacy
+brainF9_85	ru ro la	transverse temporal gyrus Heschls gyrus	brainF9	legacy
+brainF9_86	ru ro la	planum temporale	brainF9	legacy
+brainF9_87	ru ro candidate	temporal pole	brainF9	candidate
+brainF9_88	ru ro la	planum polare	brainF9	legacy
+brainF9_89	ru ro candidate	occipital pole	brainF9	candidate
+brainF9_90	ru ro la	cuneus cortex	brainF9	legacy
+brainF9_91	ru ro candidate	lingual gyrus	brainF9	candidate
+brainF9_92	ru ro la	occipital fusiform gyrus	brainF9	legacy
+brainF9_93	ru ro la	inferior occipital gyrus	brainF9	legacy
+brainF9_94	ru ro la	superior occipital gyrus	brainF9	legacy
+brainF9_95	ru ro la	anterior cingulate gyrus	brainF9	legacy
+brainF9_96	ru ro la	posterior cingulate gyrus	brainF9	legacy
+brainF9_97	ru ro candidate	isthmus of cingulate gyrus	brainF9	candidate
+brainF9_98	ru ro candidate	subcallosal area	brainF9	candidate
+brainF9_99	ru ro la	anterior parahippocampal gyrus	brainF9	legacy
+brainF9_100	ru ro la	posterior parahippocampal gyrus	brainF9	legacy
+brainF9_101	ru ro la	gyrus ambiens	brainF9	legacy
+brainF9_102	ru ro la	head of hippocampus	brainF9	legacy
+brainF9_103	ru ro la	body of hippocampus	brainF9	legacy
+brainF9_104	ru ro la	tail of hippocampus	brainF9	legacy
+brainF9_105	ru ro la	long insular gyri	brainF9	legacy
+brainF9_106	ru ro la	short insular gyri	brainF9	legacy
+brainF9_107	ru ro la	limen insula	brainF9	legacy
+brainF9_108	ru ro la	pretectal region	brainF9	legacy
+brainF9_109	ru ro candidate	substantia nigra	brainF9	candidate
+brainF9_110	ru ro candidate	superior colliculus	brainF9	candidate
+brainF9_111	ru ro candidate	cerebral peduncle	brainF9	candidate
+brainF9_112	ru ro la	superior cerebellar peduncle brachium conjunctivum	brainF9	legacy
+brainF9_113	ru ro la	cerebral aqueduct	brainF9	legacy
+brainF9_114	ru ro la	paravermis of cerebellum	brainF9	legacy
+brainF9_115	ru ro la	lateral hemisphere of cerebellum	brainF9	legacy
+brainF9_116	ru ro la	pontine nuclear group	brainF9	legacy
+brainF9_117	ru ro la	pontine tegmentum	brainF9	legacy
+brainF9_118	ru ro la	pyramidal part of medulla oblongata	brainF9	legacy
+brainF9_119	ru ro la	tegmentum of medulla oblongata	brainF9	legacy
+brainF9_120	ru ro la	inferior olive	brainF9	legacy
+brainF9_121	ru ro la	middle cerebellar peduncle	brainF9	legacy
+brainF9_122	ru ro candidate	fourth ventricle	brainF9	candidate
+brainF9_123	ru ro la	central canal of medulla oblongata	brainF9	legacy
+brainF9_124	ru ro la	midline nuclear complex	brainF9	legacy
+brainF9_125	ru ro la	lateral olfactory gyrus	brainF9	legacy
+brainF9_126	ru ro candidate	parietal operculum	brainF9	candidate
+brainF9_127	ru ro candidate	optic radiation	brainF9	candidate
+brainF9_128	ru ro la	posteroventral putamen	brainF9	legacy
+brainF9_129	ru ro la	atrium of lateral ventricle	brainF9	legacy
+brainF9_130	ru ro la	paracingulate gyrus	brainF9	legacy
+brainF9_131	ru ro la	rostral gyrus	brainF9	legacy
+brainF9_132	ru ro la	frontomarginal gyrus	brainF9	legacy
+brainF9_133	ru ro la	frontal pole	brainF9	legacy
+brainF9_134	ru ro la	inferior cerebellar peduncle	brainF9	legacy
+brainF9_135	ru ro la	perirhinal gyrus rostral part of FuGt	brainF9	legacy
+brainF9_137	ru ro la	anterior olfactory nucleus	brainF9	legacy
+brainF9_138	ru ro la	piriform region	brainF9	legacy
+brainF9_139	ru ro la	frontal agranular insular cortex area Fl	brainF9	legacy
+brainF9_140	ru ro la	temporal agranular insular cortex area Tl	brainF9	legacy
+brainF9_141	ru ro la	head of caudate	brainF9	legacy
+brainF9_142	ru ro la	body of caudate	brainF9	legacy
+brainF9_143	ru ro la	tail of caudate	brainF9	legacy
+brainF9_145	ru ro la	nucleus accumbens	brainF9	legacy
+brainF9_146	ru ro la	external segment of globus pallidus	brainF9	legacy
+brainF9_147	ru ro la	internal segment of globus pallidus	brainF9	legacy
+brainF9_148	ru ro la	claustrum	brainF9	legacy
+brainF9_149	ru ro la	basal forebrain	brainF9	legacy
+brainF9_150	ru ro la	septal nuclei	brainF9	legacy
+brainF9_151	ru ro la	amygdaloid complex	brainF9	legacy
+brainF9_152	ru ro la	anterior amygdaloid area	brainF9	legacy
+brainF9_153	ru ro la	central nuclear group	brainF9	legacy
+brainF9_154	ru ro la	lateral nucleus	brainF9	legacy
+brainF9_155	ru ro la	basolateral nucleus basal nucleus	brainF9	legacy
+brainF9_156	ru ro la	basomedial nucleus accessory basal nucleus	brainF9	legacy
+brainF9_157	ru ro la	anterior cortical nucleus	brainF9	legacy
+brainF9_158	ru ro la	posterior cortical nucleus	brainF9	legacy
+brainF9_159	ru ro la	medial nucleus	brainF9	legacy
+brainF9_160	ru ro la	amygdalohippocampal area	brainF9	legacy
+brainF9_161	ru ro la	bed nucleus of stria terminalis	brainF9	legacy
+brainF9_162	ru ro la	thalamus	brainF9	legacy
+brainF9_163	ru ro la	anterior nuclear complex of thalamus	brainF9	legacy
+brainF9_164	ru ro la	lateral dorsal nucleus of thalamus	brainF9	legacy
+brainF9_165	ru ro la	mediodorsal nucleus of thalamus	brainF9	legacy
+brainF9_166	ru ro la	reuniens nucleus medioventral nucleus of thalamus	brainF9	legacy
+brainF9_167	ru ro la	lateral posterior nucleus of thalamus	brainF9	legacy
+brainF9_168	ru ro la	pulvinar of thalamus	brainF9	legacy
+brainF9_169	ru ro la	ventral anterior nucleus of thalamus	brainF9	legacy
+brainF9_170	ru ro la	ventral lateral nucleus of thalamus	brainF9	legacy
+brainF9_171	ru ro la	ventral posterior lateral nucleus	brainF9	legacy
+brainF9_172	ru ro la	ventral posterior medial nucleus	brainF9	legacy
+brainF9_173	ru ro la	dorsal lateral geniculate nucleus	brainF9	legacy
+brainF9_174	ru ro la	medial geniculate nuclei	brainF9	legacy
+brainF9_175	ru ro la	centromedian nucleus of thalamus	brainF9	legacy
+brainF9_176	ru ro la	parafascicular nucleus of thalamus	brainF9	legacy
+brainF9_177	ru ro la	habenular nuclei	brainF9	legacy
+brainF9_178	ru ro la	pineal body	brainF9	legacy
+brainF9_179	ru ro la	zona incerta	brainF9	legacy
+brainF9_180	ru ro la	supraoptic region of HTH	brainF9	legacy
+brainF9_181	ru ro la	white matter of forebrain	brainF9	legacy
+brainF9_182	ru ro candidate	anterior commissure	brainF9	candidate
+brainF9_184	ru ro la	fornix of brain	brainF9	legacy
+brainF9_185	ru ro la	mammillothalamic tract	brainF9	legacy
+brainF9_187	ru ro la	anterior horn of lateral ventricle	brainF9	legacy
+brainF9_188	ru ro la	body of lateral ventricle	brainF9	legacy
+brainF9_189	ru ro la	posterior horn of lateral ventricle	brainF9	legacy
+brainF9_190	ru ro la	inferior horn of lateral ventricle	brainF9	legacy
+brainF9_191	ru ro la	third ventricle	brainF9	legacy
+brainF9_192	ru ro la	cerebellar vermis	brainF9	legacy
+brainF9_193	ru ro la	cerebellar deep nuclei	brainF9	legacy
+brainF9_194	ru ro la	white matter of hindbrain	brainF9	legacy
+brainF9_195	ru ro la	olfactory tract	brainF9	legacy
+brainF9_197	ru ro candidate	superior frontal gyrus	brainF9	candidate
+brainF9_198	ru ro candidate	middle frontal gyrus	brainF9	candidate
+brainF9_199	ru ro candidate	triangular part of inferior frontal gyrus	brainF9	candidate
+brainF9_200	ru ro candidate	opercular part of inferior frontal gyrus	brainF9	candidate
+brainF9_201	ru ro la	gyrus rectus	brainF9	legacy
+brainF9_202	ru ro la	medial orbital gyrus	brainF9	legacy
+brainF9_203	ru ro la	intermediate orbital gyrus	brainF9	legacy
+brainF9_204	ru ro la	intermediate orbital gyrus	brainF9	legacy
+brainF9_205	ru ro la	lateral orbital gyrus	brainF9	legacy
+brainF9_206	ru ro la	anterior segment of paracentral lobule	brainF9	legacy
+brainF9_207	ru ro candidate	frontal operculum	brainF9	candidate
+brainF9_209	ru ro la	supraparietal lobule	brainF9	legacy
+brainF9_210	ru ro la	supramarginal gyrus	brainF9	legacy
+brainF9_211	ru ro la	angular gyrus	brainF9	legacy
+brainF9_212	ru ro la	precuneus cortex	brainF9	legacy
+brainF9_213	ru ro la	paracentral lobule caudal part	brainF9	legacy
+brainF9_214	ru ro candidate	superior temporal gyrus	brainF9	candidate
+brainF9_215	ru ro candidate	middle temporal gyrus	brainF9	candidate
+brainF9_216	ru ro candidate	inferior temporal gyrus	brainF9	candidate
+brainF9_217	ru ro la	occipitotemporal fusiform gyrus temporal part	brainF9	legacy
+brainF9_218	ru ro la	transverse temporal gyrus Heschls gyrus	brainF9	legacy
+brainF9_219	ru ro la	planum temporale	brainF9	legacy
+brainF9_220	ru ro candidate	temporal pole	brainF9	candidate
+brainF9_221	ru ro la	planum polare	brainF9	legacy
+brainF9_222	ru ro candidate	occipital pole	brainF9	candidate
+brainF9_223	ru ro la	cuneus cortex	brainF9	legacy
+brainF9_224	ru ro candidate	lingual gyrus	brainF9	candidate
+brainF9_225	ru ro la	occipital fusiform gyrus	brainF9	legacy
+brainF9_226	ru ro la	inferior occipital gyrus	brainF9	legacy
+brainF9_227	ru ro la	superior occipital gyrus	brainF9	legacy
+brainF9_228	ru ro la	anterior cingulate gyrus	brainF9	legacy
+brainF9_229	ru ro la	posterior cingulate gyrus	brainF9	legacy
+brainF9_230	ru ro candidate	isthmus of cingulate gyrus	brainF9	candidate
+brainF9_231	ru ro candidate	subcallosal area	brainF9	candidate
+brainF9_232	ru ro la	anterior parahippocampal gyrus	brainF9	legacy
+brainF9_233	ru ro la	posterior parahippocampal gyrus	brainF9	legacy
+brainF9_234	ru ro la	gyrus ambiens	brainF9	legacy
+brainF9_235	ru ro la	head of hippocampus	brainF9	legacy
+brainF9_236	ru ro la	body of hippocampus	brainF9	legacy
+brainF9_237	ru ro la	tail of hippocampus	brainF9	legacy
+brainF9_238	ru ro la	long insular gyri	brainF9	legacy
+brainF9_239	ru ro la	short insular gyri	brainF9	legacy
+brainF9_240	ru ro la	limen insula	brainF9	legacy
+brainF9_241	ru ro la	pretectal region	brainF9	legacy
+brainF9_242	ru ro candidate	red nucleus	brainF9	candidate
+brainF9_243	ru ro candidate	substantia nigra	brainF9	candidate
+brainF9_244	ru ro candidate	superior colliculus	brainF9	candidate
+brainF9_245	ru ro candidate	inferior colliculus	brainF9	candidate
+brainF9_246	ru ro candidate	cerebral peduncle	brainF9	candidate
+brainF9_247	ru ro la	superior cerebellar peduncle brachium conjunctivum	brainF9	legacy
+brainF9_248	ru ro la	cerebral aqueduct	brainF9	legacy
+brainF9_249	ru ro la	paravermis of cerebellum	brainF9	legacy
+brainF9_250	ru ro la	lateral hemisphere of cerebellum	brainF9	legacy
+brainF9_251	ru ro la	pontine nuclear group	brainF9	legacy
+brainF9_252	ru ro la	pontine tegmentum	brainF9	legacy
+brainF9_253	ru ro la	pyramidal part of medulla oblongata	brainF9	legacy
+brainF9_254	ru ro la	tegmentum of medulla oblongata	brainF9	legacy
+brainF9_255	ru ro la	inferior olive	brainF9	legacy
+brainF9_256	ru ro la	inferior cerebellar peduncle	brainF9	legacy
+brainF9_257	ru ro la	middle cerebellar peduncle	brainF9	legacy
+brainF9_258	ru ro candidate	fourth ventricle	brainF9	candidate
+brainF9_259	ru ro la	central canal of medulla oblongata	brainF9	legacy
+brainF9_260	ru ro la	midline nuclear complex	brainF9	legacy
+brainF9_261	ru ro la	lateral olfactory gyrus	brainF9	legacy
+brainF9_262	ru ro candidate	parietal operculum	brainF9	candidate
+brainF9_263	ru ro candidate	optic radiation	brainF9	candidate
+brainF9_264	ru ro la	posteroventral putamen	brainF9	legacy
+brainF9_265	ru ro la	atrium of lateral ventricle	brainF9	legacy
+brainF9_266	ru ro la	paracingulate gyrus	brainF9	legacy
+brainF9_267	ru ro la	rostral gyrus	brainF9	legacy
+brainF9_268	ru ro la	frontomarginal gyrus	brainF9	legacy
+brainF9_269	ru ro la	frontal pole	brainF9	legacy
+brainF9_270	ru ro la	perirhinal gyrus rostral part of FuGt	brainF9	legacy
+brainF9_271	ru ro candidate	hypothalamus	brainF9	candidate
+brainF9_272	ru ro candidate	hypothalamus	brainF9	candidate
+brainF9_273	ru ro la	subthalamic nucleus	brainF9	legacy
+brainF9_274	ru ro la	mammillary region of HTH	brainF9	legacy
+brainF9_275	ru ro la	midbrain tegmentum	brainF9	legacy
+brainF9_276	ru ro la	tuberal region of HTH	brainF9	legacy
+brainF9_277	ru ro la	preoptic region of HTH	brainF9	legacy
+brainF9_278	ru ro la	midbrain tegmentum	brainF9	legacy
+brainF9_279	ru ro candidate	red nucleus	brainF9	candidate
+brainF9_280	ru ro candidate	inferior colliculus	brainF9	candidate
+brainF9_281	ru ro la	mammillary region of HTH	brainF9	legacy
+brainF9_282	ru ro la	subthalamic nucleus	brainF9	legacy
+vesselsM9_0	ru ro candidate	Left inferior ophthalmic vein	vesselsM9	candidate
+vesselsM9_1	ru ro candidate	Left superior ophthalmic vein	vesselsM9	candidate
+vesselsM9_2	ru ro candidate	Left central retinal vein	vesselsM9	candidate
+vesselsM9_3	ru ro la	ophthalmic vein	vesselsM9	legacy
+vesselsM9_4	ru ro candidate	Right superior ophthalmic vein	vesselsM9	candidate
+vesselsM9_5	ru ro la	ophthalmic vein	vesselsM9	legacy
+vesselsM9_6	ru ro candidate	Right central retinal vein	vesselsM9	candidate
+vesselsM9_7	ru ro candidate	Right inferior ophthalmic vein	vesselsM9	candidate
+vesselsM9_8	ru ro candidate	Right central retinal artery	vesselsM9	candidate
+vesselsM9_9	ru ro candidate	ophthalmic artery	vesselsM9	candidate
+vesselsM9_10	ru ro candidate	ophthalmic artery	vesselsM9	candidate
+vesselsM9_11	ru ro candidate	Left central retinal artery	vesselsM9	candidate
+vesselsM9_12	ru ro candidate	inferior mesenteric vein	vesselsM9	candidate
+vesselsM9_13	ru ro candidate	median sacral vein	vesselsM9	candidate
+vesselsM9_14	ru ro la	sigmoid vein	vesselsM9	legacy
+vesselsM9_15	ru ro candidate	superior mesenteric artery	vesselsM9	candidate
+vesselsM9_16	ru ro la	superior rectal artery	vesselsM9	legacy
+vesselsM9_17	ru ro candidate	Left common iliac vein	vesselsM9	candidate
+vesselsM9_18	ru ro candidate	Right common iliac vein	vesselsM9	candidate
+vesselsM9_19	ru ro la	Inferior pancreaticoduodenal vein	vesselsM9	legacy
+vesselsM9_20	ru ro candidate	external iliac vein	vesselsM9	candidate
+vesselsM9_21	ru ro candidate	external iliac vein	vesselsM9	candidate
+vesselsM9_22	ru ro la	left Inferior rectal vein	vesselsM9	legacy
+vesselsM9_23	ru ro la	right Inferior rectal vein	vesselsM9	legacy
+vesselsM9_24	ru ro candidate	internal pudendal vein	vesselsM9	candidate
+vesselsM9_25	ru ro candidate	internal pudendal vein	vesselsM9	candidate
+vesselsM9_26	ru ro candidate	internal iliac vein	vesselsM9	candidate
+vesselsM9_27	ru ro candidate	internal iliac vein	vesselsM9	candidate
+vesselsM9_28	ru ro candidate	Left colic vein	vesselsM9	candidate
+vesselsM9_29	ru ro la	ileocolic vein	vesselsM9	legacy
+vesselsM9_30	ru ro candidate	Right colic vein	vesselsM9	candidate
+vesselsM9_31	ru ro candidate	middle colic vein	vesselsM9	candidate
+vesselsM9_32	ru ro la	Left middle rectal vein	vesselsM9	legacy
+vesselsM9_33	ru ro la	Right middle rectal vein	vesselsM9	legacy
+vesselsM9_34	ru ro candidate	Right colic artery	vesselsM9	candidate
+vesselsM9_35	ru ro candidate	middle colic artery	vesselsM9	candidate
+vesselsM9_36	ru ro candidate	Left colic artery	vesselsM9	candidate
+vesselsM9_37	ru ro candidate	ileocolic artery	vesselsM9	candidate
+vesselsM9_38	ru ro la	sigmoid artery	vesselsM9	legacy
+vesselsM9_39	ru ro la	sigmoid artery	vesselsM9	legacy
+vesselsM9_40	ru ro la	sigmoid artery	vesselsM9	legacy
+vesselsM9_41	ru ro candidate	inferior mesenteric artery	vesselsM9	candidate
+vesselsM9_42	ru ro candidate	superior mesenteric artery	vesselsM9	candidate
+vesselsM9_43	ru ro la	marginal colic artery	vesselsM9	legacy
+vesselsM9_44	ru ro candidate	left renal vein	vesselsM9	candidate
+vesselsM9_45	ru ro candidate	right renal vein	vesselsM9	candidate
+vesselsM9_46	ru ro candidate	left renal artery	vesselsM9	candidate
+vesselsM9_47	ru ro candidate	right renal artery	vesselsM9	candidate
+vesselsM9_50	ru ro la	brachiocephalic artery	vesselsM9	legacy
+vesselsM9_51	ru ro la	brachiocephalic artery	vesselsM9	legacy
+vesselsM9_52	ru ro la	left common carotid artery plus branches	vesselsM9	legacy
+vesselsM9_53	ru ro la	left common carotid artery plus branches	vesselsM9	legacy
+vesselsM9_54	ru ro candidate	left subclavian artery	vesselsM9	candidate
+vesselsM9_55	ru ro candidate	left subclavian artery	vesselsM9	candidate
+vesselsM9_58	ru ro la	Anterior descending branch of left pulmonary artery	vesselsM9	legacy
+vesselsM9_59	ru ro la	marginal branch of right coronary artery	vesselsM9	legacy
+vesselsM9_60	ru ro la	Posterior interventricular branch of right coronary artery	vesselsM9	legacy
+vesselsM9_61	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	vesselsM9	legacy
+vesselsM9_62	ru ro candidate	left coronary artery	vesselsM9	candidate
+vesselsM9_63	ru ro candidate	right coronary artery	vesselsM9	candidate
+vesselsM9_64	ru ro la	Diagonal branch of anterior descending branch of left coronary artery	vesselsM9	legacy
+vesselsM9_65	ru ro candidate	Left marginal artery	vesselsM9	candidate
+vesselsM9_69	ru ro la	great vein of heart	vesselsM9	legacy
+vesselsM9_70	ru ro candidate	middle cardiac vein	vesselsM9	candidate
+vesselsM9_71	ru ro candidate	Oblique vein of left atrium	vesselsM9	candidate
+vesselsM9_72	ru ro la	Anterior cardiac vein	vesselsM9	legacy
+vesselsM9_73	ru ro candidate	coronary sinus	vesselsM9	candidate
+vesselsM9_74	ru ro la	Posterior vein of left ventricle	vesselsM9	legacy
+vesselsM9_75	ru ro candidate	small cardiac vein	vesselsM9	candidate
+vesselsM9_80	ru ro candidate	Left brachiocephalic vein	vesselsM9	candidate
+vesselsM9_81	ru ro candidate	Right brachiocephalic vein	vesselsM9	candidate
+vesselsM9_85	ru ro candidate	splenic vein	vesselsM9	candidate
+vesselsM9_86	ru ro candidate	splenic artery	vesselsM9	candidate
+vesselsM9_87	ru ro la	cystic vein	vesselsM9	legacy
+vesselsM9_88	ru ro candidate	cystic artery	vesselsM9	candidate
+vesselsM9_89	ru ro la	Celiac trunk	vesselsM9	legacy
+vesselsM9_90	ru ro candidate	Left hepatic artery	vesselsM9	candidate
+vesselsM9_91	ru ro la	Hepatic artery proper	vesselsM9	legacy
+vesselsM9_92	ru ro en la	VH_M_posterior_segmental_right_hepatic_artery	vesselsM9	legacy
+vesselsM9_93	ru ro candidate	Right hepatic artery	vesselsM9	candidate
+vesselsM9_94	ru ro en la	VH_M_anterior_segmental_right_hepatic_artery	vesselsM9	legacy
+vesselsM9_95	ru ro candidate	common hepatic artery	vesselsM9	candidate
+vesselsM9_96	ru ro en la	VH_M_middle_hepatic_artery_branch_of_left_hepatic_artery	vesselsM9	legacy
+vesselsM9_97	ru ro candidate	Right hepatic vein	vesselsM9	candidate
+vesselsM9_98	ru ro candidate	Left hepatic vein	vesselsM9	candidate
+vesselsM9_99	ru ro la	Middle hepatic vein	vesselsM9	legacy
+vesselsM9_100	ru ro en la	VH_M_left_branch_of_portal_vein	vesselsM9	legacy
+vesselsM9_101	ru ro en la	VH_M_right_branch_of_portal_vein	vesselsM9	legacy
+vesselsM9_102	ru ro en la	VH_M_portal_vein	vesselsM9	legacy
+vesselsM9_103	ru ro candidate	hepatic portal vein	vesselsM9	candidate
+kneeML9_5	ru ro en la	VH_M_anterior_cruciate_enthesis_L	kneeML9	legacy
+kneeML9_6	ru ro en la	VH_M_posterior_cruciate_enthesis_L	kneeML9	legacy
+kneeML9_10	ru ro en la	VH_M_lateral_epicondylar_enthesis_L	kneeML9	legacy
+kneeML9_11	ru ro en la	VH_M_lateral_perichondular_surface_L	kneeML9	legacy
+kneeML9_12	ru ro la	distal-most point of medial condyle of femur	kneeML9	legacy
+kneeML9_15	ru ro en la	VH_M_medial_epicondylar_enthesis_L	kneeML9	legacy
+kneeML9_16	ru ro en la	VH_M_medial_perichondular_surface_L	kneeML9	legacy
+intervertebraldiskF10_0	ru ro la	intervertebral disk of axis	intervertebraldiskF10	legacy
+intervertebraldiskF10_1	ru ro la	intervertebral disk of third cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_2	ru ro la	intervertebral disk of fourth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_3	ru ro la	intervertebral disk of fifth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_4	ru ro la	intervertebral disk of sixth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_5	ru ro la	intervertebral disk of seventh cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_6	ru ro la	nucleus pulposus of intervertebral disk of axis	intervertebraldiskF10	legacy
+intervertebraldiskF10_7	ru ro la	nucleus pulposus of intervertebral disk of third cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_8	ru ro la	nucleus pulposus of intervertebral disk of fourth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_9	ru ro la	nucleus pulposus of intervertebral disk of fifth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_10	ru ro la	nucleus pulposus of intervertebral disk of sixth cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_11	ru ro la	nucleus pulposus of intervertebral disk of seventh cervical vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_12	ru ro la	nucleus pulposus of intervertebral disk of first thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_13	ru ro la	nucleus pulposus of intervertebral disk of second thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_14	ru ro la	nucleus pulposus of intervertebral disk of third thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_15	ru ro la	nucleus pulposus of intervertebral disk of fourth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_16	ru ro la	nucleus pulposus of intervertebral disk of fifth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_17	ru ro la	nucleus pulposus of intervertebral disk of sixth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_18	ru ro la	nucleus pulposus of intervertebral disk of seventh thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_19	ru ro la	nucleus pulposus of intervertebral disk of eighth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_20	ru ro la	nucleus pulposus of intervertebral disk of ninth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_21	ru ro la	nucleus pulposus of intervertebral disk of tenth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_22	ru ro la	nucleus pulposus of intervertebral disk of eleventh thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_23	ru ro la	nucleus pulposus of intervertebral disk of twelfth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_24	ru ro la	intervertebral disk of first thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_25	ru ro la	intervertebral disk of second thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_26	ru ro la	intervertebral disk of third thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_27	ru ro la	intervertebral disk of fourth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_28	ru ro la	intervertebral disk of fifth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_29	ru ro la	intervertebral disk of sixth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_30	ru ro la	intervertebral disk of seventh thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_31	ru ro la	intervertebral disk of eighth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_32	ru ro la	intervertebral disk of ninth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_33	ru ro la	intervertebral disk of tenth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_34	ru ro la	intervertebral disk of eleventh thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_35	ru ro la	intervertebral disk of twelfth thoracic vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_36	ru ro la	nucleus pulposus of intervertebral disk of first lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_37	ru ro la	nucleus pulposus of intervertebral disk of second lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_38	ru ro la	nucleus pulposus of intervertebral disk of third lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_39	ru ro la	nucleus pulposus of intervertebral disk of fourth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_40	ru ro la	nucleus pulposus of intervertebral disk of fifth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_41	ru ro la	nucleus pulposus of intervertebral disk of sixth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_42	ru ro la	intervertebral disk of first lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_43	ru ro la	intervertebral disk of second lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_44	ru ro la	intervertebral disk of third lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_45	ru ro la	intervertebral disk of fourth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_46	ru ro la	intervertebral disk of fifth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskF10_47	ru ro la	intervertebral disk of sixth lumbar vertebra	intervertebraldiskF10	legacy
+intervertebraldiskM10_0	ru ro la	intervertebral disk of axis	intervertebraldiskM10	legacy
+intervertebraldiskM10_1	ru ro la	intervertebral disk of third cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_2	ru ro la	intervertebral disk of fourth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_3	ru ro la	intervertebral disk of fifth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_4	ru ro la	intervertebral disk of sixth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_5	ru ro la	intervertebral disk of seventh cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_6	ru ro la	nucleus pulposus of intervertebral disk of third cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_7	ru ro la	nucleus pulposus of intervertebral disk of fourth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_8	ru ro la	nucleus pulposus of intervertebral disk of fifth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_9	ru ro la	nucleus pulposus of intervertebral disk of sixth cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_10	ru ro la	nucleus pulposus of intervertebral disk of seventh cervical vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_11	ru ro la	intervertebral disk of twelfth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_12	ru ro la	intervertebral disk of eleventh thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_13	ru ro la	intervertebral disk of tenth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_14	ru ro la	intervertebral disk of ninth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_15	ru ro la	intervertebral disk of eighth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_16	ru ro la	intervertebral disk of seventh thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_17	ru ro la	intervertebral disk of sixth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_18	ru ro la	intervertebral disk of fifth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_19	ru ro la	intervertebral disk of fourth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_20	ru ro la	intervertebral disk of third thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_21	ru ro la	intervertebral disk of second thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_22	ru ro la	intervertebral disk of first thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_23	ru ro la	nucleus pulposus of intervertebral disk of first thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_24	ru ro la	nucleus pulposus of intervertebral disk of second thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_25	ru ro la	nucleus pulposus of intervertebral disk of third thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_26	ru ro la	nucleus pulposus of intervertebral disk of fourth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_27	ru ro la	nucleus pulposus of intervertebral disk of fifth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_28	ru ro la	nucleus pulposus of intervertebral disk of sixth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_29	ru ro la	nucleus pulposus of intervertebral disk of seventh thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_30	ru ro la	nucleus pulposus of intervertebral disk of eighth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_31	ru ro la	nucleus pulposus of intervertebral disk of ninth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_32	ru ro la	nucleus pulposus of intervertebral disk of tenth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_33	ru ro la	nucleus pulposus of intervertebral disk of eleventh thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_34	ru ro la	nucleus pulposus of intervertebral disk of twelfth thoracic vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_35	ru ro la	intervertebral disk of fourth lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_36	ru ro la	intervertebral disk of third lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_37	ru ro la	intervertebral disk of second lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_38	ru ro la	intervertebral disk of first lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_39	ru ro la	nucleus pulposus of intervertebral disk of first lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_40	ru ro la	nucleus pulposus of intervertebral disk of second lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_41	ru ro la	nucleus pulposus of intervertebral disk of third lumbar vertebra	intervertebraldiskM10	legacy
+intervertebraldiskM10_42	ru ro la	nucleus pulposus of intervertebral disk of fourth lumbar vertebra	intervertebraldiskM10	legacy
+larynxF10_2	ru ro la	epiglottic cartilage	larynxF10	legacy
+larynxF10_3	ru ro la	cricoid cartilage	larynxF10	legacy
+larynxF10_4	ru ro la	thyroid cartilage	larynxF10	legacy
+larynxM10_2	ru ro la	epiglottic cartilage	larynxM10	legacy
+larynxM10_3	ru ro la	cricoid cartilage	larynxM10	legacy
+larynxM10_4	ru ro la	thyroid cartilage	larynxM10	legacy
+liverM10_1	ru ro la	capsule of the liver	liverM10	legacy
+liverM10_3	ru ro la	Suprarenal impression of liver	liverM10	legacy
+liverM10_6	ru ro la	colic impression of liver	liverM10	legacy
+liverM10_7	ru ro la	esophageal impression of liver	liverM10	legacy
+liverM10_11	ru ro en la	VH_M_right_posteroinferior_segment	liverM10	legacy
+liverM10_12	ru ro en la	VH_M_right_posterosuperior_segment	liverM10	legacy
+liverM10_13	ru ro en la	VH_M_right_anterosuperior_segment	liverM10	legacy
+liverM10_14	ru ro en la	VH_M_right_anteroinferior_segment	liverM10	legacy
+liverM10_15	ru ro en la	VH_M_left_anterolateral_segment	liverM10	legacy
+liverM10_16	ru ro en la	VH_M_left_posterolateral_segment	liverM10	legacy
+liverM10_17	ru ro en la	VH_M_left_superiomedial_segment	liverM10	legacy
+liverM10_18	ru ro en la	VH_M_left_inferomedial_segment	liverM10	legacy
+liverM10_20	ru ro la	hepatoduodenal ligament	liverM10	legacy
+liverM10_21	ru ro la	ligamentum venosum	liverM10	legacy
+liverM10_23	ru ro la	triangular ligament of liver	liverM10	legacy
+smallintestineM10_1	ru ro la	distal part of ileum	smallintestineM10	legacy
+smallintestineM10_7	ru ro la	duodenal ampulla	smallintestineM10	legacy
+smallintestineM10_8	ru ro la	Sphincter of hepatopancreatic ampulla	smallintestineM10	legacy
+smallintestineM10_9	ru ro la	duodenal papilla	smallintestineM10	legacy
+spinalcordM10_29	ru ro la	fifth sacral spinal cord segment	spinalcordM10	legacy

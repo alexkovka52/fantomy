@@ -27,11 +27,11 @@ function options9(el,list,label){
 }
 function candidates9(){
  if(scope9.value==='one9')return dEligible(model4(state4.id))?[model4(state4.id)]:[];
- if(scope9.value==='total9')return universe4.filter(dEligible);
+ if(scope9.value==='total9')return universe4.filter(e=>dEligible(e)&&allowed10(e));
  const keys=scope9.value==='system9'?(regional7?regions7[region7.value]:taxonomy6[sys5.value]):[state4.key];
  const pool=new Map();
  for(const k of keys||[]){
-   const g=detailGroups[k];if(!g)continue;
+   const g=detailGroups[k];if(!g||!sceneAllowed10(k))continue;
    for(const id of g.ids){
      const e=model4(id);
      if(dEligible(e)&&!(k==='femur'&&id==='knee_3'))pool.set(id,e);
@@ -87,7 +87,7 @@ function showQuestion9(){
  if(q.wait)return;
  const box=document.createElement('div');
  if(q.kind==='typed9'){
-   const input=document.createElement('input');
+   const input=document.createElement('input');input.maxLength=500;
    input.placeholder=input.ariaLabel=tr('typed9');input.autocomplete='off';
    const check=()=>{if(input.value.trim())answer4(null,input.value)};
    input.onkeydown=ev=>{if(ev.key==='Enter')check()};
@@ -109,7 +109,10 @@ answer4=function(e,input){
  const target=q.order[q.n];
  const correct=input!==undefined?[name4(target),target.la].some(x=>x&&norm(input)===norm(x)):
    !!e&&(answerKey9(e)===answerKey9(target)||(e.ontology===target.ontology&&e.g===target.g&&norm(name4(e))===norm(name4(target))));
- q.attempts.push({id:target.id,correct,selected:e?.id,skipped:!input&&!e});
+ tickExam10();
+ q.attempts.push({...questionSnapshot10(target),correct,selected:e?.id,skipped:!input&&!e,
+    response:(input||name4(e)||'').slice(0,500),ms:q.questionTime||0});
+ q.questionTime=0;q.clock=null;
  q.score+=Number(correct);q.wait=true;
  showQuestion9();storeQuiz8();
 };
@@ -121,11 +124,11 @@ async function step9(resume=false){
    q.wait=false;
    const alternatives=new Map();
    for(const other of shuffle([...detailGroups[e.g]?.ids||[]].map(model4).concat(q.order))){
-     if(dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
+     if(allowed10(other)&&dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
      if(alternatives.size===3)break;
    }
    if(alternatives.size<3)for(const other of universe4){
-     if(dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
+     if(allowed10(other)&&dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
      if(alternatives.size===3)break;
    }
    q.options=shuffle([e.id,...alternatives.values()]);
@@ -135,12 +138,12 @@ async function step9(resume=false){
  panel4();list4();refresh5();await render4();
  if(q!==state4.quiz)return;
  if(!geo.has(e.id)){setMsg4(tr('failed'));question9.hidden=false;question9.replaceChildren(button4(tr('repeat'),()=>step9(true)),button4(tr('skip9'),()=>answer4(null)));return}
- q.ready=true;showQuestion9();storeQuiz8();
+ q.ready=true;q.clock=q.wait?null:Date.now();showQuestion9();storeQuiz8();
 }
 function begin9(items,kind=format9.value,scope=scope9.value){
  if(!items.length){setMsg4(tr('noQuestion9'));return}
  if(resting8)enter8(true);
- state4.id=null;state4.mode='scene';state4.quiz={order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[]};
+ state4.id=null;state4.mode='scene';state4.quiz={uid:crypto.randomUUID(),started:new Date().toISOString(),elapsed:0,lang:lang4,system:systems10.get(state4.key)||sys5.value,region:regions10.get(state4.key)||region7.value,body:window.body10,order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[]};
  examMenu5=true;$('left4').hidden=true;sheet8.hidden=true;
  resetClip6();return step9();
 }
@@ -160,8 +163,8 @@ function summary9(q){
  question9.append(heading,list,button4(tr('repeat'),()=>begin9(rows.map(a=>model4(a.id)),q.kind,q.scope)),button4(tr('close'),()=>{question9.hidden=true}));
 }
 finish4=function(){
- const q=state4.quiz;if(!q)return;
- for(const e of q.order.slice(q.attempts.length))q.attempts.push({id:e.id,correct:false,skipped:true});
+ const q=state4.quiz;if(!q)return;tickExam10();
+ for(const e of q.order.slice(q.attempts.length))q.attempts.push({...questionSnapshot10(e),correct:false,skipped:true});
  state4.run++;state4.quiz=null;window.quizActive9=false;next4.hidden=true;save4('atlas8-quiz','null');
  saveResult5(q);refresh5();panel4();list4();summary9(q);
  visible=[];sel=null;free8();draw();
@@ -179,10 +182,14 @@ showStats5=function(){
 };
 resQuiz8.onclick=async()=>{
  const q=json8('atlas8-quiz');if(!q)return;
- const order=q.ids.map(model4).filter(dEligible);if(!order.length||!order[q.test.n])return;
+ const order=q.ids.map(model4);if(!order[q.test.n]||!order.every(dEligible)){alert(tr('noQuestion9'));return}
+ window.body10=q.scene.body||q.test.body||forBody10(order[q.test.n]);
  enter8(true);state4.key=detailGroups[q.scene.key]?q.scene.key:'archive';
  state4.quiz={kind:'locate9',attempts:[],scope:'scope9',...q.test,order};
+ layers5.clear();for(const key of q.scene.layers||[])layers5.add(key);
+ state4.layers=new Set(q.scene.contextLayers||[]);state4.showDots=q.scene.dots!==false;
  $('left4').hidden=true;await step9(!!q.test.options);
+ if(state4.quiz&&q.scene.cam){putCam8(q.scene.cam);storeQuiz8()}
 };
 const localeExam9=$('locale4').onchange;
 $('locale4').onchange=e=>{localeExam9(e);if(state4.quiz)showQuestion9();else question9.hidden=true};

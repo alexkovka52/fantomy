@@ -18,15 +18,22 @@ async function verifyDigest9(data,expected){
   if(actual!==expected)throw Error('Model checksum mismatch');
   return data;
 }
-async function getVerified9({url,sha}){
+const controllers10=new Map();
+function cancelUnused10(objects){
+ const used=new Set(objects.map(e=>e.detached?lowerLimbFiles9[lowerLimbViews9[e.id][0]].sha:hra9[0][e.g]?.sha));
+ for(const [id,controller] of controllers10)if(!used.has(id)){
+   controller.abort();transfers9.delete(id);controllers10.delete(id);
+ }
+}
+async function getVerified9({url,sha},signal){
   if(!url.startsWith('https://raw.githubusercontent.com/'))throw Error('Unexpected data source');
   let cache;
   try{
-    if(location.protocol==='https:'||location.hostname==='localhost')cache=await caches.open('fantomy-models-v9');
+    if(location.protocol==='https:'||['localhost','127.0.0.1'].includes(location.hostname))cache=await caches.open('fantomy-models-v9');
     const cached=await cache?.match(url);
     if(cached)return await verifyDigest9(await cached.arrayBuffer(),sha);
   }catch{await cache?.delete(url).catch(()=>{})}
-  const response=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(90000)});
+  const response=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal});
   if(!response.ok)throw Error('Model source '+response.status);
   const bytes=await verifyDigest9(await response.arrayBuffer(),sha);
   if(cache)try{await cache.put(url,new Response(bytes))}catch{}
@@ -38,8 +45,11 @@ async function source9(file,gz){
     files9.delete(file.sha);files9.set(file.sha,item);return item;
   }
   if(!transfers9.has(file.sha)){
+    const control=new AbortController(),timer=setTimeout(()=>control.abort(),90000);
+    controllers10.set(file.sha,control);
     const request=(async()=>{
-      const source=await getVerified9(file);
+      const source=await getVerified9(file,control.signal);
+      control.signal.throwIfAborted();
       let obj;
       if(gz)obj=await new Response(new Blob([source]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
       else{
@@ -49,9 +59,12 @@ async function source9(file,gz){
         obj={data:source,base:28+n,meta:JSON.parse(new TextDecoder().decode(new Uint8Array(source,20,n)))};
       }
       files9.set(file.sha,obj);
-      while(files9.size>3)files9.delete(files9.keys().next().value);
+      while(files9.size>(constrained10?2:3))files9.delete(files9.keys().next().value);
       return obj;
-    })().finally(()=>transfers9.delete(file.sha));
+    })().finally(()=>{
+      clearTimeout(timer);
+      if(controllers10.get(file.sha)===control){transfers9.delete(file.sha);controllers10.delete(file.sha)}
+    });
     transfers9.set(file.sha,request);
   }
   return transfers9.get(file.sha);

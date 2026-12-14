@@ -1,0 +1,101 @@
+/* Fantomy UI. Dimensions in CSS pixels. */
+:root{--bg:#0e191e;--panel:#142329;--tile:#1a2d34;--ink:#ecf4f4;--muted:#a6bbc0;--line:#2b4147;--cyan:#62d9cf;--active:#204440;--danger:#ffaba2;--radius:7px;--space:4px;--elev:0 6px 21px #020a101f;--small:12px;--normal:14px;--ease:160ms ease;accent-color:var(--cyan)}
+:root[data-theme=light]{color-scheme:light;--bg:#e9f0f2;--panel:#fbfdfd;--tile:#f1f6f7;--ink:#172f38;--muted:#49636d;--line:#cfdee1;--cyan:#006f68;--active:#d4efeb;--danger:#ab302b}
+:root[data-theme=light] img[src="fantomy.svg"]{filter:brightness(.51) saturate(1.6)}
+#atlas4,#landing8,#viewport4,#model4,#model4 canvas{background:var(--bg);color:var(--ink)}
+#atlas4 .vbar,#tools4,#left4,#right4,dialog,#cut6,#question9,#msg4{background:var(--panel);color:var(--ink);border-color:var(--line)}
+#atlas4 :is(button,input,select),dialog :is(button,input,select){border-radius:var(--radius);line-height:1.3}
+#atlas4 :is(select,input),dialog :is(button,select,input){background:var(--tile);color:var(--ink);border-color:var(--line)}
+#left4,#right4,#tools4,#msg4,#question9,dialog{scrollbar-color:var(--line) transparent}
+#left4{gap:8px;padding:16px}
+#left4>button:not(#exam4,#closeMenu9),#results4 button,#info4 button{background:transparent;color:var(--ink);border-color:var(--line);font-size:var(--normal)}
+#left4 #favFilter4{padding:6px;border:none;text-align:left;color:var(--muted)}
+#left4 #exam4,#left4 #closeMenu9{background:var(--cyan);color:var(--bg);font-weight:600;border:none}
+#left4 :is(#sceneLabel,#count4),#results4 small,#info4 p,dialog small{font-size:var(--small);color:var(--muted)}
+#left4 #sceneLabel{margin:4px 0 -4px}
+#results4 button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);padding:9px 6px;overflow-wrap:anywhere}
+#results4 small{display:block;margin:3px 0}
+#left4 #results4{flex:1 0 180px;overflow:auto}
+#left4 #bodyLayers5{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:2px}
+#left4 #bodyLayers5 label{font-size:13px;color:var(--ink)}
+#left4 #bodyLayers5 input{margin:0}
+#tools4,dialog,#question9,#cut6{box-shadow:var(--elev);border-radius:10px}
+#tools4 button,#exit6,.vbar button,#right4 .handle8{color:var(--ink)}
+#landing8 h1{font-size:31px}#landing8 .mark{width:68px;height:68px}
+#landing8 button{background:var(--panel);border-color:var(--line);color:var(--ink);font-weight:500}
+#landing8 button:hover,#atlas4 button:enabled:hover,dialog button:enabled:hover{color:var(--cyan);background:var(--active);border-color:var(--cyan)}
+#atlas4 button[aria-pressed=true],#left4 button.active,#results4 button[aria-current=true],dialog button[aria-current=true]{color:var(--cyan);background:var(--active);border-color:var(--cyan)}
+#atlas4 #tools4 button:active,dialog button:active{scale:.96}
+#left4.searching>*:not(#search4,#filter10,#results4,#count4,#closeMenu9,#favFilter4){display:none}
+#left4.searching #results4{min-height:40px;flex:1}
+#close4{float:right;position:sticky;top:0;min-width:44px}
+#orient10{display:none}
+#guide8 summary,dialog summary{min-height:40px;line-height:2}
+#info4{clear:both}
+#info4 h2{color:var(--ink);font-size:18px}
+#info4 p[lang=la]{font-size:14px;font-style:italic}
+#atlas4:has(#landing8:not([hidden])) #menu4{visibility:hidden}
+#quick10{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(560px,76%);max-height:80%;overflow:auto}
+#quick10 h2{font-size:16px;font-weight:500;color:var(--muted)}
+#quick10>div{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+#quick10 button{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;font-size:14px;padding:12px 4px;color:var(--ink)}
+#quick10 button::after{content:"›";color:var(--cyan);float:right}
+#viewport4:has(#quick10:not([hidden])) :is(#tools4,#cube8,#orient8,#orient10){display:none}
+#settings5{width:min(680px,95vw);padding:18px;max-height:92dvh}
+#settings5 h2{display:flex;align-items:center;gap:10px;margin:5px 0 14px}
+#settings5 img{object-fit:cover}#settings5 h2 img{width:28px;height:28px}
+#settings5 #page10{display:grid;gap:10px;overflow-wrap:anywhere;min-width:0}
+#settings5 #page10>*{margin:0}
+#settings5 :is(select,input:not([type=checkbox])){width:100%}
+#settings5 label{display:block;color:var(--muted);font-size:13px;margin:0}#settings5 label input{margin-top:4px}
+#settings5 button,#settings5 input,#settings5 select{min-height:44px;margin:0}
+#settings5 form>button{min-width:44px}#settings5 #tab10{margin-bottom:16px}
+#settings5 .danger{color:var(--danger)}
+#settings5 .actions{display:flex;flex-wrap:wrap;gap:6px}
+#settings5 output{color:var(--cyan);display:block;margin-top:8px}
+#settings5 .row10{display:flex;gap:8px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+#settings5 .row10>span{flex:1}
+#settings5 progress{accent-color:var(--cyan);max-width:100%;height:9px}
+#settings5 .chart{display:flex;align-items:flex-end;gap:4px;height:72px;border-bottom:1px solid var(--line)}
+.chart span{flex:1;background:var(--cyan);max-width:28px;min-height:1px}
+@media(max-width:850px),(max-height:500px){
+ #left4:not([hidden]){width:min(362px,94vw);box-shadow:var(--elev);z-index:8;overflow:auto}
+ #left4 select,#left4 input:not([type=checkbox]),dialog input:not([type=checkbox]),dialog select{font-size:16px;min-height:44px}
+ #left4.searching{max-height:100%}
+ #orient8{display:none!important}
+ #cube8,#orient10{position:absolute;right:max(8px,env(safe-area-inset-right));top:6px;width:54px;height:54px;transition:opacity var(--ease),translate var(--ease);z-index:2}
+ #orient10{top:57px;display:grid;place-items:center;border:none;background:transparent;min-height:44px;height:44px;padding:0;color:var(--muted)}
+ #orient10 svg{width:18px;transition:transform var(--ease)}
+ #viewport4.collapse #cube8{pointer-events:none;opacity:0;translate:0 -35px;visibility:hidden}
+ #viewport4.collapse #orient10{translate:0 -50px}
+ #viewport4.collapse #orient10 svg{transform:rotate(180deg)}
+ #tools4{flex-wrap:nowrap;overflow:auto;justify-content:flex-start;max-width:calc(100% - 10px);bottom:var(--safe)}
+ #tools4 button{flex-shrink:0}
+ #right4{min-height:min(155px,50%);overflow:auto;z-index:5}
+ #info4{clear:none}
+ #right4 .handle8{margin:auto!important;display:block;width:74px;min-height:36px;background:none;border:0;font-size:0}
+ #right4 .handle8::before{content:"";display:block;width:44px;height:4px;background:var(--muted);border-radius:3px;margin:auto}
+ #desk4:has(#right4:not([hidden])) #tools4{bottom:max(33%,157px)}
+ #quick10{width:88%}#quick10>div{grid-template-columns:1fr}
+ #settings5{padding:14px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #right4 .handle8{display:none}
+ #desk4:has(#right4:not([hidden])) :is(#cube8,#orient10){right:min(340px,57%)}
+ #landing8 .mark{width:47px;height:47px}#landing8 h1{font-size:25px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #info4 h2,#page10,dialog[open],#question9:not([hidden]),#msg4:not(:empty),#bodyLayers5:not([hidden]),#quick10,.chart span,output:not(:empty){animation:arrive .16s ease-out}
+}
+@keyframes panel10{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:no-preference){#left4:not([hidden]),#right4:not([hidden]){animation:panel10 .16s ease-out}}
+#quick10 h2{font-family:inherit}#settings5 input[type=checkbox]{width:18px;min-height:18px}#settings5 label input[type=checkbox]{vertical-align:middle}
+#bar5{align-items:center}#status10{font-size:12px;color:var(--muted);max-width:155px;text-align:right;line-height:1.1}
+@media(max-width:540px){#status10{font-size:10px;max-width:75px}#atlas4:has(#status10:not([hidden])) .vbar strong{font-size:0}}
+#tree10 details{padding-left:10px;border-left:1px solid var(--line)}
+#tree10 summary{padding:10px 0;color:var(--ink);font-weight:500}
+#tree10 button{width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);font-size:13px}
+#tree10>summary,#results4 .group10{font-weight:600;color:var(--cyan)}
+#results4 .group10{margin:12px 0 5px}
+#atlas4 #results4 button{border-radius:0}
+@media(max-width:850px){#tree10 summary{min-height:44px}#tools4{scrollbar-width:none}#desk4:has(#left4:not([hidden])) #quick10{visibility:hidden}}

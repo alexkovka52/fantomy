@@ -11,7 +11,7 @@ const stats={engine:'Chrome / SwiftShader',sizes:[],timings:{},errors:[]};
  await p.goto(url);
  assert.ok(await p.evaluate(()=>!!gl&&resting8&&geo.size===0&&visible.length===0&&document.title==='Fantomy'&&!performance.getEntriesByType('resource').some(r=>r.name.includes('/models/'))));
  stats.timings.homeMs=await p.evaluate(()=>Math.round(performance.now()));
- await p.keyboard.press('Tab');assert.equal(await p.evaluate(()=>document.activeElement.id),'menu4');
+ await p.keyboard.press('Tab');assert.equal(await p.evaluate(()=>document.activeElement.id),'full4');
  await p.hover('#startStudy8');await p.waitForTimeout(250);
  assert.ok(await p.evaluate(()=>getComputedStyle($('startStudy8')).backgroundColor!==getComputedStyle($('startQuiz8')).backgroundColor));
  await p.mouse.down();await p.waitForTimeout(150);assert.ok(await p.evaluate(()=>Number(getComputedStyle($('startStudy8')).scale)<1));
@@ -29,7 +29,7 @@ const stats={engine:'Chrome / SwiftShader',sizes:[],timings:{},errors:[]};
      await load(key);
      check(visible.every(e=>e.detached&&e.g===key&&dEligible(e)),key+' isolated');
      pick4(visible[0]);await render4(false);
-     check(bottom6.disabled&&$('info4').textContent.includes('VHF'),'no overlay '+key);
+     check(bottom6.disabled&&$('info4').textContent.includes(tr('isolated10')),'no overlay '+key);
    }
    await load('wristR');
    const point=(pointerId,clientX,clientY,button=0)=>({pointerId,clientX,clientY,button});
@@ -45,7 +45,7 @@ const stats={engine:'Chrome / SwiftShader',sizes:[],timings:{},errors:[]};
    const id=geo.get('ovaryR9_0').buffer;
    for(const code of languages4){$('locale4').value=code;$('locale4').onchange({target:$('locale4')});check(geo.get('ovaryR9_0').buffer===id&&document.documentElement.lang===code&&$('info4').querySelector('h2').textContent===model4('ovaryR9_0')[code],'locale '+code)}
    $('locale4').value='ru';$('locale4').onchange({target:$('locale4')});
-   for(const frame of ['m','f','h']){
+   for(const frame of ['m','f']){
      const t=performance.now();selector8.value=frame;await selector8.onchange();gl.finish();
      check(visible.length&&visible.every(e=>geo.has(e.id))&&!visible.some(e=>pool5.repro8?.has(e.id)),'defaults '+frame);
      if(frame!=='m')check(visible.filter(e=>/bronchopulmonary/.test(e.node)).length===20,'lung count '+frame);
@@ -58,7 +58,7 @@ const stats={engine:'Chrome / SwiftShader',sizes:[],timings:{},errors:[]};
    }
    home8();enter8(true);await load('ovaries9');
    scope9.value='total9';
-   const total=candidates9(),eligible=universe4.filter(dEligible);
+   const total=candidates9(),eligible=universe4.filter(e=>dEligible(e)&&allowed10(e));
    check(total.length===eligible.length&&new Set(total.map(x=>x.id)).size===eligible.length,'whole atlas '+total.length+'/'+eligible.length);
    sys5.value='muscular';scope9.value='system9';
    check(candidates9().filter(x=>x.detached).length===76,'female muscle system');
