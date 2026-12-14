@@ -11,24 +11,33 @@ function outside10(g,w,h,s){
  return pickBox10?Math.abs(x-pickBox10.x)>r+pickBox10.r||Math.abs(y-pickBox10.y)>r+pickBox10.r:
    x+r<0||x-r>w||y+r<0||y-r>h;
 }
-function drawMarkers10(picking){
+// A rotation changes the uniforms, not the marker coordinates. Rebuild only
+// after visibility, context selection or resource residency changed.
+let markerState10;
+function drawMarkers10(){
  if(!state4.showDots||!visible.length)return;
- const data=new Float32Array(visible.length*6);
- let count=0;
- for(const [i,e] of visible.entries()){
-   const g=geo.get(e.id);
-   if(!g||(state4.mode==='body'&&e.id!==state4.id))continue;
-   const j=count++*6;
-   data.set(g.labelAnchors[0],j);
-   data[j+3]=((i+1)&255)/255;data[j+4]=((i+1)>>8)/255;
+ const selected=state4.mode==='body'?state4.id:null;
+ markerBuffer10??=gl.createBuffer();
+ gl.bindBuffer(gl.ARRAY_BUFFER,markerBuffer10);
+ if(markerState10?.objects!==visible||markerState10.selected!==selected||markerState10.loaded!==geo.size){
+   const data=new Float32Array(visible.length*6);
+   let count=0;
+   for(const [i,e] of visible.entries()){
+     const g=geo.get(e.id);
+     if(!g||(selected&&e.id!==selected))continue;
+     const j=count++*6;
+     data.set(g.labelAnchors[0],j);
+     data[j+3]=((i+1)&255)/255;data[j+4]=((i+1)>>8)/255;
+   }
+   gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);
+   markerState10={objects:visible,selected,loaded:geo.size,count};
  }
- if(!count)return;
+ if(!markerState10.count)return;
  gl.uniform1i(uni.marker,1);
- markerBuffer10??=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,markerBuffer10);
- gl.bufferData(gl.ARRAY_BUFFER,data,gl.DYNAMIC_DRAW);
  gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);
  gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);
- gl.drawArrays(gl.POINTS,0,count);gl.uniform1i(uni.marker,0);
+ gl.drawArrays(gl.POINTS,0,markerState10.count);
+ gl.uniform1i(uni.marker,0);
 }
 function pickRegion10(x,y){
  if(!gl||!visible.length||contextLost10)return;
@@ -61,7 +70,7 @@ function budget10(){
  return constrained10||adaptive4<.9?2:4;
 }
 canvas.addEventListener('webglcontextlost',ev=>{
- ev.preventDefault();contextLost10=true;state4.run++;markerBuffer10=null;geo.clear();
+ ev.preventDefault();contextLost10=true;state4.run++;markerState10=null;markerBuffer10=null;geo.clear();
  cancelUnused10([]);storeQuiz8();setMsg4(tr('nogl'));
 });
 canvas.addEventListener('webglcontextrestored',async()=>{
@@ -73,5 +82,5 @@ document.addEventListener('visibilitychange',()=>{
  else if(!resting8)draw();
 });
 function releaseMarkers10(){
- if(markerBuffer10)gl.deleteBuffer(markerBuffer10);markerBuffer10=null;
+ if(markerBuffer10)gl.deleteBuffer(markerBuffer10);markerState10=null;markerBuffer10=null;
 }

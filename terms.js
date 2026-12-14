@@ -1,5 +1,17 @@
 "use strict";
 // The GLB node remains the identity. A label never supplies a landmark or a transform.
+// TA2 1684 and 1686. Use only the single vertebra named by HRA.
+ // Do not infer adjacent vertebrae or silently map a transitional L6 to L5.
+function labelDisc10(e){
+ const match=/^(nucleus pulposus of )?intervertebral disk of (axis|([a-z]+) (cervical|thoracic|lumbar) vertebra)$/.exec(e.en);
+ if(!match)return;
+ const n='first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth'.split(' ').indexOf(match[3])+1;
+ const level=match[2]==='axis'?'C2':n?match[4][0].toUpperCase()+n:'';
+ if(!level||level==='L6'||!e.ontology||e.ontology==='-')return;
+ const words=match[1]?['Студенистое ядро','Nucleul pulpos','Nucleus pulposus']:['Межпозвоночный диск','Discul intervertebral','Discus intervertebralis'];
+ [e.ru,e.ro,e.la]=words.map(w=>w+' · '+level);
+ e.termSource='HRA + TA2 '+(match[1]?1686:1684);e.review9='editorial';
+}
 function vocabulary9(){
   const terms = new Map();
   function set(e, text, source='Fantomy · HRA / TA2'){

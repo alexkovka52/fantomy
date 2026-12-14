@@ -40,6 +40,8 @@ function primary10(e){
 }
 function side10(e){
  const s=e.original||e.en||'';
+ if(['kidney','kidneyML9','ureterFL9','ureterML10','eye','eyeML10','kneeFL9','kneeML9'].includes(e.g))return 'left8';
+ if(['kidneyR9','kidneyMR9','ureterFR9','ureterMR10','eyeR9','eyeMR10','knee','kneeFR9'].includes(e.g))return 'right8';
  return /^right\b|\(right\)/i.test(s)||e.side==='r'?'right8':/^left\b|\(left\)/i.test(s)||e.side==='l'?'left8':'';
 }
 function type10(e){
@@ -83,6 +85,10 @@ function index10(key,labels,fields={}){
 for(const e of universe4){
  const key=(e.detached&&muscleTerms10.get(muscleKey10(e)))||concept10(e);
  const r=index10(key,[e.ru,e.ro,e.en,e.original,e.la,...(/^FMA2447[45]$/.test(key)?['Femoral bone','Os femoris','Femur','Бедренная кость']:[])]);
+ if(!r.terms.size&&e.g){
+   r.parentOnly=true;
+   for(const name of groupNames10(e.g))r.terms.add(fold10(name));
+ }
  r.models.push(e);byMesh10.set(e.id,r);
 }
 function groupNames10(k){
@@ -139,7 +145,7 @@ function resolve10(r){
  const e=r.group&&linked?.length&&detailGroups[linked.at(-1)].ids.length>1?null:r.models.find(allowed10)||(!linked?r.models[0]:null);
  const k=r.group?(linked||r.scenes.f||r.scenes.m).at(-1):e?primary10(e):null;
  const body=e?forBody10(e):k?nativeBody10(k):null;
- const sys=systems10.get(k),region=regions10.get(k)||(e&&groups10.get(e.id)?.map(g=>regions10.get(g)).find(Boolean));
+ const sys=systems10.get(k),region=(e&&/^FMA2447[45]$/.test(r.key)?'lower':regions10.get(k))||(e&&groups10.get(e.id)?.map(g=>regions10.get(g)).find(Boolean));
  const name=r.reference?(lang4==='en'?r.en:r.la):e?name4(e):sceneTitle4(k);
  const type=e?type10(e):({skeletal:'bone',muscular:'muscle',joints6:'joints6',cardio6:'vessel',neuro6:'nerve'})[sys]||(r.reference?'parts10':'organ');
  return {r,e,k,body,sys,region,name,type,la:e?.la||r.la||(k&&groupNames10(k)[3])};
@@ -153,7 +159,7 @@ function find10(query,type='all10',fav=false){
    const row=resolve10(r);
    if(!q&&!fav&&row.body!==window.body10)continue;
    if(type!=='all10'&&type!==row.type&&!(type==='parts10'&&row.e?.g))continue;
-   rows.push({...row,rank:score+(r.reference?.5:0)+(row.body&&row.body!==window.body10?.2:0)});
+   rows.push({...row,rank:score+(r.parentOnly?4:0)+(r.reference?.5:0)+(row.body&&row.body!==window.body10?.2:0)});
  }
  return rows.sort((a,b)=>a.rank-b.rank||a.type.localeCompare(b.type)||a.name.localeCompare(b.name));
 }
@@ -195,7 +201,7 @@ function result10(row){
  const {e,k,name,la,sys,region,body,r}=row;
  const b=button4(name,()=>open10(row));
  b.disabled=!!r.reference;
- const meta=[read4('latin10','yes')==='yes'&&la&&la!==name&&la,sys&&tr(sys),region&&tr(region),e&&side10(e)&&tr(side10(e)),body&&body!==window.body10&&tr(body==='m'?'male8':'female8'),r.reference&&tr('noMesh10')];
+ const meta=[r.parentOnly&&sceneTitle4(k),read4('latin10','yes')==='yes'&&la&&la!==name&&la,sys&&tr(sys),region&&tr(region),e&&side10(e)&&tr(side10(e)),body&&body!==window.body10&&tr(body==='m'?'male8':'female8'),r.reference&&tr('noMesh10')];
  b.append(el10('small',[...new Set(meta.filter(Boolean))].join(' · ')));
  if(e&&state4.id===e.id)b.setAttribute('aria-current','true');
  return b;

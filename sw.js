@@ -1,7 +1,7 @@
 'use strict';
 // Publish shell files atomically. A new worker waits for existing study tabs
 // to close. Never intercept credentials, remote scientific sources or API data.
-const version='fantomy-shell-10.1';
+const version='fantomy-shell-10.2';
 const models='fantomy-local-models';
 const files=['./','index.html','fantomy.css','interface.css','fantomy.svg','manifest.webmanifest',
  'icon-192.png','icon-180.png','icon-512.png','icon-maskable.png','privacy.html',

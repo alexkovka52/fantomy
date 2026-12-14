@@ -140,7 +140,7 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
    rows.push([sys,ref.length||'—',ids.length,checked.size?ids.filter(i=>checked.has(i.id)).length:'—',...['bp','m','f','vhf'].map(s=>ids.filter(e=>e.sex===s).length),ids.filter(e=>e.ru&&e.ro&&e.en&&e.la).length,ids.filter(e=>e.exam).length,0,ref.length?ref.filter(t=>!matched.has(+t[0])).length:'—']);
  }
  const overview={models:seen.size,scenes:Object.keys(data.groups).length,rendered:checked.size,reference:terms.length,localizationQueue:queue.length-1,exam:data.items.filter(e=>e.exam).length,pairs:pairs.length-1,paired:pairs.filter(x=>x.at(-1)==='both').length,body:Object.fromEntries(Object.entries(data.pools).map(([k,v])=>[k,new Set(Object.values(v).flat()).size])),problems};
- if(overview.exam<1496||queue.slice(1).filter(row=>!String(row[3]).endsWith('10')).length>2011||overview.paired<964)problems.push('exam, language or pairing regression');
+ if(overview.exam<1585||overview.localizationQueue>2039||queue.slice(1).filter(row=>!String(row[3]).endsWith('10')).length>2011||overview.paired<964)problems.push('exam, language or pairing regression');
  const vhf=data.items.filter(e=>e.sex==='vhf');
  if(vhf.length!==76||vhf.some(e=>layers.has(e.id)||!e.exam))problems.push('VHF incomplete or mixed with overview');
  if(overview.body.bp<1705||overview.body.m<286||overview.body.f<772)problems.push('missing overview meshes');

@@ -1,6 +1,7 @@
 "use strict";
 // Questions target labelled meshes, never a computed pointer or an inferred TA match.
 Object.assign(i18n4,{
+  replaceDraft10:'Заменить незавершённый экзамен новым?|Înlocuiești examenul neterminat cu unul nou?|Replace your unfinished exam with a new one?|Examen imperfectum mutare?',
   locate9:'Найти на модели|Identifică pe model|Find on model|Inveni in exemplari',
   choice9:'Выбрать ответ|Alege răspunsul|Multiple choice|Elige responsum',
   typed9:'Ввести название|Scrie denumirea|Type the name|Scribe nomen',
@@ -142,8 +143,10 @@ async function step9(resume=false){
 }
 function begin9(items,kind=format9.value,scope=scope9.value){
  if(!items.length){setMsg4(tr('noQuestion9'));return}
+ if(json8('atlas8-quiz')&&!confirm(tr('replaceDraft10')))return;
  if(resting8)enter8(true);
- state4.id=null;state4.mode='scene';state4.quiz={uid:crypto.randomUUID(),started:new Date().toISOString(),elapsed:0,lang:lang4,system:systems10.get(state4.key)||sys5.value,region:regions10.get(state4.key)||region7.value,body:window.body10,order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[]};
+ stopStudy10();
+ state4.id=null;state4.mode='scene';state4.quiz={uid:crypto.randomUUID(),started:new Date().toISOString(),elapsed:0,lang:lang4,system:scope==='total9'?null:systems10.get(state4.key)||sys5.value,region:regions10.get(state4.key)||(regional7?region7.value:null),body:window.body10,order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[]};
  examMenu5=true;$('left4').hidden=true;sheet8.hidden=true;
  resetClip6();return step9();
 }
@@ -182,10 +185,13 @@ showStats5=function(){
 };
 resQuiz8.onclick=async()=>{
  const q=json8('atlas8-quiz');if(!q)return;
+ if(q.test.uid&&history5.some(h=>h.uid===q.test.uid)){save4('atlas8-quiz','null');refresh5();return}
+ if(q.test.lang&&languages4.includes(q.test.lang)){lang4=q.test.lang;locale4()}
  const order=q.ids.map(model4);if(!order[q.test.n]||!order.every(dEligible)){alert(tr('noQuestion9'));return}
  window.body10=q.scene.body||q.test.body||forBody10(order[q.test.n]);
  enter8(true);state4.key=detailGroups[q.scene.key]?q.scene.key:'archive';
  state4.quiz={kind:'locate9',attempts:[],scope:'scope9',...q.test,order};
+ regional7=!!q.scene.regional;region7.value=q.scene.region||'head7';sys5.value=q.scene.sys||sys5.value;
  layers5.clear();for(const key of q.scene.layers||[])layers5.add(key);
  state4.layers=new Set(q.scene.contextLayers||[]);state4.showDots=q.scene.dots!==false;
  $('left4').hidden=true;await step9(!!q.test.options);
