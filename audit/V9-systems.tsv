@@ -1,0 +1,19 @@
+system	TA2 terms	distinct scene meshes	WebGL submitted	BP male	HRA male	HRA female	VHF female separate	4 labels	exam meshes	clinical points	unmatched TA2 labels
+general	351	0	0	0	0	0	0	0	0	0	350
+skeletal	1161	245	245	206	23	16	0	244	244	0	1113
+joints6	459	80	80	0	40	40	0	52	52	0	449
+muscular	798	451	451	375	0	0	76	451	451	0	746
+digestive6	357	111	111	61	0	40	0	93	93	0	319
+resp6	179	349	349	171	90	88	0	230	227	0	169
+thorax	41	0	0	0	0	0	0	0	0	0	41
+urinary6	110	138	138	5	46	87	0	138	138	0	102
+reprod6	227	50	50	12	0	38	0	50	49	0	217
+abdominopelvic	151	0	0	0	0	0	0	0	0	0	148
+endo6	39	4	4	4	0	0	0	4	4	0	38
+cardio6	1256	1241	1241	1001	118	122	0	80	80	0	1064
+lymph6	210	14	14	0	0	7	0	11	11	0	204
+neuro6	1365	348	348	36	0	312	0	52	51	0	1295
+sense6	298	46	46	0	0	46	0	46	46	0	276
+skin6	74	18	18	0	1	17	0	18	18	0	72
+tendon6	—	11	11	11	0	0	0	6	6	0	—
+multi	—	22	22	22	0	0	0	19	19	0	—

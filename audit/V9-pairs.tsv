@@ -1,0 +1,1159 @@
+source	name	left	right	status
+bp	lower first secondary molar tooth	1	1	both
+bp	lower first secondary premolar tooth	1	1	both
+bp	lower second secondary molar tooth	1	1	both
+bp	lower second secondary premolar tooth	1	1	both
+bp	lower central secondary incisor tooth	1	1	both
+bp	lower lateral secondary incisor tooth	1	1	both
+bp	lower secondary canine tooth	1	1	both
+bp	upper first secondary molar tooth	1	1	both
+bp	upper first secondary premolar tooth	1	1	both
+bp	upper second secondary molar tooth	1	1	both
+bp	upper second secondary premolar tooth	1	1	both
+bp	upper central secondary incisor tooth	1	1	both
+bp	upper lateral secondary incisor tooth	1	1	both
+bp	upper secondary canine tooth	1	1	both
+bp	anterior chamber of  eyeball	1	1	both
+bp	anterior ethmoidal nerve	1	1	both
+bp	check ligament of  lateral rectus	1	1	both
+bp	choroid	2	2	both
+bp	corona ciliaris	1	1	both
+bp	ciliary ganglion	1	1	both
+bp	cornea	1	1	both
+bp	frontal nerve	1	1	both
+bp	common tendinous ring	1	1	both
+bp	check ligament of  medial rectus	1	1	both
+bp	inferior branch of  oculomotor nerve	1	1	both
+bp	inferior oblique	1	1	both
+bp	inferior rectus	1	1	both
+bp	infratrochlear nerve	1	1	both
+bp	iris	1	1	both
+bp	lacrimal canaliculus	1	1	both
+bp	lacrimal gland	1	1	both
+bp	lacrimal nerve	1	1	both
+bp	lacrimal lake	1	1	both
+bp	nasolacrimal duct	1	1	both
+bp	lateral rectus	1	1	both
+bp	lens	1	1	both
+bp	levator palpebrae superioris	1	1	both
+bp	medial rectus	1	1	both
+bp	lacrimal sac	1	1	both
+bp	nasociliary nerve	1	1	both
+bp	communicating branch of  nasociliary nerve with  ciliary ganglion	1	1	both
+bp	ophthalmic nerve	1	1	both
+bp	optic nerve	2	2	both
+bp	posterior ethmoidal nerve	1	1	both
+bp	optic part of  retina	1	1	both
+bp	sclera	1	1	both
+bp	long ciliary nerve	1	1	both
+bp	suspensory ligament of  lens	1	1	both
+bp	superior branch of  oculomotor nerve	1	1	both
+bp	superior oblique	1	1	both
+bp	superior rectus	1	1	both
+bp	tarsal plate of  upper eyelid	1	1	both
+bp	supra-orbital nerve	1	1	both
+bp	supratrochlear nerve	1	1	both
+bp	tarsal plate of  lower eyelid	1	1	both
+bp	trochlea of  superior oblique	1	1	both
+bp	trochlear nerve	1	1	both
+bp	vitreous body	1	1	both
+bp	tendon of  levator palpebrae superioris	0	1	review: no matching side in source names, may be asymmetric
+bp	first lumbrical of  foot	1	1	both
+bp	first plantar interosseous of  foot	1	1	both
+bp	second lumbrical of  foot	1	1	both
+bp	second plantar interosseous of  foot	1	1	both
+bp	third lumbrical of  foot	1	1	both
+bp	third plantar interosseous of  foot	1	1	both
+bp	fourth lumbrical of  foot	1	1	both
+bp	abductor digiti minimi of  foot	1	1	both
+bp	flexor digiti minimi brevis of  foot	1	1	both
+bp	interosseous membrane of  leg	1	1	both
+bp	lateral head of  flexor hallucis brevis	1	1	both
+bp	lateral head of  gastrocnemius	1	0	review: no matching side in source names, may be asymmetric
+bp	long head of  biceps femoris	1	1	both
+bp	medial head of  flexor hallucis brevis	1	1	both
+bp	medial head of  gastrocnemius	1	0	review: no matching side in source names, may be asymmetric
+bp	oblique head of  adductor hallucis	1	1	both
+bp	opponens digiti minimi of  foot	1	1	both
+bp	abductor hallucis	1	1	both
+bp	adductor brevis	1	1	both
+bp	adductor longus	1	1	both
+bp	adductor magnus	1	1	both
+bp	adductor minimus	1	1	both
+bp	calcaneal tendon	1	0	review: no matching side in source names, may be asymmetric
+bp	extensor digitorum longus	1	1	both
+bp	extensor hallucis brevis	1	1	both
+bp	extensor hallucis longus	1	1	both
+bp	fibularis brevis	1	1	both
+bp	fibularis longus	1	1	both
+bp	fibularis tertius	1	1	both
+bp	flexor accessorius	1	1	both
+bp	flexor digitorum brevis	1	1	both
+bp	flexor digitorum longus	1	0	review: no matching side in source names, may be asymmetric
+bp	flexor hallucis longus	1	0	review: no matching side in source names, may be asymmetric
+bp	gemellus inferior	1	1	both
+bp	gemellus superior	1	1	both
+bp	gluteus maximus	1	0	review: no matching side in source names, may be asymmetric
+bp	gluteus medius	1	0	review: no matching side in source names, may be asymmetric
+bp	gluteus minimus	1	0	review: no matching side in source names, may be asymmetric
+bp	gracilis	1	1	both
+bp	iliacus	1	1	both
+bp	iliotibial tract	1	1	both
+bp	long plantar ligament	1	0	review: no matching side in source names, may be asymmetric
+bp	obturator externus	1	1	both
+bp	obturator internus	1	1	both
+bp	pectineus	1	1	both
+bp	piriformis	1	1	both
+bp	plantaris	1	1	both
+bp	popliteus	1	0	review: no matching side in source names, may be asymmetric
+bp	psoas major	1	1	both
+bp	quadratus femoris	1	1	both
+bp	rectus femoris	1	1	both
+bp	sartorius	1	1	both
+bp	semimembranosus	1	1	both
+bp	semitendinosus	1	1	both
+bp	soleus	1	0	review: no matching side in source names, may be asymmetric
+bp	tensor fasciae latae	1	1	both
+bp	tibialis anterior	1	1	both
+bp	tibialis posterior	1	0	review: no matching side in source names, may be asymmetric
+bp	vastus intermedius	1	1	both
+bp	vastus lateralis	1	1	both
+bp	vastus medialis	1	1	both
+bp	short head of  biceps femoris	1	1	both
+bp	transverse head of  adductor hallucis	1	1	both
+bp	abdominal part of  pectoralis major	1	1	both
+bp	clavicular part of  pectoralis major	1	1	both
+bp	coccygeus	2	1	both
+bp	external oblique	1	1	both
+bp	iliococcygeus	2	1	both
+bp	pectoralis minor	1	1	both
+bp	pubococcygeus	2	1	both
+bp	puborectalis	2	1	both
+bp	serratus anterior	1	1	both
+bp	subclavius	1	1	both
+bp	transversus thoracis	1	1	both
+bp	set of  levatores costarum breves	1	1	both
+bp	set of  levatores costarum longi	1	1	both
+bp	sternocostal part of  pectoralis major	1	1	both
+bp	abductor digiti minimi of  hand	1	1	both
+bp	flexor pollicis brevis	1	1	both
+bp	flexor digiti minimi brevis of  hand	1	1	both
+bp	flexor retinaculum of  wrist	1	1	both
+bp	extensor carpi ulnaris	2	2	both
+bp	humeral head of  flexor carpi ulnaris	1	0	review: no matching side in source names, may be asymmetric
+bp	humeral head of  pronator teres	1	0	review: no matching side in source names, may be asymmetric
+bp	flexor digitorum superficialis	2	0	review: no matching side in source names, may be asymmetric
+bp	interosseous membrane of  forearm	1	1	both
+bp	long head of  biceps brachii	1	0	review: no matching side in source names, may be asymmetric
+bp	oblique head of  adductor pollicis	1	1	both
+bp	opponens digiti minimi of  hand	1	1	both
+bp	abductor pollicis brevis	1	1	both
+bp	abductor pollicis longus	1	1	both
+bp	anconeus	1	1	both
+bp	brachialis	1	1	both
+bp	brachioradialis	1	1	both
+bp	coracobrachialis	1	1	both
+bp	extensor carpi radialis brevis	1	1	both
+bp	extensor carpi radialis longus	1	1	both
+bp	extensor digiti minimi	1	1	both
+bp	extensor digitorum	1	1	both
+bp	extensor indicis	1	1	both
+bp	extensor pollicis brevis	1	1	both
+bp	extensor pollicis longus	1	1	both
+bp	flexor carpi radialis	1	0	review: no matching side in source names, may be asymmetric
+bp	flexor digitorum profundus	1	0	review: no matching side in source names, may be asymmetric
+bp	flexor pollicis longus	1	0	review: no matching side in source names, may be asymmetric
+bp	opponens pollicis	1	1	both
+bp	palmaris longus	1	0	review: no matching side in source names, may be asymmetric
+bp	pronator quadratus	1	0	review: no matching side in source names, may be asymmetric
+bp	supinator	1	1	both
+bp	teres major	1	1	both
+bp	set of dorsal interossei of  hand	1	1	both
+bp	set of lumbricals of  hand	1	1	both
+bp	set of palmar interossei of  hand	1	1	both
+bp	short head of  biceps brachii	1	0	review: no matching side in source names, may be asymmetric
+bp	superficial head of  flexor pollicis brevis	1	1	both
+bp	transverse head of  adductor pollicis	1	1	both
+bp	ulnar head of  pronator teres	1	0	review: no matching side in source names, may be asymmetric
+bp	ulnar head of  flexor carpi ulnaris	1	0	review: no matching side in source names, may be asymmetric
+bp	digastric	3	2	both
+bp	inferior oblique part of  longus colli	1	0	review: no matching side in source names, may be asymmetric
+bp	platysma	1	1	both
+bp	geniohyoid	1	1	both
+bp	longus capitis	1	1	both
+bp	mylohyoid	1	1	both
+bp	obliquus capitis inferior	1	1	both
+bp	obliquus capitis superior	1	1	both
+bp	omohyoid	1	1	both
+bp	rectus capitis anterior	1	1	both
+bp	rectus capitis posterior major	1	1	both
+bp	rectus capitis posterior minor	1	1	both
+bp	rectus capitis lateralis	1	1	both
+bp	scalenus anterior	1	1	both
+bp	scalenus medius	1	1	both
+bp	scalenus posterior	1	1	both
+bp	sternocleidomastoid	1	1	both
+bp	sternohyoid	1	1	both
+bp	sternothyroid	1	1	both
+bp	stylohyoid	1	1	both
+bp	thyrohyoid	1	1	both
+bp	intermediate tendon	0	1	review: no matching side in source names, may be asymmetric
+bp	superior oblique part of  longus colli	1	0	review: no matching side in source names, may be asymmetric
+bp	vertical intermediate part of  longus colli	1	0	review: no matching side in source names, may be asymmetric
+bp	anterior cerebral artery	1	1	both
+bp	anterior spinal artery	1	1	both
+bp	anterior choroidal artery	1	1	both
+bp	anterior temporal artery	1	1	both
+bp	insular part of  middle cerebral artery	2	2	both
+bp	anterior temporal branch of  lateral occipital artery	1	1	both
+bp	anterolateral central branch of  middle cerebral artery	2	2	both
+bp	artery of  postcentral sulcus	1	1	both
+bp	anterior parietal artery	1	1	both
+bp	artery of  precentral sulcus	3	3	both
+bp	precuneal branch of  pericallosal artery	1	1	both
+bp	branch of  middle cerebral artery to  angular gyrus	1	1	both
+bp	branch of  anterior choroidal artery to posterior limb of  internal capsule	1	1	both
+bp	thalamogeniculate artery	1	1	both
+bp	callosomarginal artery	1	1	both
+bp	splenial artery	2	2	both
+bp	hypothalamic branch of  posterior communicating artery	1	1	both
+bp	middle temporal branch of  lateral occipital artery	1	1	both
+bp	intermediomedial branch of  callosomarginal artery	1	1	both
+bp	internal carotid artery	1	1	both
+bp	lateral branch of  superior cerebellar artery	1	1	both
+bp	lateral branch of  pontine artery	1	1	both
+bp	lateral frontobasal artery	2	2	both
+bp	lateral occipital artery	1	1	both
+bp	medial branch of  superior cerebellar artery	1	1	both
+bp	medial branch of  pontine artery	1	1	both
+bp	medial frontobasal artery	1	1	both
+bp	medial occipital artery	1	1	both
+bp	sphenoid part of  middle cerebral artery	1	1	both
+bp	middle temporal branch of  middle cerebral artery	1	1	both
+bp	ophthalmic artery	1	1	both
+bp	paracentral branch of  callosomarginal artery	3	3	both
+bp	pericallosal artery	1	1	both
+bp	posterior inferior cerebellar artery	13	13	both
+bp	polar temporal artery	1	1	both
+bp	posterior communicating artery	1	1	both
+bp	postcommunicating part of  posterior cerebral artery	1	1	both
+bp	posterior parietal artery	1	1	both
+bp	posterior temporal branch of  middle cerebral artery	1	1	both
+bp	trunk of inferior terminal branch of  middle cerebral artery	1	1	both
+bp	thalamoperforating artery	1	1	both
+bp	posteromedial central branch of  posterior cerebral artery	1	1	both
+bp	posteromedial branch of  callosomarginal artery	1	1	both
+bp	precommunicating part of  posterior cerebral artery	1	1	both
+bp	prefrontal artery	1	1	both
+bp	vertebral artery	1	1	both
+bp	superior cerebellar artery	1	1	both
+bp	posterior medial choroidal artery	1	1	both
+bp	superior vermian branch of medial branch of  superior cerebellar artery	1	1	both
+bp	temporo-occipital branch of  middle cerebral artery	1	1	both
+bp	angular gyrus	1	1	both
+bp	brachium of  superior colliculus	1	1	both
+bp	cingulate gyrus	1	1	both
+bp	inferior frontal gyrus	1	1	both
+bp	inferior temporal gyrus	1	1	both
+bp	insula	1	1	both
+bp	internal capsule	1	1	both
+bp	amygdala	1	1	both
+bp	caudate nucleus	1	1	both
+bp	fornix of forebrain	1	1	both
+bp	globus pallidus	1	1	both
+bp	white matter of  cerebral hemisphere	1	1	both
+bp	hippocampus	1	1	both
+bp	brachium of  inferior colliculus	1	1	both
+bp	inferior colliculus	1	1	both
+bp	lateral geniculate body	1	1	both
+bp	optic tract	1	1	both
+bp	putamen	1	1	both
+bp	stria medullaris of thalamus	1	1	both
+bp	stria terminalis	1	0	review: no matching side in source names, may be asymmetric
+bp	superior colliculus	1	1	both
+bp	thalamus	1	1	both
+bp	fusiform gyrus	1	1	both
+bp	parahippocampal gyrus	1	1	both
+bp	middle frontal gyrus	1	1	both
+bp	middle temporal gyrus	1	1	both
+bp	occipital lobe	1	1	both
+bp	postcentral gyrus	1	1	both
+bp	precentral gyrus	1	1	both
+bp	medial geniculate body	1	1	both
+bp	superior frontal gyrus	1	1	both
+bp	superior parietal lobule	1	1	both
+bp	anterior part of  superior temporal gyrus	1	1	both
+bp	posterior part of  superior temporal gyrus	1	1	both
+bp	supramarginal gyrus	1	1	both
+bp	lobe branch of  hepatic artery	1	2	both
+bp	caudate lobe tributary of  hepatic biliary tree	1	0	review: no matching side in source names, may be asymmetric
+bp	portal vein	2	2	both
+bp	caudate lobe branch of  portal vein	1	1	both
+bp	caudate lobe branch of  hepatic artery	1	2	both
+bp	superior intercostal artery	1	1	both
+bp	superior epigastric artery	1	1	both
+bp	internal thoracic artery	1	1	both
+bp	lateral thoracic artery	1	1	both
+bp	first posterior intercostal artery	1	1	both
+bp	second posterior intercostal artery	1	1	both
+bp	subcostal artery	1	1	both
+bp	musculophrenic artery	1	1	both
+bp	superior intercostal vein	1	1	both
+bp	subcostal vein	1	1	both
+bp	musculophrenic vein	1	1	both
+bp	internal thoracic vein	0	1	review: no matching side in source names, may be asymmetric
+bp	renal artery	1	1	both
+bp	anterior segmental artery	8	2	both
+bp	superior segmental branch of  renal artery	1	1	both
+bp	inferior segmental branch of  renal artery	1	1	both
+bp	posterior segmental branch of  renal artery	2	1	both
+bp	dorsalis pedis artery	1	1	both
+bp	descending branch of  lateral circumflex femoral artery	1	1	both
+bp	dorsal venous arch of  foot	2	2	both
+bp	anterior tibial artery	1	1	both
+bp	anterior tibial recurrent artery	1	1	both
+bp	arcuate artery	1	1	both
+bp	deep plantar artery	1	1	both
+bp	descending genicular artery	1	1	both
+bp	femoral artery	1	1	both
+bp	inferior lateral genicular artery	1	1	both
+bp	inferior medial genicular artery	1	1	both
+bp	lateral circumflex femoral artery	1	1	both
+bp	lateral plantar artery	1	1	both
+bp	lateral superior genicular artery	1	1	both
+bp	lateral tarsal artery	1	1	both
+bp	medial plantar artery	1	1	both
+bp	medial superior genicular artery	1	1	both
+bp	middle genicular artery	1	1	both
+bp	plantar arch	1	1	both
+bp	popliteal artery	1	1	both
+bp	posterior tibial artery	1	1	both
+bp	superficial medial plantar artery	1	1	both
+bp	anterior tibial vein	2	2	both
+bp	deep femoral vein	1	1	both
+bp	femoral vein	1	1	both
+bp	great saphenous vein	1	1	both
+bp	genicular vein	4	4	both
+bp	popliteal vein	1	1	both
+bp	posterior tibial vein	1	1	both
+bp	small saphenous vein	1	1	both
+bp	superficial epigastric vein	1	1	both
+bp	plantar venous arch of  foot	1	1	both
+bp	fibular vein	2	3	both
+bp	lateral circumflex femoral vein	1	1	both
+bp	medial circumflex femoral vein	1	1	both
+bp	inferior thyroid artery	1	1	both
+bp	acromial branch of  thoraco-acromial artery	1	1	both
+bp	anterior circumflex humeral artery	1	1	both
+bp	anterior circumflex humeral vein	1	1	both
+bp	anterior interosseous artery	1	1	both
+bp	inferior ulnar collateral artery	1	1	both
+bp	axillary artery	1	1	both
+bp	axillary vein	1	1	both
+bp	basilic vein	1	1	both
+bp	brachial artery	1	1	both
+bp	cephalic vein	1	1	both
+bp	circumflex scapular artery	1	1	both
+bp	circumflex scapular vein	1	1	both
+bp	common interosseous artery	1	1	both
+bp	costocervical trunk	1	1	both
+bp	deep brachial artery	1	1	both
+bp	deep cervical artery	1	1	both
+bp	deep palmar arch	1	1	both
+bp	dorsal venous network of  hand	1	1	both
+bp	deep palmar venous arch	1	1	both
+bp	deltoid branch of  thoraco-acromial artery	1	1	both
+bp	dorsal carpal branch of  radial artery	1	1	both
+bp	dorsal scapular artery	1	1	both
+bp	lateral thoracic vein	1	1	both
+bp	median antebrachial vein	1	1	both
+bp	median cubital vein	1	1	both
+bp	dorsal carpal branch of ulnar artery	1	1	both
+bp	palmar metacarpal artery	1	1	both
+bp	palmar metacarpal vein	3	3	both
+bp	posterior circumflex humeral artery	2	2	both
+bp	posterior ulnar recurrent artery	1	1	both
+bp	radial artery	1	1	both
+bp	radial recurrent artery	1	1	both
+bp	radial vein	1	1	both
+bp	recurrent interosseous artery	1	1	both
+bp	subscapular artery	1	1	both
+bp	subscapular vein	1	1	both
+bp	superficial palmar arterial arch	1	1	both
+bp	superficial palmar venous arch	1	1	both
+bp	suprascapular vein	1	1	both
+bp	suprascapular artery	1	1	both
+bp	trunk of  thoraco-acromial artery	1	1	both
+bp	thoracodorsal artery	1	1	both
+bp	thoracodorsal vein	1	1	both
+bp	thyrocervical trunk	1	1	both
+bp	superficial cervical artery	1	1	both
+bp	transverse cervical artery	1	1	both
+bp	ulnar artery	1	1	both
+bp	anterior ulnar recurrent artery	1	1	both
+bp	ulnar vein	1	1	both
+bp	radial collateral branch of  deep brachial artery	1	1	both
+bp	medial brachial vein	1	1	both
+bp	arteria radialis indicis	2	2	both
+bp	first common palmar digital artery	1	1	both
+bp	second common palmar digital artery	1	1	both
+bp	third common palmar digital artery	1	1	both
+bp	proper palmar digital vein of  little finger	3	3	both
+bp	proper palmar digital vein of  index finger	2	2	both
+bp	proper palmar digital vein of  middle finger	2	2	both
+bp	proper palmar digital vein of  ring finger	2	2	both
+bp	pectoral branch of  thoraco-acromial artery	1	1	both
+bp	middle collateral branch of  deep brachial artery	1	1	both
+bp	medial proper palmar digital artery of  index finger	1	1	both
+bp	lateral proper palmar digital artery of  middle finger	1	1	both
+bp	lateral proper palmar digital artery of  ring finger	1	1	both
+bp	lateral proper palmar digital artery of  little finger	1	1	both
+bp	fourth common palmar digital artery	1	1	both
+bp	arteria princeps pollicis	2	2	both
+bp	medial proper palmar digital artery of  middle finger	0	1	review: no matching side in source names, may be asymmetric
+bp	medial proper palmar digital artery of  ring finger	0	1	review: no matching side in source names, may be asymmetric
+bp	superior ulnar collateral artery	1	1	both
+bp	hepatic vein	1	1	both
+bp	anterior cusp of pulmonary valve	1	0	review: no matching side in source names, may be asymmetric
+bp	medial basal segmental bronchial tree	2	2	both
+bp	anterior segmental bronchial tree	8	7	both
+bp	apical segmental bronchial tree	6	8	both
+bp	lateral basal segmental bronchial tree	4	4	both
+bp	posterior basal segmental bronchial tree	6	6	both
+bp	posterior segmental bronchial tree	3	6	both
+bp	superior segmental bronchial tree	7	9	both
+bp	main bronchus	1	0	review: no matching side in source names, may be asymmetric
+bp	anterior basal segmental bronchial tree	3	3	both
+bp	main bronchus proper	0	1	review: no matching side in source names, may be asymmetric
+bp	major alar cartilage	1	1	both
+bp	lateral nasal cartilage	1	1	both
+bp	trunk of anterior interventricular branch of  coronary artery	1	0	review: no matching side in source names, may be asymmetric
+bp	first  anterior branch of anterior interventricular branch of  coronary artery	0	2	review: no matching side in source names, may be asymmetric
+bp	diagonal branch of anterior descending branch of  coronary artery	10	0	review: no matching side in source names, may be asymmetric
+bp	third  anterior branch of anterior interventricular branch of  coronary artery	0	2	review: no matching side in source names, may be asymmetric
+bp	conus branch of anterior interventricular branch of  coronary artery	2	0	review: no matching side in source names, may be asymmetric
+bp	second  anterior branch of anterior interventricular branch of  coronary artery	0	1	review: no matching side in source names, may be asymmetric
+bp	circumflex branch of  coronary artery	6	0	review: no matching side in source names, may be asymmetric
+bp	marginal branch of  coronary artery	0	5	review: no matching side in source names, may be asymmetric
+bp	conus artery	0	2	review: no matching side in source names, may be asymmetric
+bp	first anterior ventricular branch of  coronary artery	0	3	review: no matching side in source names, may be asymmetric
+bp	posterior interventricular branch of  coronary artery	0	9	review: no matching side in source names, may be asymmetric
+bp	posterior vein of  ventricle	10	0	review: no matching side in source names, may be asymmetric
+bp	marginal vein	3	3	both
+bp	first posterior ventricular branch of  coronary artery	0	9	review: no matching side in source names, may be asymmetric
+bp	trunk of  coronary artery	1	1	both
+bp	first septal branch of  posterior interventricular artery	0	1	review: no matching side in source names, may be asymmetric
+bp	second septal branch of  posterior interventricular artery	0	1	review: no matching side in source names, may be asymmetric
+bp	genioglossus	1	1	both
+bp	hyoglossus	1	1	both
+bp	inferior pharyngeal constrictor	1	1	both
+bp	levator veli palatini	1	1	both
+bp	middle pharyngeal constrictor	1	1	both
+bp	palatopharyngeus	1	1	both
+bp	pterygomandibular raphe	1	1	both
+bp	salpingopharyngeus	1	1	both
+bp	stylopharyngeus	1	1	both
+bp	superior pharyngeal constrictor	1	1	both
+bp	tensor veli palatini	1	1	both
+bp	stylohyoid ligament	1	1	both
+bp	sublingual gland	1	1	both
+bp	submandibular gland	1	1	both
+bp	cuneiform cartilage	1	1	both
+bp	aryepiglotticus	1	1	both
+bp	arytenoid cartilage	1	1	both
+bp	corniculate cartilage	1	1	both
+bp	conus elasticus	1	1	both
+bp	lateral crico-arytenoid	1	1	both
+bp	lateral thyrohyoid ligament	1	1	both
+bp	oblique arytenoid	1	1	both
+bp	oblique part of  cricothyroid	1	1	both
+bp	posterior crico-arytenoid	1	1	both
+bp	straight part of  cricothyroid	1	1	both
+bp	thyro-arytenoid	2	2	both
+bp	thyrohyoid membrane	1	1	both
+bp	vocal ligament	1	1	both
+bp	vocalis	1	1	both
+bp	posterior basal segmental artery	6	0	review: no matching side in source names, may be asymmetric
+bp	lateral basal segmental artery	4	0	review: no matching side in source names, may be asymmetric
+bp	anterior basal segmental artery	3	0	review: no matching side in source names, may be asymmetric
+bp	medial basal segmental artery	2	0	review: no matching side in source names, may be asymmetric
+bp	superior segmental artery	7	0	review: no matching side in source names, may be asymmetric
+bp	posterior segmental artery	3	0	review: no matching side in source names, may be asymmetric
+bp	apical segmental artery	4	0	review: no matching side in source names, may be asymmetric
+bp	pulmonary artery	1	1	both
+bp	superior pulmonary vein	2	1	both
+bp	posterior segmental vein	10	7	both
+bp	anterior segmental vein	3	2	both
+bp	apical segmental vein	7	0	review: no matching side in source names, may be asymmetric
+bp	inferior pulmonary vein	3	1	both
+bp	posterior basal segmental vein	4	9	both
+bp	lateral basal segmental vein	4	4	both
+bp	anterior basal segmental vein	4	2	both
+bp	apical part of  apical segmental artery	0	4	review: no matching side in source names, may be asymmetric
+bp	apical part of  posterior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	posterior part of  posterior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	upper lobar artery	0	1	review: no matching side in source names, may be asymmetric
+bp	posterior branch of  anterior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	anterior branch of  anterior segmental artery	0	4	review: no matching side in source names, may be asymmetric
+bp	anterior part of  apical segmental artery	0	4	review: no matching side in source names, may be asymmetric
+bp	lateral branch of  superior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	medial branch of  superior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	superior branch of  superior segmental artery	0	3	review: no matching side in source names, may be asymmetric
+bp	lateral branch of  anterior basal segmental artery	0	1	review: no matching side in source names, may be asymmetric
+bp	basal branch of  anterior basal segmental artery	0	2	review: no matching side in source names, may be asymmetric
+bp	lateral branch of  lateral basal segmental artery	0	4	review: no matching side in source names, may be asymmetric
+bp	mediobasal branch of  posterior basal segmental artery	0	2	review: no matching side in source names, may be asymmetric
+bp	accessory subsuperior branch of  posterior basal segmental artery	0	2	review: no matching side in source names, may be asymmetric
+bp	laterobasal branch of  posterior basal segmental artery	0	2	review: no matching side in source names, may be asymmetric
+bp	inferior part of  anterior segmental vein	0	1	review: no matching side in source names, may be asymmetric
+bp	superior part of  anterior segmental vein	0	1	review: no matching side in source names, may be asymmetric
+bp	trunk of  apical segmental vein	0	1	review: no matching side in source names, may be asymmetric
+bp	anterior part of  apical segmental vein	0	2	review: no matching side in source names, may be asymmetric
+bp	superior segmental vein	0	6	review: no matching side in source names, may be asymmetric
+bp	medial basal segmental vein	0	2	review: no matching side in source names, may be asymmetric
+bp	apical part of  apical segmental vein	0	3	review: no matching side in source names, may be asymmetric
+bp	anterior superior tributary of  hepatic biliary tree	0	1	review: no matching side in source names, may be asymmetric
+bp	anterior inferior tributary of  hepatic biliary tree	0	1	review: no matching side in source names, may be asymmetric
+bp	anterior superior segmental branch of  portal vein	0	1	review: no matching side in source names, may be asymmetric
+bp	anterior inferior segmental branch of  portal vein	0	1	review: no matching side in source names, may be asymmetric
+bp	lateral superior tributary of  hepatic biliary tree	2	0	review: no matching side in source names, may be asymmetric
+bp	lateral inferior tributary of  hepatic biliary tree	1	0	review: no matching side in source names, may be asymmetric
+bp	duct of caudate lobe of liver	1	0	review: no matching side in source names, may be asymmetric
+bp	trunk of  hepatic artery	1	1	both
+bp	hepatic duct	1	1	both
+bp	lateral inferior segmental tributary of  hepatic vein	3	0	review: no matching side in source names, may be asymmetric
+bp	lateral superior segmental tributary of  hepatic vein	1	0	review: no matching side in source names, may be asymmetric
+bp	medial superior segmental tributary of  hepatic vein	1	0	review: no matching side in source names, may be asymmetric
+bp	trunk of  portal vein	1	1	both
+bp	medial inferior tributary of  hepatic biliary tree	1	0	review: no matching side in source names, may be asymmetric
+bp	medial superior tributary of  hepatic biliary tree	2	0	review: no matching side in source names, may be asymmetric
+bp	posterior inferior tributary of  hepatic biliary tree	0	1	review: no matching side in source names, may be asymmetric
+bp	posterior superior tributary of  hepatic biliary tree	0	2	review: no matching side in source names, may be asymmetric
+bp	posterior inferior segmental branch of  portal vein	0	1	review: no matching side in source names, may be asymmetric
+bp	posterior superior segmental branch of  portal vein	0	2	review: no matching side in source names, may be asymmetric
+bp	posterior inferior segmental tributary of  hepatic vein	0	2	review: no matching side in source names, may be asymmetric
+bp	posterior superior segmental tributary of  hepatic vein	0	1	review: no matching side in source names, may be asymmetric
+bp	anterior superior segmental tributary of  hepatic vein	0	1	review: no matching side in source names, may be asymmetric
+bp	lateral inferior segmental branch of  portal vein	1	0	review: no matching side in source names, may be asymmetric
+bp	lateral superior segmental branch of  portal vein	1	0	review: no matching side in source names, may be asymmetric
+bp	medial superior segmental branch of  portal vein	1	0	review: no matching side in source names, may be asymmetric
+bp	medial inferior segmental branch of  portal vein	1	0	review: no matching side in source names, may be asymmetric
+bp	lobe of thymus	1	1	both
+bp	hip bone	1	1	both
+bp	distal phalanx of  second toe	1	1	both
+bp	distal phalanx of  third toe	1	1	both
+bp	distal phalanx of  fourth toe	1	1	both
+bp	distal phalanx of  big toe	1	1	both
+bp	distal phalanx of  index finger	1	1	both
+bp	distal phalanx of  little finger	1	1	both
+bp	distal phalanx of  little toe	1	1	both
+bp	distal phalanx of  middle finger	1	1	both
+bp	distal phalanx of  ring finger	1	1	both
+bp	distal phalanx of  thumb	1	1	both
+bp	tenth rib	1	1	both
+bp	eleventh rib	1	1	both
+bp	twelfth rib	1	1	both
+bp	first rib	1	1	both
+bp	second rib	1	1	both
+bp	third rib	1	1	both
+bp	fourth rib	1	1	both
+bp	fifth rib	1	1	both
+bp	sixth rib	1	1	both
+bp	seventh rib	1	1	both
+bp	eighth rib	1	1	both
+bp	ninth rib	1	1	both
+bp	clavicle	1	1	both
+bp	first costal cartilage	1	1	both
+bp	first metacarpal bone	1	1	both
+bp	first metatarsal bone	1	1	both
+bp	second costal cartilage	1	1	both
+bp	second metacarpal bone	1	1	both
+bp	second metatarsal bone	1	1	both
+bp	third costal cartilage	1	1	both
+bp	third metacarpal bone	1	1	both
+bp	third metatarsal bone	1	1	both
+bp	fourth costal cartilage	1	1	both
+bp	fourth metacarpal bone	1	1	both
+bp	fourth metatarsal bone	1	1	both
+bp	fifth costal cartilage	1	1	both
+bp	fifth metacarpal bone	1	1	both
+bp	fifth metatarsal bone	1	1	both
+bp	sixth costal cartilage	1	1	both
+bp	seventh costal cartilage	1	1	both
+bp	femur	1	1	both
+bp	fibula	1	0	review: no matching side in source names, may be asymmetric
+bp	humerus	1	1	both
+bp	inferior nasal concha	1	1	both
+bp	lacrimal bone	1	1	both
+bp	sesamoid bone of  foot	2	2	both
+bp	maxilla	1	1	both
+bp	nasal bone	1	1	both
+bp	palatine bone	1	1	both
+bp	parietal bone	1	1	both
+bp	patella	1	1	both
+bp	radius	1	1	both
+bp	scapula	1	1	both
+bp	temporal bone	1	1	both
+bp	tibia	1	0	review: no matching side in source names, may be asymmetric
+bp	ulna	1	1	both
+bp	zygomatic bone	1	1	both
+bp	middle phalanx of  ring finger	1	1	both
+bp	middle phalanx of  second toe	1	1	both
+bp	middle phalanx of  third toe	1	1	both
+bp	middle phalanx of  fourth toe	1	1	both
+bp	middle phalanx of  index finger	1	1	both
+bp	middle phalanx of  little finger	1	1	both
+bp	middle phalanx of  little toe	1	1	both
+bp	middle phalanx of  middle finger	1	1	both
+bp	proximal phalanx of  big toe	1	1	both
+bp	proximal phalanx of  third toe	1	1	both
+bp	proximal phalanx of  fourth toe	1	1	both
+bp	proximal phalanx of  index finger	1	1	both
+bp	proximal phalanx of  little finger	1	1	both
+bp	proximal phalanx of  little toe	1	1	both
+bp	proximal phalanx of  middle finger	1	1	both
+bp	proximal phalanx of  ring finger	1	1	both
+bp	proximal phalanx of  thumb	1	1	both
+bp	proximal phalanx of  second toe	1	1	both
+bp	ascending branch of  colic artery	1	0	review: no matching side in source names, may be asymmetric
+bp	colic vein	3	1	both
+bp	superficial dorsal vein of penis	1	1	both
+bp	descending branch of  colic artery	1	0	review: no matching side in source names, may be asymmetric
+bp	anterior division of  renal artery	6	6	both
+bp	common iliac artery	1	1	both
+bp	common iliac vein	1	1	both
+bp	external iliac artery	1	1	both
+bp	inferior suprarenal artery	1	1	both
+bp	internal iliac artery	1	1	both
+bp	internal iliac vein	3	6	both
+bp	middle suprarenal artery	1	1	both
+bp	posterior division of  renal artery	3	3	both
+bp	trunk of  renal artery	1	1	both
+bp	renal vein	2	2	both
+bp	subclavian artery	1	1	both
+bp	suprarenal vein	1	1	both
+bp	ureteric segment of  renal artery	1	2	both
+bp	brachiocephalic vein	1	1	both
+bp	common carotid artery	1	1	both
+bp	external iliac vein	4	1	both
+bp	internal jugular vein	1	1	both
+bp	subclavian vein	1	1	both
+bp	ascending lumbar vein	1	1	both
+bp	colic artery	1	1	both
+bp	dorsal artery of penis	2	2	both
+bp	gastric artery	1	1	both
+bp	gastric vein	1	1	both
+bp	gastro-epiploic artery	1	1	both
+bp	gastroepiploic vein	1	1	both
+bp	iliolumbar vein	1	1	both
+bp	inferior epigastric artery	1	1	both
+bp	inferior epigastric vein	1	1	both
+bp	inferior gluteal vein	1	1	both
+bp	inferior phrenic artery	7	8	both
+bp	internal pudendal vein	1	1	both
+bp	lateral sacral vein	1	1	both
+bp	obturator vein	1	1	both
+bp	superficial epigastric artery	1	1	both
+bp	superior epigastric vein	1	1	both
+bp	superior gluteal vein	1	1	both
+bp	testicular artery	1	1	both
+bp	testicular vein	1	1	both
+m	tibia	1	1	both
+m	fibula	1	1	both
+m	patella	1	1	both
+m	femur	1	1	both
+m	articular cartilage of knee	1	1	both
+m	intercondylar fossa	1	1	both
+m	anterior cruciate enthesis	1	1	both
+m	posterior cruciate enthesis	1	1	both
+m	lateral condyle of femur frontal	1	1	both
+m	lateral condyle of femur inf	1	1	both
+m	lateral condyle of femur sup	1	1	both
+m	lateral epicondylar enthesis	1	1	both
+m	lateral perichondular surface	1	1	both
+m	distal most point of medial condyle of femur	1	1	both
+m	medial condyle of femur inf	1	1	both
+m	medial condyle of femur sup	1	1	both
+m	medial epicondylar enthesis	1	1	both
+m	medial perichondular surface	1	1	both
+m	patellar surface	1	1	both
+m	meniscus	1	1	both
+f	kidney capsule	1	1	both
+f	hilum of kidney	1	1	both
+f	renal pyramid a	1	1	both
+f	renal pyramid b	1	1	both
+f	renal pyramid c	1	1	both
+f	renal pyramid d	1	1	both
+f	renal pyramid e	1	1	both
+f	renal pyramid f	1	1	both
+f	renal pyramid g	1	1	both
+f	renal pyramid h	1	1	both
+f	renal pyramid i	1	1	both
+f	renal pyramid j	1	1	both
+f	renal pyramid k	1	0	review: no matching side in source names, may be asymmetric
+f	renal column	1	1	both
+f	outer cortex of kidney	1	1	both
+f	hilum	1	1	both
+f	hilum upper	1	1	both
+f	anterior bronchopulmonary segment	1	0	review: no matching side in source names, may be asymmetric
+f	apical bronchopulmonary segment	1	1	both
+f	posterior bronchopulmonary segment	1	1	both
+f	superior bronchopulmonary segment	1	1	both
+f	posterior basal bronchopulmonary segment	1	1	both
+f	anterior basal bronchopulmonary segment	1	1	both
+f	lateral basal bronchopulmonary segment	1	1	both
+f	medial basal bronchopulmonary segment	1	1	both
+f	hilum lower	1	1	both
+f	medial bronchopulmonary segment	0	1	review: no matching side in source names, may be asymmetric
+f	lateral bronchopulmonary segmennt	0	1	review: no matching side in source names, may be asymmetric
+f	hilum middle	0	1	review: no matching side in source names, may be asymmetric
+f	anterior bronchopulmonary segm	0	1	review: no matching side in source names, may be asymmetric
+f	corniculate cartilage	1	1	both
+f	arytenoid cartilage	1	1	both
+f	lungs main bronchus	1	0	review: no matching side in source names, may be asymmetric
+f	superior lobar bronchus	1	1	both
+f	inferior lobar bronchus	1	1	both
+f	anterior basal bronchus	1	1	both
+f	lingula superior bronchus	1	0	review: no matching side in source names, may be asymmetric
+f	apical bronchus	1	1	both
+f	posterior basal bronchus	1	1	both
+f	medial basal bronchus	1	1	both
+f	superior bronchus	1	1	both
+f	anterior bronchus	1	1	both
+f	posterior bronchus	1	1	both
+f	lateral basal bronchus	1	1	both
+f	lingula inferior bronchi	1	0	review: no matching side in source names, may be asymmetric
+f	main lobar bronchus	0	1	review: no matching side in source names, may be asymmetric
+f	middle lobar bronchus	0	1	review: no matching side in source names, may be asymmetric
+f	medial bronchus	0	1	review: no matching side in source names, may be asymmetric
+f	lateral bronchus	0	1	review: no matching side in source names, may be asymmetric
+f	ampulla of uterine tube	1	1	both
+f	isthmus of fallopian tube	1	1	both
+f	fibria of uterine tube	1	1	both
+f	uterine tube infundibulum	1	1	both
+f	ovary	1	1	both
+f	palpebral conjunctiva of lower eyelid	1	1	both
+f	palpebral conjunctiva of upper eyelid	1	1	both
+f	bulbar conjunctiva	1	1	both
+f	ora serrata of retina	1	1	both
+f	corneo scleral junction	1	1	both
+f	pupil	1	1	both
+f	cornea	1	1	both
+f	ciliary body	1	1	both
+f	ciliary muscle	1	1	both
+f	trabecular meshwork	1	1	both
+f	aqueous humor	1	1	both
+f	schlemms canal	1	1	both
+f	optic choroid	1	1	both
+f	iris	1	1	both
+f	lens	1	1	both
+f	vitreous humor	1	1	both
+f	suspensory ligament of lens	1	1	both
+f	ciliary processes	1	1	both
+f	retina	1	1	both
+f	fovea	1	1	both
+f	macula lutea	1	1	both
+f	optic disc	1	1	both
+f	sclera	1	1	both
+f	anterolateral segment	1	0	review: no matching side in source names, may be asymmetric
+f	superomedial segment	1	0	review: no matching side in source names, may be asymmetric
+f	superomedial segment1	1	0	review: no matching side in source names, may be asymmetric
+f	inferomedial segment	1	0	review: no matching side in source names, may be asymmetric
+f	anterosuperior segment	0	1	review: no matching side in source names, may be asymmetric
+f	posteroinferior segment	0	1	review: no matching side in source names, may be asymmetric
+f	posterosuperior segment	0	1	review: no matching side in source names, may be asymmetric
+f	anteroinferior segment	0	1	review: no matching side in source names, may be asymmetric
+f	cardiac atrium	1	1	both
+f	ventricle	1	1	both
+f	pubis spongy bone	1	1	both
+f	pubis compact bone	1	1	both
+f	ilium compact bone	1	1	both
+f	ilium spongy bone	1	1	both
+f	ischium compact bone	1	1	both
+f	ischium spongy bone	1	1	both
+f	meniscus	1	1	both
+f	femur	1	1	both
+f	intercondylar fossa	1	1	both
+f	anterior cruciate enthesis	1	1	both
+f	posterior cruciate enthesis	1	1	both
+f	lateral perichondular surface	1	1	both
+f	lateral epicondylar enthesis	1	1	both
+f	medial epicondylar enthesis	1	1	both
+f	trochlear groove	1	1	both
+f	medial perichondular surface	1	1	both
+f	articular cartilage of knee	1	1	both
+f	medial condyle of femur inf	1	1	both
+f	lateral condyle of femur inf	1	1	both
+f	lateral condyle of femur frontal	1	1	both
+f	distal most point of medial condyle	1	1	both
+f	lateral condyle of femur sup	1	1	both
+f	medial condyle of femur sup	1	1	both
+f	patella	1	1	both
+f	tibia	1	1	both
+f	fibula	1	1	both
+f	minor calyx a	1	1	both
+f	minor calyx b	1	1	both
+f	minor calyx c	1	1	both
+f	minor calyx d	1	1	both
+f	minor calyx e	1	1	both
+f	minor calyx f	1	1	both
+f	minor calyx g	1	1	both
+f	minor calyx h	1	1	both
+f	minor calyx i	1	1	both
+f	minor calyx j	1	1	both
+f	major calyx a	1	1	both
+f	major calyx b	1	1	both
+f	major calyx c	1	1	both
+f	major calyx d	1	0	review: no matching side in source names, may be asymmetric
+f	renal papilla a	1	1	both
+f	renal papilla b	1	1	both
+f	renal papilla c	1	1	both
+f	renal papilla d	1	1	both
+f	renal papilla e	1	1	both
+f	renal papilla f	1	1	both
+f	renal papilla g	1	1	both
+f	renal papilla h	1	1	both
+f	renal papilla i	1	1	both
+f	renal papilla j	1	1	both
+f	renal papilla k	1	0	review: no matching side in source names, may be asymmetric
+f	renal pelvis	1	1	both
+f	ureter	1	1	both
+f	ureteral orifice	1	1	both
+f	thymus lobe	1	1	both
+m	hilum	1	1	both
+m	hilum upper	1	1	both
+m	lingula superior bronchopulmonary segment	1	0	review: no matching side in source names, may be asymmetric
+m	posterior bronchopulmonary segment	1	1	both
+m	anterior bronchopulmonary segment	1	1	both
+m	apical bronchopulmonary segment	1	1	both
+m	lingula inferior bronchopulmonary segment	1	0	review: no matching side in source names, may be asymmetric
+m	hilum lower	1	1	both
+m	anterior basal bronchopulmonary segment	1	1	both
+m	lateral basal bronchopulmonary segment	1	1	both
+m	medial basal bronchopulmonary segment	1	1	both
+m	posetrior basal bronchopulmonary segment	1	0	review: no matching side in source names, may be asymmetric
+m	superior bronchopulmonary segment	1	1	both
+m	lateral bronchopulmonary segment	0	1	review: no matching side in source names, may be asymmetric
+m	medial bronchopulmonary segment	0	1	review: no matching side in source names, may be asymmetric
+m	hilum middle	0	1	review: no matching side in source names, may be asymmetric
+m	posterior basal bronchopulmonary segment	0	1	review: no matching side in source names, may be asymmetric
+m	arytenoid cartilage	1	1	both
+m	corniculate cartilage	1	1	both
+m	main bronchus	1	1	both
+m	superior lobar bronchus	1	1	both
+m	inferior lobar bronchus	1	0	review: no matching side in source names, may be asymmetric
+m	superior bronchus	1	1	both
+m	posterior basal bronchus	1	0	review: no matching side in source names, may be asymmetric
+m	medial basal bronchus	1	1	both
+m	apical bronchus	1	1	both
+m	anterior bronchus	1	1	both
+m	lingular bronchus	1	0	review: no matching side in source names, may be asymmetric
+m	lingula superior bronchus	1	0	review: no matching side in source names, may be asymmetric
+m	lingula inferior bronchus	1	0	review: no matching side in source names, may be asymmetric
+m	lateral basal bronchus	1	1	both
+m	anterior basal bronchus	1	1	both
+m	intermediate bronchus	0	1	review: no matching side in source names, may be asymmetric
+m	middle lobar bronchus	0	1	review: no matching side in source names, may be asymmetric
+m	lateral bronchus	0	1	review: no matching side in source names, may be asymmetric
+m	lower lobar bronchus	0	1	review: no matching side in source names, may be asymmetric
+m	medial bronchus	0	1	review: no matching side in source names, may be asymmetric
+m	posterior basal	0	1	review: no matching side in source names, may be asymmetric
+m	posterior bronchus	0	1	review: no matching side in source names, may be asymmetric
+f	uterine artery	1	1	both
+f	uterine vein	1	1	both
+f	inferior ophthalmic vein	1	1	both
+f	superior ophthalmic vein	1	1	both
+f	central retinal vein	1	1	both
+f	ophthalmic vein	1	1	both
+f	central retinal artery	1	1	both
+f	opthalmic artery	1	1	both
+f	renal artery	1	1	both
+f	renal vein	1	1	both
+f	common iliac vein	1	1	both
+f	colic vein	1	1	both
+f	inferior rectal vein	1	1	both
+f	internal iliac vein	1	1	both
+f	internal pudendal vein	1	1	both
+f	middle rectal vein	1	1	both
+f	colic artery	1	1	both
+f	middle hepatic artery branch of hepatic artery	1	0	review: no matching side in source names, may be asymmetric
+f	hepatic artery	1	1	both
+f	posterior segmental hepatic artery	0	1	review: no matching side in source names, may be asymmetric
+f	anterior segmental hepatic artery	0	1	review: no matching side in source names, may be asymmetric
+f	hepatic vein	1	1	both
+f	branch of portal vein	1	1	both
+f	pulmonary vein sup	1	1	both
+f	pulmonary vein inf	1	1	both
+f	oblique vein of atrium	1	0	review: no matching side in source names, may be asymmetric
+f	marginal vein	1	0	review: no matching side in source names, may be asymmetric
+f	posterior vein of ventricle	1	0	review: no matching side in source names, may be asymmetric
+f	anterior descending artery	1	0	review: no matching side in source names, may be asymmetric
+f	circumflex artery	1	0	review: no matching side in source names, may be asymmetric
+f	diagonal branch of anterior descending artery	1	0	review: no matching side in source names, may be asymmetric
+f	coronary artery	1	1	both
+f	marginal branch	1	0	review: no matching side in source names, may be asymmetric
+f	posterior descending branch of circumflex branch of coronary artery	1	0	review: no matching side in source names, may be asymmetric
+f	posterior ventricular branch	1	0	review: no matching side in source names, may be asymmetric
+f	marginal artery	0	1	review: no matching side in source names, may be asymmetric
+f	pulmonary artery	1	1	both
+f	common carotid artery a	1	0	review: no matching side in source names, may be asymmetric
+f	common carotid artery b	1	0	review: no matching side in source names, may be asymmetric
+f	subclavian artery a	1	0	review: no matching side in source names, may be asymmetric
+f	subclavian artery b	1	0	review: no matching side in source names, may be asymmetric
+m	cardiac atrium	1	1	both
+m	heart ventricle	1	1	both
+f	fat	1	1	both
+f	areolar tubercles	1	1	both
+f	nipple	1	1	both
+f	areola	1	1	both
+f	mammary lobes	1	1	both
+f	main lactiferous ducts	1	1	both
+f	main lactiferous sinuses	1	1	both
+f	suspensory ligaments	1	1	both
+f	olfactory bulb	1	1	both
+f	anterior olfactory nucleus	1	1	both
+f	piriform region	1	1	both
+f	frontal agranular insular cortex area fl	1	1	both
+f	temporal agranular insular cortex area tl	1	1	both
+f	head of caudate	1	1	both
+f	body of caudate	1	1	both
+f	tail of caudate	1	1	both
+f	putamen	1	1	both
+f	nucleus accumbens	1	1	both
+f	external segment of globus pallidus	1	1	both
+f	internal segment of globus pallidus	1	1	both
+f	claustrum	1	1	both
+f	basal forebrain	1	1	both
+f	septal nuclei	1	1	both
+f	amygdaloid complex	1	1	both
+f	anterior amygdaloid area	1	1	both
+f	central nuclear group	1	1	both
+f	lateral nucleus	1	1	both
+f	basolateral nucleus basal nucleus	1	1	both
+f	basomedial nucleus accessory basal nucleus	1	1	both
+f	anterior cortical nucleus	1	1	both
+f	posterior cortical nucleus	1	1	both
+f	medial nucleus	1	1	both
+f	amygdalohippocampal area	1	1	both
+f	bed nucleus of stria terminalis	1	1	both
+f	thalamus	1	1	both
+f	anterior nuclear complex of thalamus	1	1	both
+f	lateral dorsal nucleus of thalamus	1	1	both
+f	mediodorsal nucleus of thalamus	1	1	both
+f	reuniens nucleus medioventral nucleus of thalamus	1	1	both
+f	lateral posterior nucleus of thalamus	1	1	both
+f	pulvinar of thalamus	1	1	both
+f	ventral anterior nucleus of thalamus	1	1	both
+f	ventral lateral nucleus of thalamus	1	1	both
+f	ventral posterior lateral nucleus	1	1	both
+f	ventral posterior medial nucleus	1	1	both
+f	dorsal lateral geniculate nucleus	1	1	both
+f	medial geniculate nuclei	1	1	both
+f	centromedian nucleus of thalamus	1	1	both
+f	parafascicular nucleus of thalamus	1	1	both
+f	habenular nuclei	1	1	both
+f	pineal body	1	1	both
+f	zona incerta	1	1	both
+f	supraoptic region of hth	1	1	both
+f	preoptic region of hth	1	1	both
+f	tuberal region of hth	1	1	both
+f	white matter of forebrain	1	1	both
+f	anterior commissure	1	1	both
+f	corpus callosum	1	1	both
+f	fornix	1	1	both
+f	mammillothalamic tract	1	1	both
+f	optic tract	1	1	both
+f	anterior horn of lateral ventricle	1	1	both
+f	body of lateral ventricle	1	1	both
+f	posterior horn of lateral ventricle	1	1	both
+f	inferior horn of lateral ventricle	1	1	both
+f	third ventricle	1	1	both
+f	cerebellar vermis	1	1	both
+f	cerebellar deep nuclei	1	1	both
+f	white matter of hindbrain	1	1	both
+f	olfactory tract	1	1	both
+f	precentral gyrus	1	1	both
+f	superior frontal gyrus	1	1	both
+f	middle frontal gyrus	1	1	both
+f	inferior frontal gyrus triangular part	1	1	both
+f	inferior frontal gyrus opercular part	1	1	both
+f	gyrus rectus straight gyrus	1	1	both
+f	medial orbital gyrus	1	1	both
+f	anterior intermediate orbital gyrus	1	1	both
+f	posterior intermediate orbital gyrus	1	1	both
+f	lateral orbital gyrus	1	1	both
+f	paracentral lobule rostral part	1	1	both
+f	frontal operculum	1	1	both
+f	postcentral gyrus	1	1	both
+f	supraparietal lobule	1	1	both
+f	supramarginal gyrus	1	1	both
+f	angular gyrus	1	1	both
+f	precuneus	1	1	both
+f	paracentral lobule caudal part	1	1	both
+f	superior temporal gyrus	1	1	both
+f	middle temporal gyrus	1	1	both
+f	inferior temporal gyrus	1	1	both
+f	occipitotemporal fusiform gyrus temporal part	1	1	both
+f	transverse temporal gyrus heschls gyrus	1	1	both
+f	planum temporale	1	1	both
+f	temporal pole	1	1	both
+f	planum polare	1	1	both
+f	occipital pole	1	1	both
+f	cuneus	1	1	both
+f	lingual gyrus medial occipitotemporal gyrus	1	1	both
+f	lateral occipitotemporal fusiform gyrus occipital part	1	1	both
+f	inferior occipital gyrus	1	1	both
+f	superior occipital gyrus	1	1	both
+f	cingulate gyrus rostral anterior part	1	1	both
+f	cingulate gyrus caudal posterior part	1	1	both
+f	ingulo parahippocampal isthmus	1	1	both
+f	subcallosal gyrus parolfactory gyrus	1	1	both
+f	anterior parahippocampal gyrus	1	1	both
+f	posterior parahippocampal gyrus	1	1	both
+f	gyrus ambiens	1	1	both
+f	head of hippocampus	1	1	both
+f	body of hippocampus	1	1	both
+f	tail of hippocampus	1	1	both
+f	long insular gyri	1	1	both
+f	short insular gyri	1	1	both
+f	limen insula	1	1	both
+f	pretectal region	1	1	both
+f	substantia nigra	1	1	both
+f	superior colliculus	1	1	both
+f	cerebral peduncle crus cerebri	1	1	both
+f	superior cerebellar peduncle brachium conjunctivum	1	1	both
+f	cerebral aqueduct	1	1	both
+f	paravermis of cerebellum	1	1	both
+f	lateral hemisphere of cerebellum	1	1	both
+f	basilar part of pons	1	1	both
+f	pontine tegmentum	1	1	both
+f	pyramidal part of medulla oblongata	1	1	both
+f	tegmentum of medulla oblongata	1	1	both
+f	inferior olive	1	1	both
+f	middle cerebellar peduncle	1	1	both
+f	fourth ventricle	1	1	both
+f	central canal of medulla oblongata	1	1	both
+f	midline nuclear complex	1	1	both
+f	lateral olfactory gyrus	1	1	both
+f	parietal operculum	1	1	both
+f	optic radiation	1	1	both
+f	posteroventral putamen	1	1	both
+f	atrium of lateral ventricle	1	1	both
+f	paracingulate gyrus	1	1	both
+f	rostral gyrus	1	1	both
+f	frontomarginal gyrus	1	1	both
+f	frontal pole	1	1	both
+f	inferior cerebellar peduncle	1	1	both
+f	perirhinal gyrus rostral part of fugt	1	1	both
+f	red nucleus	1	1	both
+f	inferior colliculus	1	1	both
+f	hypothalamus	1	1	both
+f	subthalamic nucleus	1	1	both
+f	mammillary region of hth	1	1	both
+f	midbrain tegmentum	1	1	both
+m	pubis compact bone	1	1	both
+m	pubis spongy bone	1	1	both
+m	ilium compact bone	1	1	both
+m	ilium spongy bone	1	1	both
+m	ischium compact bone	1	1	both
+m	ischium spongy bone	1	1	both
+m	inferior ophthalmic vein	1	1	both
+m	superior ophthalmic vein	1	1	both
+m	central retinal vein	1	1	both
+m	ophthalmic vein	1	1	both
+m	central retinal artery	1	1	both
+m	opthalmic artery	1	1	both
+m	common iliac vein	1	1	both
+m	external iliac vein	1	1	both
+m	inferior rectal vein	1	1	both
+m	internal pudendal vein	1	1	both
+m	internal iliac vein	1	1	both
+m	colic vein	1	1	both
+m	middle rectal vein	1	1	both
+m	colic artery	1	1	both
+m	renal vein	1	1	both
+m	renal artery	1	1	both
+m	common carotid artery a	1	0	review: no matching side in source names, may be asymmetric
+m	common carotid artery b	1	0	review: no matching side in source names, may be asymmetric
+m	subclavian artery a	1	0	review: no matching side in source names, may be asymmetric
+m	subclavian artery b	1	0	review: no matching side in source names, may be asymmetric
+m	anterior descending artery	1	0	review: no matching side in source names, may be asymmetric
+m	marginal artery	0	1	review: no matching side in source names, may be asymmetric
+m	posterior descending artery	0	1	review: no matching side in source names, may be asymmetric
+m	diagonal branch of anterior descending branch of coronary artery	1	0	review: no matching side in source names, may be asymmetric
+m	coronary artery	1	1	both
+m	diagonal branch of anterior descending artery	1	0	review: no matching side in source names, may be asymmetric
+m	marginal branch	1	0	review: no matching side in source names, may be asymmetric
+m	pulmonary artery	1	1	both
+m	oblique vein of atrium	1	0	review: no matching side in source names, may be asymmetric
+m	posterior vein of ventricle	1	0	review: no matching side in source names, may be asymmetric
+m	pulmonary vein inf	1	1	both
+m	pulmonary vein sup	1	1	both
+m	brachiocephalic vein	1	1	both
+m	hepatic artery	1	1	both
+m	posterior segmental hepatic artery	0	1	review: no matching side in source names, may be asymmetric
+m	anterior segmental hepatic artery	0	1	review: no matching side in source names, may be asymmetric
+m	middle hepatic artery branch of hepatic artery	1	0	review: no matching side in source names, may be asymmetric
+m	hepatic vein	1	1	both
+m	branch of portal vein	1	1	both
+m	kidney capsule	1	1	both
+m	hilum of kidney	1	1	both
+m	renal column	1	1	both
+m	outer cortex of kidney	1	1	both
+m	renal papilla a	1	1	both
+m	renal papilla b	1	1	both
+m	renal papilla c	1	1	both
+m	renal papilla d	1	1	both
+m	renal papilla e	1	1	both
+m	renal papilla f	1	1	both
+m	renal papilla g	1	1	both
+m	renal papilla h	1	1	both
+m	renal papilla i	1	1	both
+m	renal pyramid a	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid b	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid c	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid d	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid e	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid f	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid g	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid h	1	0	review: no matching side in source names, may be asymmetric
+m	renal pyramid i	1	0	review: no matching side in source names, may be asymmetric
+m	renal papilla j	0	1	review: no matching side in source names, may be asymmetric
+vhf	adductor brevis ()	1	1	both
+vhf	adductor longus ()	1	1	both
+vhf	adductor magnus ()	1	1	both
+vhf	biceps femoris long head ()	1	1	both
+vhf	biceps femoris short head ()	1	1	both
+vhf	gastrocnemius medial ()	1	1	both
+vhf	gracilis ()	1	1	both
+vhf	plantaris ()	1	1	both
+vhf	popliteus ()	1	1	both
+vhf	rectus femoris ()	1	1	both
+vhf	sartorius ()	1	1	both
+vhf	semimembranosus ()	1	1	both
+vhf	semitendinosus ()	1	1	both
+vhf	vastus intermedius ()	1	1	both
+vhf	vastus lateralis ()	1	1	both
+vhf	vastus medialis ()	1	1	both
+vhf	extensor digitorum longus ()	1	1	both
+vhf	extensor hallucis longus ()	1	1	both
+vhf	flexor digitorum longus ()	1	1	both
+vhf	flexor hallucis longus ()	1	1	both
+vhf	gastrocnemius lateral ()	1	1	both
+vhf	peroneus longus ()	1	1	both
+vhf	soleus ()	1	1	both
+vhf	tibialis anterior ()	1	1	both
+vhf	tibialis posterior ()	1	1	both
+vhf	gluteus maximus ()	1	1	both
+vhf	gluteus medius ()	1	1	both
+vhf	gluteus minimus ()	1	1	both
+vhf	iliacus ()	1	1	both
+vhf	inferior gemellus ()	1	1	both
+vhf	obturator externus ()	1	1	both
+vhf	obturator internus ()	1	1	both
+vhf	pectineus ()	1	1	both
+vhf	piriformis ()	1	1	both
+vhf	psoas major ()	1	1	both
+vhf	quadratus femoris ()	1	1	both
+vhf	superior gemellus ()	1	1	both
+vhf	tensor fasciae latae ()	1	1	both

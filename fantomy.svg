@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>Fantomy</title><rect width="64" height="64" rx="13" fill="#003c2b"/><path fill="#f6f1e5" d="M15 53V15C24 8 40 18 52 11C48 24 27 16 21 22V26C29 23 37 29 45 24C41 36 27 28 21 33V37C26 35 32 39 37 36C34 44 25 40 21 44V53Z"/></svg>
+<svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fantomy">
+  <title>Fantomy</title>
+  <g fill="none" stroke="#79D8FF" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 86c1-20 4-27 19-33 9-4 13-7 13-15 0-6-6-9-6-17C34 11 41 5 51 5c10 0 15 6 16 14v4l4 7-4 2-1 6q-1 3-5 3h-4q-3 9 5 13l9 4"/>
+    <path d="M74 9h16q-1 13-16 13M64 47h15Q77 60 64 60h-6C47 60 39 71 39 90q14-2 15-18M19 84q2-20 21-24l9-2"/>
+  </g>
+</svg>

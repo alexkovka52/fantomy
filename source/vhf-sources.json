@@ -1,0 +1,1982 @@
+{
+  "revision": "5bb5713aab18d7fe9380c3339eb09f173491ea06",
+  "source": "https://digitalcommons.du.edu/visiblehuman/1/",
+  "article": "https://doi.org/10.1038/s41597-022-01905-2",
+  "derived": "https://github.com/slorksmo/Human-Atlas/tree/5bb5713aab18d7fe9380c3339eb09f173491ea06",
+  "license": "CC BY 4.0",
+  "authors": [
+    "T. E. Andreassen et al.",
+    "slorksmo/Human-Atlas"
+  ],
+  "from": "Visible Human Female lower extremity, Andreassen et al. 2023",
+  "muscles": 76,
+  "method": "per-group fit of an axis rotation, a uniform scale and a translation onto the hip, femur, patella, tibia and fibula this body models",
+  "groups": {
+    "left-hip": {
+      "scale": 1.0035,
+      "boneAgreementMillimetres": 36.1
+    },
+    "left-thigh": {
+      "scale": 0.9793,
+      "boneAgreementMillimetres": 33.8
+    },
+    "left-shank": {
+      "scale": 1.005,
+      "boneAgreementMillimetres": 27.5
+    },
+    "right-hip": {
+      "scale": 1.0084,
+      "boneAgreementMillimetres": 25.9
+    },
+    "right-thigh": {
+      "scale": 0.9917,
+      "boneAgreementMillimetres": 17.4
+    },
+    "right-shank": {
+      "scale": 0.9898,
+      "boneAgreementMillimetres": 27
+    }
+  },
+  "chunks": [
+    {
+      "n": 13,
+      "path": "public/models/female-13.bin.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04eaad7042829f9b9f47aa854873848e32faad17",
+      "size": 2822368,
+      "url": "https://api.github.com/repos/slorksmo/Human-Atlas/git/blobs/04eaad7042829f9b9f47aa854873848e32faad17"
+    },
+    {
+      "n": 14,
+      "path": "public/models/female-14.bin.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a72815ec3ea1765139fa17d070bb8b602639c210",
+      "size": 1379471,
+      "url": "https://api.github.com/repos/slorksmo/Human-Atlas/git/blobs/a72815ec3ea1765139fa17d070bb8b602639c210"
+    }
+  ],
+  "sets": [
+    {
+      "id": "VHF:group-thigh",
+      "name": "Muscles of the thigh (donor)",
+      "elements": [
+        "VHF0000",
+        "VHF0001",
+        "VHF0002",
+        "VHF0003",
+        "VHF0004",
+        "VHF0005",
+        "VHF0006",
+        "VHF0007",
+        "VHF0008",
+        "VHF0009",
+        "VHF0010",
+        "VHF0011",
+        "VHF0012",
+        "VHF0013",
+        "VHF0014",
+        "VHF0015",
+        "VHF0038",
+        "VHF0039",
+        "VHF0040",
+        "VHF0041",
+        "VHF0042",
+        "VHF0043",
+        "VHF0044",
+        "VHF0045",
+        "VHF0046",
+        "VHF0047",
+        "VHF0048",
+        "VHF0049",
+        "VHF0050",
+        "VHF0051",
+        "VHF0052",
+        "VHF0053"
+      ]
+    },
+    {
+      "id": "VHF:group-shank",
+      "name": "Muscles of the lower leg (donor)",
+      "elements": [
+        "VHF0016",
+        "VHF0017",
+        "VHF0018",
+        "VHF0019",
+        "VHF0020",
+        "VHF0021",
+        "VHF0022",
+        "VHF0023",
+        "VHF0024",
+        "VHF0054",
+        "VHF0055",
+        "VHF0056",
+        "VHF0057",
+        "VHF0058",
+        "VHF0059",
+        "VHF0060",
+        "VHF0061",
+        "VHF0062"
+      ]
+    },
+    {
+      "id": "VHF:group-hip",
+      "name": "Muscles of the hip (donor)",
+      "elements": [
+        "VHF0025",
+        "VHF0026",
+        "VHF0027",
+        "VHF0028",
+        "VHF0029",
+        "VHF0030",
+        "VHF0031",
+        "VHF0032",
+        "VHF0033",
+        "VHF0034",
+        "VHF0035",
+        "VHF0036",
+        "VHF0037",
+        "VHF0063",
+        "VHF0064",
+        "VHF0065",
+        "VHF0066",
+        "VHF0067",
+        "VHF0068",
+        "VHF0069",
+        "VHF0070",
+        "VHF0071",
+        "VHF0072",
+        "VHF0073",
+        "VHF0074",
+        "VHF0075"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "VHF0000",
+      "name": "Adductor brevis (left)",
+      "conceptId": "VHF:left-AdductorBrevis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 0,
+      "normals": 14700,
+      "indices": 22052,
+      "vertexCount": 1225,
+      "indexCount": 7338,
+      "bounds": [
+        [
+          0.06151151140520783,
+          0.6694109496670712,
+          -0.0909641158204541
+        ],
+        [
+          0.1604268692356886,
+          0.7740373561472288,
+          -0.033069214902794075
+        ]
+      ]
+    },
+    {
+      "id": "VHF0001",
+      "name": "Adductor longus (left)",
+      "conceptId": "VHF:left-AdductorLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 51404,
+      "normals": 67844,
+      "indices": 76064,
+      "vertexCount": 1370,
+      "indexCount": 8208,
+      "bounds": [
+        [
+          0.07131397194859934,
+          0.5712572921311441,
+          -0.08577877964747815
+        ],
+        [
+          0.1266017693547431,
+          0.7690616474507497,
+          -0.025896183466148803
+        ]
+      ]
+    },
+    {
+      "id": "VHF0002",
+      "name": "Adductor magnus (left)",
+      "conceptId": "VHF:left-AdductorMagnus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 108896,
+      "normals": 150500,
+      "indices": 171304,
+      "vertexCount": 3467,
+      "indexCount": 20790,
+      "bounds": [
+        [
+          0.07214136388748427,
+          0.5081765768483747,
+          -0.13682277130438153
+        ],
+        [
+          0.1650184402139735,
+          0.7657062330244162,
+          -0.05400888978204216
+        ]
+      ]
+    },
+    {
+      "id": "VHF0003",
+      "name": "Biceps femoris long (left)",
+      "conceptId": "VHF:left-BicepsFemorisLong",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 254464,
+      "normals": 277960,
+      "indices": 289708,
+      "vertexCount": 1958,
+      "indexCount": 11736,
+      "bounds": [
+        [
+          0.12120199389692754,
+          0.47276041219144016,
+          -0.15102495811952332
+        ],
+        [
+          0.16548204748734374,
+          0.7206952627580365,
+          -0.0987402670854009
+        ]
+      ]
+    },
+    {
+      "id": "VHF0004",
+      "name": "Biceps femoris short (left)",
+      "conceptId": "VHF:left-BicepsFemorisShort",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 336652,
+      "normals": 352828,
+      "indices": 360916,
+      "vertexCount": 1348,
+      "indexCount": 8076,
+      "bounds": [
+        [
+          0.12413716709899214,
+          0.4116657184998731,
+          -0.12533023032637053
+        ],
+        [
+          0.16115028427255867,
+          0.6286925308605346,
+          -0.0739981279090694
+        ]
+      ]
+    },
+    {
+      "id": "VHF0005",
+      "name": "Gastrocnemius medial (left)",
+      "conceptId": "VHF:left-GastrocnemiusMedial",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 393220,
+      "normals": 419452,
+      "indices": 432568,
+      "vertexCount": 2186,
+      "indexCount": 13104,
+      "bounds": [
+        [
+          0.053589182782470046,
+          0.2667359340979967,
+          -0.15804036547418338
+        ],
+        [
+          0.12133920515221658,
+          0.47023185173784154,
+          -0.08634785817328039
+        ]
+      ]
+    },
+    {
+      "id": "VHF0006",
+      "name": "Gracilis (left)",
+      "conceptId": "VHF:left-Gracilis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 484984,
+      "normals": 502636,
+      "indices": 511464,
+      "vertexCount": 1471,
+      "indexCount": 8814,
+      "bounds": [
+        [
+          0.06729010469373298,
+          0.4805535691641325,
+          -0.12803969684145128
+        ],
+        [
+          0.08876126024229158,
+          0.7464575650770462,
+          -0.05209077147378838
+        ]
+      ]
+    },
+    {
+      "id": "VHF0007",
+      "name": "Plantaris (left)",
+      "conceptId": "VHF:left-Plantaris",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 546720,
+      "normals": 552504,
+      "indices": 555396,
+      "vertexCount": 482,
+      "indexCount": 2880,
+      "bounds": [
+        [
+          0.11871159915297913,
+          0.41861145923809256,
+          -0.11860045311041595
+        ],
+        [
+          0.1419876311351912,
+          0.45473992096479465,
+          -0.09426851312355117
+        ]
+      ]
+    },
+    {
+      "id": "VHF0008",
+      "name": "Popliteus (left)",
+      "conceptId": "VHF:left-Popliteus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 566916,
+      "normals": 573192,
+      "indices": 576332,
+      "vertexCount": 523,
+      "indexCount": 3126,
+      "bounds": [
+        [
+          0.08618389430407375,
+          0.33267324963790473,
+          -0.11253022239450888
+        ],
+        [
+          0.12213410991303597,
+          0.40462765679289125,
+          -0.0864695580712409
+        ]
+      ]
+    },
+    {
+      "id": "VHF0009",
+      "name": "Rectus femoris (left)",
+      "conceptId": "VHF:left-RectusFemoris",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 588836,
+      "normals": 610352,
+      "indices": 621112,
+      "vertexCount": 1793,
+      "indexCount": 10746,
+      "bounds": [
+        [
+          0.11767090363557148,
+          0.5406857517521092,
+          -0.04444044451395296
+        ],
+        [
+          0.17498961291944432,
+          0.8204951564873485,
+          -0.012595627918608576
+        ]
+      ]
+    },
+    {
+      "id": "VHF0010",
+      "name": "Sartorius (left)",
+      "conceptId": "VHF:left-Sartorius",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 664096,
+      "normals": 689056,
+      "indices": 701536,
+      "vertexCount": 2080,
+      "indexCount": 12468,
+      "bounds": [
+        [
+          0.060758059924955976,
+          0.4034618542585723,
+          -0.11352647593051496
+        ],
+        [
+          0.16423028991703892,
+          0.850901421710263,
+          -0.011352926111830808
+        ]
+      ]
+    },
+    {
+      "id": "VHF0011",
+      "name": "Semimembranosus (left)",
+      "conceptId": "VHF:left-Semimembranosus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 751408,
+      "normals": 778636,
+      "indices": 792252,
+      "vertexCount": 2269,
+      "indexCount": 13602,
+      "bounds": [
+        [
+          0.0770357201472619,
+          0.43383957738852214,
+          -0.14929372327441964
+        ],
+        [
+          0.12209023578479283,
+          0.6977547124444412,
+          -0.08830751942312687
+        ]
+      ]
+    },
+    {
+      "id": "VHF0012",
+      "name": "Semitendinosus (left)",
+      "conceptId": "VHF:left-Semitendinosus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 846660,
+      "normals": 864660,
+      "indices": 873660,
+      "vertexCount": 1500,
+      "indexCount": 8988,
+      "bounds": [
+        [
+          0.1021279856262966,
+          0.493383105460234,
+          -0.15035539947168197
+        ],
+        [
+          0.14693745768244781,
+          0.7513414608839047,
+          -0.1137925599657661
+        ]
+      ]
+    },
+    {
+      "id": "VHF0013",
+      "name": "Vastus intermedius (left)",
+      "conceptId": "VHF:left-VastusIntermedius",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 909612,
+      "normals": 958848,
+      "indices": 983468,
+      "vertexCount": 4103,
+      "indexCount": 24606,
+      "bounds": [
+        [
+          0.11190611814489931,
+          0.4626554951236477,
+          -0.10143476020930331
+        ],
+        [
+          0.18994091759862863,
+          0.7655553634063158,
+          -0.03346847544720838
+        ]
+      ]
+    },
+    {
+      "id": "VHF0014",
+      "name": "Vastus lateralis (left)",
+      "conceptId": "VHF:left-VastusLateralis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1081892,
+      "normals": 1137548,
+      "indices": 1165376,
+      "vertexCount": 4638,
+      "indexCount": 27816,
+      "bounds": [
+        [
+          0.13592576878161933,
+          0.45196999303184204,
+          -0.11318588358347215
+        ],
+        [
+          0.2062878260192582,
+          0.7789504216742271,
+          -0.019206275519319804
+        ]
+      ]
+    },
+    {
+      "id": "VHF0015",
+      "name": "Vastus medialis (left)",
+      "conceptId": "VHF:left-VastusMedialis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1276640,
+      "normals": 1312700,
+      "indices": 1330732,
+      "vertexCount": 3005,
+      "indexCount": 18018,
+      "bounds": [
+        [
+          0.06792896938400916,
+          0.44848271712471244,
+          -0.08578368111684598
+        ],
+        [
+          0.15664266590070092,
+          0.7349101814387312,
+          -0.028954879673682654
+        ]
+      ]
+    },
+    {
+      "id": "VHF0016",
+      "name": "Extensor digitorum longus (left)",
+      "conceptId": "VHF:left-ExtensorDigitorumLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1402804,
+      "normals": 1414504,
+      "indices": 1420356,
+      "vertexCount": 975,
+      "indexCount": 5838,
+      "bounds": [
+        [
+          0.12733397273729735,
+          0.07591640165093744,
+          -0.1154779197357606
+        ],
+        [
+          0.18221375615504304,
+          0.3803080348968852,
+          -0.08504086340797135
+        ]
+      ]
+    },
+    {
+      "id": "VHF0017",
+      "name": "Extensor hallucis longus (left)",
+      "conceptId": "VHF:left-ExtensorHallucisLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1443708,
+      "normals": 1449084,
+      "indices": 1451772,
+      "vertexCount": 448,
+      "indexCount": 2676,
+      "bounds": [
+        [
+          0.12170332280251656,
+          0.08311013958704225,
+          -0.11449410250829356
+        ],
+        [
+          0.15935118466062115,
+          0.2719258673850041,
+          -0.08134374340923489
+        ]
+      ]
+    },
+    {
+      "id": "VHF0018",
+      "name": "Flexor digitorum longus (left)",
+      "conceptId": "VHF:left-FlexorDigitorumLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1462476,
+      "normals": 1470768,
+      "indices": 1474916,
+      "vertexCount": 691,
+      "indexCount": 4134,
+      "bounds": [
+        [
+          0.08608336102849912,
+          0.08728466151117151,
+          -0.11953549873675468
+        ],
+        [
+          0.13257217534859578,
+          0.3140462976731463,
+          -0.0926743564197054
+        ]
+      ]
+    },
+    {
+      "id": "VHF0019",
+      "name": "Flexor hallucis longus (left)",
+      "conceptId": "VHF:left-FlexorHallucisLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1491452,
+      "normals": 1503632,
+      "indices": 1509724,
+      "vertexCount": 1015,
+      "indexCount": 6078,
+      "bounds": [
+        [
+          0.1008438090717676,
+          0.08363888230795788,
+          -0.13956714980708168
+        ],
+        [
+          0.1604753149941316,
+          0.28763832835170305,
+          -0.11007223081361994
+        ]
+      ]
+    },
+    {
+      "id": "VHF0020",
+      "name": "Gastrocnemius lateral (left)",
+      "conceptId": "VHF:left-GastrocnemiusLateral",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1534036,
+      "normals": 1548988,
+      "indices": 1556464,
+      "vertexCount": 1246,
+      "indexCount": 7464,
+      "bounds": [
+        [
+          0.11694267546426795,
+          0.26548060402735557,
+          -0.15921671985553126
+        ],
+        [
+          0.177636144580044,
+          0.4446907419418342,
+          -0.10670008516933954
+        ]
+      ]
+    },
+    {
+      "id": "VHF0021",
+      "name": "Peroneus longus (left)",
+      "conceptId": "VHF:left-PeroneusLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1586320,
+      "normals": 1607740,
+      "indices": 1618452,
+      "vertexCount": 1785,
+      "indexCount": 10698,
+      "bounds": [
+        [
+          0.11653584413057039,
+          0.07266055486963338,
+          -0.1429496004139043
+        ],
+        [
+          0.19071795716253082,
+          0.3915380518444437,
+          -0.09438271065638998
+        ]
+      ]
+    },
+    {
+      "id": "VHF0022",
+      "name": "Soleus (left)",
+      "conceptId": "VHF:left-Soleus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1661244,
+      "normals": 1698816,
+      "indices": 1717604,
+      "vertexCount": 3131,
+      "indexCount": 18774,
+      "bounds": [
+        [
+          0.09832700598802169,
+          0.11089121449770312,
+          -0.15299147971597132
+        ],
+        [
+          0.18271563236647365,
+          0.393849706432818,
+          -0.08129077712854921
+        ]
+      ]
+    },
+    {
+      "id": "VHF0023",
+      "name": "Tibialis anterior (left)",
+      "conceptId": "VHF:left-TibialisAnterior",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1792700,
+      "normals": 1809116,
+      "indices": 1817324,
+      "vertexCount": 1368,
+      "indexCount": 8196,
+      "bounds": [
+        [
+          0.12929455320001498,
+          0.1322662217118135,
+          -0.10612214852009744
+        ],
+        [
+          0.1786771911530579,
+          0.3783336531450485,
+          -0.06606243471461443
+        ]
+      ]
+    },
+    {
+      "id": "VHF0024",
+      "name": "Tibialis posterior (left)",
+      "conceptId": "VHF:left-TibialisPosterior",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1850108,
+      "normals": 1864148,
+      "indices": 1871168,
+      "vertexCount": 1170,
+      "indexCount": 7008,
+      "bounds": [
+        [
+          0.1096491542078325,
+          0.13147951756249757,
+          -0.11953482400706439
+        ],
+        [
+          0.16646574920147972,
+          0.37381557113044955,
+          -0.08823668991637335
+        ]
+      ]
+    },
+    {
+      "id": "VHF0025",
+      "name": "Gluteus maximus (left)",
+      "conceptId": "VHF:left-GluteusMaximus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 1899200,
+      "normals": 1959644,
+      "indices": 1989868,
+      "vertexCount": 5037,
+      "indexCount": 30210,
+      "bounds": [
+        [
+          0.03713082031623749,
+          0.6824090705518271,
+          -0.18586666066940738
+        ],
+        [
+          0.18708619284806277,
+          0.9191987226300637,
+          -0.09301017023582875
+        ]
+      ]
+    },
+    {
+      "id": "VHF0026",
+      "name": "Gluteus medius (left)",
+      "conceptId": "VHF:left-GluteusMedius",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2110708,
+      "normals": 2150416,
+      "indices": 2170272,
+      "vertexCount": 3309,
+      "indexCount": 19842,
+      "bounds": [
+        [
+          0.09458683074753904,
+          0.7671981541389372,
+          -0.14644463571643035
+        ],
+        [
+          0.1865564570812459,
+          0.9490874944622383,
+          -0.023767914159825376
+        ]
+      ]
+    },
+    {
+      "id": "VHF0027",
+      "name": "Gluteus minimus (left)",
+      "conceptId": "VHF:left-GluteusMinimus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2249640,
+      "normals": 2272092,
+      "indices": 2283320,
+      "vertexCount": 1871,
+      "indexCount": 11214,
+      "bounds": [
+        [
+          0.09568026637699284,
+          0.7815879667032571,
+          -0.11170245890590497
+        ],
+        [
+          0.163605548558988,
+          0.9197853918992517,
+          -0.018566017345282737
+        ]
+      ]
+    },
+    {
+      "id": "VHF0028",
+      "name": "Iliacus (left)",
+      "conceptId": "VHF:left-Illiacus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2328176,
+      "normals": 2357672,
+      "indices": 2372420,
+      "vertexCount": 2458,
+      "indexCount": 14736,
+      "bounds": [
+        [
+          0.07172274658204392,
+          0.7313805803395694,
+          -0.12093622159115786
+        ],
+        [
+          0.1455303406523732,
+          0.9484085800563413,
+          -0.010999894827383172
+        ]
+      ]
+    },
+    {
+      "id": "VHF0029",
+      "name": "Inferior gemellus (left)",
+      "conceptId": "VHF:left-InferiorGemellus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2431364,
+      "normals": 2435708,
+      "indices": 2437880,
+      "vertexCount": 362,
+      "indexCount": 2160,
+      "bounds": [
+        [
+          0.10185848547345472,
+          0.789962244821247,
+          -0.12371110965777116
+        ],
+        [
+          0.1442155411955186,
+          0.8030823085914277,
+          -0.08873550242493677
+        ]
+      ]
+    },
+    {
+      "id": "VHF0030",
+      "name": "Obturator externus (left)",
+      "conceptId": "VHF:left-ObturatorExternus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2446520,
+      "normals": 2465756,
+      "indices": 2475376,
+      "vertexCount": 1603,
+      "indexCount": 9606,
+      "bounds": [
+        [
+          0.03496054828179729,
+          0.7554097034312067,
+          -0.0935971763896461
+        ],
+        [
+          0.129171314925623,
+          0.795036033598986,
+          -0.03408843603369471
+        ]
+      ]
+    },
+    {
+      "id": "VHF0031",
+      "name": "Obturator internus (left)",
+      "conceptId": "VHF:left-ObturatorInternus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2513800,
+      "normals": 2537920,
+      "indices": 2549980,
+      "vertexCount": 2010,
+      "indexCount": 12048,
+      "bounds": [
+        [
+          0.04144821122331421,
+          0.7631663801458534,
+          -0.12934069682229354
+        ],
+        [
+          0.1033390627938568,
+          0.8564466101914848,
+          -0.05115559325147456
+        ]
+      ]
+    },
+    {
+      "id": "VHF0032",
+      "name": "Pectineus (left)",
+      "conceptId": "VHF:left-Pectineus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2598172,
+      "normals": 2656876,
+      "indices": 2686228,
+      "vertexCount": 4892,
+      "indexCount": 29340,
+      "bounds": [
+        [
+          0.0452027597922654,
+          0.7230531598109435,
+          -0.08110307488679341
+        ],
+        [
+          0.12287386929622374,
+          0.8177060415920628,
+          -0.02106190368698979
+        ]
+      ]
+    },
+    {
+      "id": "VHF0033",
+      "name": "Piriformis (left)",
+      "conceptId": "VHF:left-Piriformis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2803588,
+      "normals": 2812168,
+      "indices": 2816460,
+      "vertexCount": 715,
+      "indexCount": 4278,
+      "bounds": [
+        [
+          0.03161601893271926,
+          0.816686016185946,
+          -0.16135514941432372
+        ],
+        [
+          0.12973951679194395,
+          0.8830979819867351,
+          -0.10179198687778418
+        ]
+      ]
+    },
+    {
+      "id": "VHF0034",
+      "name": "Psoas major (left)",
+      "conceptId": "VHF:left-PsoasMajor",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2833572,
+      "normals": 2859588,
+      "indices": 2872596,
+      "vertexCount": 2168,
+      "indexCount": 12996,
+      "bounds": [
+        [
+          0.04880880349139538,
+          0.7814179930947797,
+          -0.1405365980927591
+        ],
+        [
+          0.10107691313321265,
+          1.1027832664085793,
+          -0.026497629060221684
+        ]
+      ]
+    },
+    {
+      "id": "VHF0035",
+      "name": "Quadratus femoris (left)",
+      "conceptId": "VHF:left-QuadratusFemoris",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2924580,
+      "normals": 2935200,
+      "indices": 2940512,
+      "vertexCount": 885,
+      "indexCount": 5298,
+      "bounds": [
+        [
+          0.08292933628302457,
+          0.7397540621847989,
+          -0.11527331347419889
+        ],
+        [
+          0.15415737412005032,
+          0.7974625217070336,
+          -0.08581459018441001
+        ]
+      ]
+    },
+    {
+      "id": "VHF0036",
+      "name": "Superior gemellus (left)",
+      "conceptId": "VHF:left-SuperiorGemellus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2961704,
+      "normals": 2965592,
+      "indices": 2967536,
+      "vertexCount": 324,
+      "indexCount": 1932,
+      "bounds": [
+        [
+          0.10754696619637388,
+          0.7977025673184294,
+          -0.1115279220419928
+        ],
+        [
+          0.14445139106198424,
+          0.8067776879691034,
+          -0.0849926223145136
+        ]
+      ]
+    },
+    {
+      "id": "VHF0037",
+      "name": "Tensor fasciae latae (left)",
+      "conceptId": "VHF:left-TensorFasciaeLatae",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 2975264,
+      "normals": 2987540,
+      "indices": 2993680,
+      "vertexCount": 1023,
+      "indexCount": 6126,
+      "bounds": [
+        [
+          0.13503264808930726,
+          0.727081074943727,
+          -0.05977536838668157
+        ],
+        [
+          0.18556378058186246,
+          0.870594233333131,
+          -0.012908775015272878
+        ]
+      ]
+    },
+    {
+      "id": "VHF0038",
+      "name": "Adductor brevis (right)",
+      "conceptId": "VHF:right-AdductorBrevis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3018184,
+      "normals": 3032644,
+      "indices": 3039876,
+      "vertexCount": 1205,
+      "indexCount": 7218,
+      "bounds": [
+        [
+          -0.15317981885019,
+          0.6682585576657741,
+          -0.08777829322784231
+        ],
+        [
+          -0.057060437341622305,
+          0.7741578275808026,
+          -0.019287267456236323
+        ]
+      ]
+    },
+    {
+      "id": "VHF0039",
+      "name": "Adductor longus (right)",
+      "conceptId": "VHF:right-AdductorLongus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3068748,
+      "normals": 3085728,
+      "indices": 3094220,
+      "vertexCount": 1415,
+      "indexCount": 8478,
+      "bounds": [
+        [
+          -0.12397978936660053,
+          0.574399435056955,
+          -0.07578959385202921
+        ],
+        [
+          -0.06633280704646854,
+          0.7752451947214711,
+          -0.010342378960106202
+        ]
+      ]
+    },
+    {
+      "id": "VHF0040",
+      "name": "Adductor magnus (right)",
+      "conceptId": "VHF:right-AdductorMagnus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3128132,
+      "normals": 3169904,
+      "indices": 3190792,
+      "vertexCount": 3481,
+      "indexCount": 20874,
+      "bounds": [
+        [
+          -0.15551343644598586,
+          0.501534639141435,
+          -0.12392657755586123
+        ],
+        [
+          -0.06530578530180603,
+          0.7674333409701083,
+          -0.03680973648895591
+        ]
+      ]
+    },
+    {
+      "id": "VHF0041",
+      "name": "Biceps femoris long head (right)",
+      "conceptId": "VHF:right-BicepsFemorisLongHead",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3274288,
+      "normals": 3297316,
+      "indices": 3308832,
+      "vertexCount": 1919,
+      "indexCount": 11502,
+      "bounds": [
+        [
+          -0.1592727667898402,
+          0.47687985839274627,
+          -0.14713015110958994
+        ],
+        [
+          -0.1143497367020862,
+          0.7148111080036028,
+          -0.09699964256485749
+        ]
+      ]
+    },
+    {
+      "id": "VHF0042",
+      "name": "Biceps femoris short head (right)",
+      "conceptId": "VHF:right-BicepsFemorisShortHead",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3354840,
+      "normals": 3369504,
+      "indices": 3376836,
+      "vertexCount": 1222,
+      "indexCount": 7320,
+      "bounds": [
+        [
+          -0.1575410065008735,
+          0.4115371700067961,
+          -0.12470423716195855
+        ],
+        [
+          -0.12773733556886108,
+          0.6227484581253528,
+          -0.07142883289232227
+        ]
+      ]
+    },
+    {
+      "id": "VHF0043",
+      "name": "Gastrocnemius medial (right)",
+      "conceptId": "VHF:right-GastrocnemiusMedial",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3406116,
+      "normals": 3431316,
+      "indices": 3443916,
+      "vertexCount": 2100,
+      "indexCount": 12588,
+      "bounds": [
+        [
+          -0.12030307815257851,
+          0.25955241566210124,
+          -0.1509409476387767
+        ],
+        [
+          -0.062183803831409146,
+          0.4682701626295669,
+          -0.07819566223921831
+        ]
+      ]
+    },
+    {
+      "id": "VHF0044",
+      "name": "Gracilis (right)",
+      "conceptId": "VHF:right-Gracilis",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3494268,
+      "normals": 3511464,
+      "indices": 3520064,
+      "vertexCount": 1433,
+      "indexCount": 8586,
+      "bounds": [
+        [
+          -0.08322261785275692,
+          0.4893088555969608,
+          -0.11078384057428392
+        ],
+        [
+          -0.05952830377226387,
+          0.752259772594861,
+          -0.032931894130573125
+        ]
+      ]
+    },
+    {
+      "id": "VHF0045",
+      "name": "Plantaris (right)",
+      "conceptId": "VHF:right-Plantaris",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3554408,
+      "normals": 3560660,
+      "indices": 3563788,
+      "vertexCount": 521,
+      "indexCount": 3114,
+      "bounds": [
+        [
+          -0.15533754505100766,
+          0.3956498351738944,
+          -0.11965104269551569
+        ],
+        [
+          -0.11452305449000494,
+          0.45883207006186777,
+          -0.08249888819151246
+        ]
+      ]
+    },
+    {
+      "id": "VHF0046",
+      "name": "Popliteus (right)",
+      "conceptId": "VHF:right-Popliteus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3576244,
+      "normals": 3582316,
+      "indices": 3585352,
+      "vertexCount": 506,
+      "indexCount": 3024,
+      "bounds": [
+        [
+          -0.12827665998631638,
+          0.3348720949717098,
+          -0.11279436516719143
+        ],
+        [
+          -0.0964881943340275,
+          0.4099151054697405,
+          -0.08415587471213254
+        ]
+      ]
+    },
+    {
+      "id": "VHF0047",
+      "name": "Rectus femoris (right)",
+      "conceptId": "VHF:right-RectusFemoris",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3597448,
+      "normals": 3617656,
+      "indices": 3627760,
+      "vertexCount": 1684,
+      "indexCount": 10092,
+      "bounds": [
+        [
+          -0.1763847723221496,
+          0.5410156598735446,
+          -0.0368291656485526
+        ],
+        [
+          -0.12225386261924959,
+          0.8189729697363928,
+          -0.007027619068165902
+        ]
+      ]
+    },
+    {
+      "id": "VHF0048",
+      "name": "Sartorius (right)",
+      "conceptId": "VHF:right-Sartorius",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3668128,
+      "normals": 3693916,
+      "indices": 3706812,
+      "vertexCount": 2149,
+      "indexCount": 12882,
+      "bounds": [
+        [
+          -0.16373063936189397,
+          0.40807402614876737,
+          -0.10473837585435425
+        ],
+        [
+          -0.06548627674703139,
+          0.8502833327978585,
+          -0.0021316221672417757
+        ]
+      ]
+    },
+    {
+      "id": "VHF0049",
+      "name": "Semimembranosus (right)",
+      "conceptId": "VHF:right-Semimembranosus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3758340,
+      "normals": 3784584,
+      "indices": 3797708,
+      "vertexCount": 2187,
+      "indexCount": 13110,
+      "bounds": [
+        [
+          -0.12103442561490513,
+          0.4368539984124159,
+          -0.14047913204665813
+        ],
+        [
+          -0.0717816270912443,
+          0.698811001922038,
+          -0.08033344480113536
+        ]
+      ]
+    },
+    {
+      "id": "VHF0050",
+      "name": "Semitendinosus (right)",
+      "conceptId": "VHF:right-Semitendonosus",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3850148,
+      "normals": 3868268,
+      "indices": 3877328,
+      "vertexCount": 1510,
+      "indexCount": 9048,
+      "bounds": [
+        [
+          -0.1314879187476949,
+          0.4861895373135492,
+          -0.14318665504248063
+        ],
+        [
+          -0.09752538461081534,
+          0.7480263947739519,
+          -0.10574073285591506
+        ]
+      ]
+    },
+    {
+      "id": "VHF0051",
+      "name": "Vastus intermedius (right)",
+      "conceptId": "VHF:right-VastusIntermedius",
+      "system": "donor-muscle",
+      "chunk": 13,
+      "positions": 3913520,
+      "normals": 3960620,
+      "indices": 3984172,
+      "vertexCount": 3925,
+      "indexCount": 23538,
+      "bounds": [
+        [
+          -0.1815865212470696,
+          0.456043955396254,
+          -0.11301335176974853
+        ],
+        [
+          -0.12097801447240014,
+          0.762000197412359,
+          -0.03157651353602875
+        ]
+      ]
+    },
+    {
+      "id": "VHF0052",
+      "name": "Vastus lateralis (right)",
+      "conceptId": "VHF:right-VastusLateralis",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 0,
+      "normals": 53784,
+      "indices": 80676,
+      "vertexCount": 4482,
+      "indexCount": 26880,
+      "bounds": [
+        [
+          -0.20242281200358697,
+          0.45470491708548255,
+          -0.1135865725048279
+        ],
+        [
+          -0.14374590264389947,
+          0.7850813126895062,
+          -0.016284221495520168
+        ]
+      ]
+    },
+    {
+      "id": "VHF0053",
+      "name": "Vastus medialis (right)",
+      "conceptId": "VHF:right-VastusMedialis",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 188196,
+      "normals": 220368,
+      "indices": 236456,
+      "vertexCount": 2681,
+      "indexCount": 16074,
+      "bounds": [
+        [
+          -0.15207877261273378,
+          0.4459457556180829,
+          -0.07423822690616377
+        ],
+        [
+          -0.07800948985617279,
+          0.7379715323112674,
+          -0.021132644192571937
+        ]
+      ]
+    },
+    {
+      "id": "VHF0054",
+      "name": "Extensor digitorum longus (right)",
+      "conceptId": "VHF:right-ExtensorDigitorumLongus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 300752,
+      "normals": 313868,
+      "indices": 320428,
+      "vertexCount": 1093,
+      "indexCount": 6546,
+      "bounds": [
+        [
+          -0.19082005002660446,
+          0.08580902949964594,
+          -0.11502540893580665
+        ],
+        [
+          -0.1439243705045073,
+          0.37835184876098243,
+          -0.08571713469706
+        ]
+      ]
+    },
+    {
+      "id": "VHF0055",
+      "name": "Extensor hallucis longus (right)",
+      "conceptId": "VHF:right-ExtensorHallucisLongus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 346612,
+      "normals": 351820,
+      "indices": 354424,
+      "vertexCount": 434,
+      "indexCount": 2592,
+      "bounds": [
+        [
+          -0.1659589975804881,
+          0.09271895201422226,
+          -0.1137199452599651
+        ],
+        [
+          -0.14111576737026837,
+          0.26551078508170517,
+          -0.08216930146644247
+        ]
+      ]
+    },
+    {
+      "id": "VHF0056",
+      "name": "Flexor digitorum longus (right)",
+      "conceptId": "VHF:right-FlexorDigitorumLongus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 364792,
+      "normals": 373108,
+      "indices": 377268,
+      "vertexCount": 693,
+      "indexCount": 4146,
+      "bounds": [
+        [
+          -0.1453316021680368,
+          0.09133271434043538,
+          -0.11234198435335735
+        ],
+        [
+          -0.10240538768782109,
+          0.3244306438484164,
+          -0.08752288967954686
+        ]
+      ]
+    },
+    {
+      "id": "VHF0057",
+      "name": "Flexor hallucis longus (right)",
+      "conceptId": "VHF:right-FlexorHallucisLongus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 393852,
+      "normals": 405852,
+      "indices": 411852,
+      "vertexCount": 1000,
+      "indexCount": 5988,
+      "bounds": [
+        [
+          -0.16220176818167437,
+          0.08678440422165554,
+          -0.13407040125088976
+        ],
+        [
+          -0.1114634333571774,
+          0.2848481828942116,
+          -0.10581215877825195
+        ]
+      ]
+    },
+    {
+      "id": "VHF0058",
+      "name": "Gastrocnemius lateral (right)",
+      "conceptId": "VHF:right-GastrocnemiusLateral",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 435804,
+      "normals": 451716,
+      "indices": 459672,
+      "vertexCount": 1326,
+      "indexCount": 7944,
+      "bounds": [
+        [
+          -0.1782712022815,
+          0.26269901019362024,
+          -0.15800487867345597
+        ],
+        [
+          -0.12291443137104668,
+          0.45006459907586455,
+          -0.10184882579380605
+        ]
+      ]
+    },
+    {
+      "id": "VHF0059",
+      "name": "Peroneus longus (right)",
+      "conceptId": "VHF:right-PeroneusLongus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 491448,
+      "normals": 513252,
+      "indices": 524156,
+      "vertexCount": 1817,
+      "indexCount": 10890,
+      "bounds": [
+        [
+          -0.19531584496384807,
+          0.07786535688870358,
+          -0.141376339888526
+        ],
+        [
+          -0.1241558860335577,
+          0.3957771019048526,
+          -0.09131996234810247
+        ]
+      ]
+    },
+    {
+      "id": "VHF0060",
+      "name": "Soleus (right)",
+      "conceptId": "VHF:right-Soleus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 567716,
+      "normals": 605432,
+      "indices": 624292,
+      "vertexCount": 3143,
+      "indexCount": 18846,
+      "bounds": [
+        [
+          -0.18605088011501353,
+          0.10992095899810206,
+          -0.15207028557012003
+        ],
+        [
+          -0.1057575388097291,
+          0.3969638815724942,
+          -0.07705048345230237
+        ]
+      ]
+    },
+    {
+      "id": "VHF0061",
+      "name": "Tibialis anterior (right)",
+      "conceptId": "VHF:right-TibialisAnterior",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 699676,
+      "normals": 715384,
+      "indices": 723240,
+      "vertexCount": 1309,
+      "indexCount": 7842,
+      "bounds": [
+        [
+          -0.18919043310769984,
+          0.11628872305526566,
+          -0.1049915807475178
+        ],
+        [
+          -0.14069685420515804,
+          0.38327126918333615,
+          -0.0667664491963319
+        ]
+      ]
+    },
+    {
+      "id": "VHF0062",
+      "name": "Tibialis posterior (right)",
+      "conceptId": "VHF:right-TibialisPosterior",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 754608,
+      "normals": 767760,
+      "indices": 774336,
+      "vertexCount": 1096,
+      "indexCount": 6564,
+      "bounds": [
+        [
+          -0.17265260648276598,
+          0.14984309968562567,
+          -0.11832542246592198
+        ],
+        [
+          -0.13405502040851897,
+          0.373051727255568,
+          -0.0868228382949614
+        ]
+      ]
+    },
+    {
+      "id": "VHF0063",
+      "name": "Gluteus maximus (right)",
+      "conceptId": "VHF:right-GluteusMaximus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 800592,
+      "normals": 864540,
+      "indices": 896516,
+      "vertexCount": 5329,
+      "indexCount": 31962,
+      "bounds": [
+        [
+          -0.19198897100611167,
+          0.6744434831712023,
+          -0.17637496318702062
+        ],
+        [
+          -0.03065313674048864,
+          0.9276238349058124,
+          -0.09595025446119293
+        ]
+      ]
+    },
+    {
+      "id": "VHF0064",
+      "name": "Gluteus medius (right)",
+      "conceptId": "VHF:right-GluteusMedius",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1024364,
+      "normals": 1058912,
+      "indices": 1076188,
+      "vertexCount": 2879,
+      "indexCount": 17262,
+      "bounds": [
+        [
+          -0.18944074515113396,
+          0.7738775924087792,
+          -0.13728066584474818
+        ],
+        [
+          -0.09468880550598557,
+          0.9507311262784961,
+          -0.030287800574858526
+        ]
+      ]
+    },
+    {
+      "id": "VHF0065",
+      "name": "Gluteus minimus (right)",
+      "conceptId": "VHF:right-GluteusMinimus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1145236,
+      "normals": 1166260,
+      "indices": 1176772,
+      "vertexCount": 1752,
+      "indexCount": 10500,
+      "bounds": [
+        [
+          -0.16752035265742682,
+          0.7894377603921768,
+          -0.1089646892988329
+        ],
+        [
+          -0.09615482626922678,
+          0.9150914777216459,
+          -0.021740793046471807
+        ]
+      ]
+    },
+    {
+      "id": "VHF0066",
+      "name": "Iliacus (right)",
+      "conceptId": "VHF:right-Illiacus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1218772,
+      "normals": 1245892,
+      "indices": 1259452,
+      "vertexCount": 2260,
+      "indexCount": 13548,
+      "bounds": [
+        [
+          -0.14510049509408163,
+          0.72595885823419,
+          -0.1028155757175262
+        ],
+        [
+          -0.07428256460539717,
+          0.94586431155866,
+          -0.009541935736591678
+        ]
+      ]
+    },
+    {
+      "id": "VHF0067",
+      "name": "Inferior gemellus (right)",
+      "conceptId": "VHF:right-InferiorGemellus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1313644,
+      "normals": 1319200,
+      "indices": 1321980,
+      "vertexCount": 463,
+      "indexCount": 2766,
+      "bounds": [
+        [
+          -0.14033972822575347,
+          0.7876605510408778,
+          -0.12042099622884311
+        ],
+        [
+          -0.09870803754264457,
+          0.8063899064427253,
+          -0.09539502656307802
+        ]
+      ]
+    },
+    {
+      "id": "VHF0068",
+      "name": "Obturator externus (right)",
+      "conceptId": "VHF:right-ObturatorExternus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1333044,
+      "normals": 1353444,
+      "indices": 1363644,
+      "vertexCount": 1700,
+      "indexCount": 10188,
+      "bounds": [
+        [
+          -0.13402418783627656,
+          0.7519549226251673,
+          -0.0912928273158371
+        ],
+        [
+          -0.03895459702361104,
+          0.7935763962778929,
+          -0.025030338313803524
+        ]
+      ]
+    },
+    {
+      "id": "VHF0069",
+      "name": "Obturator internus (right)",
+      "conceptId": "VHF:right-ObturatorInternus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1404396,
+      "normals": 1438080,
+      "indices": 1454924,
+      "vertexCount": 2807,
+      "indexCount": 16830,
+      "bounds": [
+        [
+          -0.09167798205847577,
+          0.7586683117158318,
+          -0.12387281378897824
+        ],
+        [
+          -0.046524616408695874,
+          0.8590069358842032,
+          -0.04521626680320662
+        ]
+      ]
+    },
+    {
+      "id": "VHF0070",
+      "name": "Pectineus (right)",
+      "conceptId": "VHF:right-Pectineus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1522244,
+      "normals": 1531088,
+      "indices": 1535512,
+      "vertexCount": 737,
+      "indexCount": 4410,
+      "bounds": [
+        [
+          -0.12577959825239582,
+          0.7312700522273207,
+          -0.08399937555742121
+        ],
+        [
+          -0.05629794455076065,
+          0.8264149782519684,
+          -0.015621715072556719
+        ]
+      ]
+    },
+    {
+      "id": "VHF0071",
+      "name": "Piriformis (right)",
+      "conceptId": "VHF:right-Piriformis",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1553152,
+      "normals": 1561996,
+      "indices": 1566420,
+      "vertexCount": 737,
+      "indexCount": 4410,
+      "bounds": [
+        [
+          -0.11692949574736933,
+          0.8192312364734207,
+          -0.1559103128777956
+        ],
+        [
+          -0.028438872372615664,
+          0.8836230856896868,
+          -0.10772722842913446
+        ]
+      ]
+    },
+    {
+      "id": "VHF0072",
+      "name": "Psoas major (right)",
+      "conceptId": "VHF:right-PsoasMajor",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1584060,
+      "normals": 1607520,
+      "indices": 1619252,
+      "vertexCount": 1955,
+      "indexCount": 11718,
+      "bounds": [
+        [
+          -0.10364470966901662,
+          0.7894877992217043,
+          -0.12719024047054855
+        ],
+        [
+          -0.03121421173430483,
+          1.099080314798154,
+          -0.024954418392251043
+        ]
+      ]
+    },
+    {
+      "id": "VHF0073",
+      "name": "Quadratus femoris (right)",
+      "conceptId": "VHF:right-QuadratisFemoris",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1666124,
+      "normals": 1757420,
+      "indices": 1803068,
+      "vertexCount": 7608,
+      "indexCount": 45636,
+      "bounds": [
+        [
+          -0.1501333057834573,
+          0.7396131807608614,
+          -0.11490223033831831
+        ],
+        [
+          -0.08593410298345305,
+          0.7998141395203553,
+          -0.0826499889663258
+        ]
+      ]
+    },
+    {
+      "id": "VHF0074",
+      "name": "Superior gemellus (right)",
+      "conceptId": "VHF:right-SuperiorGemellus",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 1985612,
+      "normals": 1989896,
+      "indices": 1992040,
+      "vertexCount": 357,
+      "indexCount": 2130,
+      "bounds": [
+        [
+          -0.14410599643786393,
+          0.7964593837488607,
+          -0.1088145420360625
+        ],
+        [
+          -0.10391496858716565,
+          0.8125516989894473,
+          -0.08611500865307065
+        ]
+      ]
+    },
+    {
+      "id": "VHF0075",
+      "name": "Tensor fasciae latae (right)",
+      "conceptId": "VHF:right-TensorFasciaeLatae",
+      "system": "donor-muscle",
+      "chunk": 14,
+      "positions": 2000560,
+      "normals": 2012896,
+      "indices": 2019064,
+      "vertexCount": 1028,
+      "indexCount": 6156,
+      "bounds": [
+        [
+          -0.19104857337222436,
+          0.7287740809433992,
+          -0.06851254246379229
+        ],
+        [
+          -0.14122762509508124,
+          0.8695650673661266,
+          -0.014974810868683908
+        ]
+      ]
+    }
+  ]
+}

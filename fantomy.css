@@ -1,0 +1,113 @@
+/* Fantomy. Keep layer controls and all dialogs usable without scrolling the document. */
+:root{color-scheme:dark;--ink:#e9f3fc;--muted:#9eb6cb;--line:#2a435b;--cyan:#79d8ff;--bg:#0c1727;--panel:#101f32;--tile:#162a40;--safe:max(8px,env(safe-area-inset-bottom));font:15px/1.4 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+[hidden],#atlas4 [hidden]{display:none!important}
+#atlas4,#landing8,#viewport4{background:var(--bg);color:var(--ink)}
+#atlas4{height:100vh;height:100dvh;overflow:hidden}
+#atlas4 .vbar{min-height:52px;padding:max(4px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 4px max(12px,env(safe-area-inset-left));background:var(--panel);border-bottom:1px solid var(--line);gap:8px}
+.vbar strong{font:600 19px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:-.6px;display:flex;align-items:center;gap:7px}
+.vbar strong img{width:25px;height:25px}
+#atlas4:has(#landing8:not([hidden])) .vbar{background:transparent;border-color:transparent}
+#atlas4:has(#landing8:not([hidden])) .vbar strong{display:none}
+#bar5{display:flex;gap:4px}
+button,select,input,.vbar button,#atlas4 .vbar select,#exit6{background:var(--tile);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px;transition:background-color .16s,border-color .16s,color .16s,scale .12s,opacity .16s;min-height:40px;max-width:100%}
+.vbar button{width:44px;height:44px;background:transparent;border-color:transparent;display:grid;place-items:center}
+button svg{width:21px;height:21px;pointer-events:none;flex-shrink:0}
+input::placeholder{color:var(--muted)}
+input[type=checkbox],input[type=range]{min-height:0;accent-color:var(--cyan)}
+input[type=checkbox]{width:18px;height:18px;flex:none}
+select{white-space:nowrap;text-overflow:ellipsis}
+button:disabled{opacity:.4}
+button:enabled:active,#results4 button:active{scale:.97;background:#254969;border-color:var(--cyan)}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+button[aria-pressed=true],#results4 button[aria-current=true],.modes5 button.active{background:#1d405a;color:#a5e6ff;border-color:#437494}
+a,summary{color:var(--cyan);cursor:pointer}
+#landing8{padding:0 16px max(50px,env(safe-area-inset-bottom));min-height:0;overflow:auto;overscroll-behavior:contain}
+#landing8>div{width:min(286px,100%);text-align:center;padding:12px 0;border:none;margin:auto}
+#landing8 .mark{width:76px;height:76px;display:block;margin:0 auto 12px}
+#landing8 h1{font:600 36px/1.1 "Segoe UI",system-ui,sans-serif;color:var(--ink);letter-spacing:-1.6px}
+#landing8 p{color:var(--muted);font-size:14px;margin:8px auto 24px;line-height:1.5;text-wrap:balance}
+#landing8>div>div{display:grid;gap:9px}
+#landing8 button{display:flex;align-items:center;justify-content:flex-start;gap:14px;min-height:48px;font-weight:500;font-size:15px;margin:0;padding:10px 16px;text-align:left}
+#landing8 button svg{color:var(--cyan)}
+#landing8 :is(#startStudy8,#startQuiz8)::after{content:"";width:7px;height:7px;border-top:1.5px solid var(--muted);border-right:1.5px solid var(--muted);transform:rotate(45deg);margin-left:auto}
+#landing8 button:not(#startStudy8,#startQuiz8){justify-content:center;background:transparent;border-color:transparent;font-size:14px;color:var(--cyan);min-height:44px;padding:6px}
+#landing8 small{margin:0;color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+#landing8 small:empty{display:none}
+#landing8 small+button{color:var(--muted)!important;font-size:13px!important}
+@keyframes arrive{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:no-preference){
+ #landing8 .mark,#landing8 h1,#landing8 p,#landing8>div>div,#desk4{animation:arrive .21s ease-out backwards}
+ #landing8 h1,#landing8 p{animation-delay:35ms}#landing8>div>div{animation-delay:65ms}
+}
+#left4,#right4,dialog,#cut6,#msg4,#question9{background:var(--panel);border:1px solid var(--line);color:var(--ink);font-size:14px;scrollbar-color:#395570 transparent;scrollbar-width:thin}
+#left4,#right4{width:clamp(270px,23vw,360px);padding:14px;border-width:0 1px 0 0;overscroll-behavior:contain}
+#right4{border-width:0 0 0 1px;overflow-wrap:anywhere}
+#left4>*{flex-shrink:0;min-width:0}
+#left4 #results4{min-height:130px;flex:1 0 130px}
+#left4 .modes5 button{flex:1;padding:8px 4px}
+#results4 button{border-color:var(--line);padding:10px 6px}
+#left4 label,#count4,#info4 p,dialog .stats,#guide8 p,#source9{color:var(--muted);font-weight:400}
+#bodyLayers5{gap:2px;flex-direction:column}
+#bodyLayers5 label,#info4 label{display:flex;align-items:center;min-height:34px;gap:5px;cursor:pointer}
+#info4 h2,dialog h2{font:600 21px/1.25 "Segoe UI",system-ui,sans-serif;letter-spacing:-.4px}
+#info4 button{max-width:96%}
+#guide8>*{margin-bottom:6px}#guide8 summary{padding:8px 0}
+#viewport4{background:#0b1625;overflow:hidden}
+#model4 canvas{touch-action:none;display:block}
+#msg4{max-width:calc(100% - 148px);font-size:13px;text-align:center}
+#tools4{background:#101f32ed;padding:5px;border-radius:14px;border:1px solid var(--line);bottom:var(--safe);gap:3px;max-width:97%;max-height:39%;overflow:auto;scrollbar-width:thin}
+#tools4 button,#close4,#exit6,#cut6 select{min-height:42px;min-width:40px}
+#tools4 button{display:grid;place-items:center;border-color:transparent;background-color:transparent}
+#tools4 button[aria-pressed=true]{color:var(--cyan);background:#1c3951}
+#tools4 button:disabled{display:none}
+#tools4 #next4,#exam4{color:var(--cyan);border-color:#3c647e}
+#cut6{bottom:80px;max-width:92%;z-index:2}
+#cut6 input{vertical-align:middle;min-height:36px}
+dialog{border-radius:16px;width:min(380px,94vw);padding:20px;max-height:88dvh;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#030b16b5}
+dialog button{margin:3px}dialog label{margin-bottom:12px}
+#closeMenu9{position:sticky;bottom:0;z-index:1;background:#214964;color:white}#left4 #scene4:disabled{opacity:.7}#left4 #scene4{font-weight:500}#question9{position:absolute;inset:auto auto 76px 50%;transform:translateX(-50%);width:min(96%,540px);max-height:44%;overflow:auto;border-radius:12px;padding:10px;z-index:1}
+#question9>div{display:flex;flex-wrap:wrap;gap:5px}
+#question9 button,#question9 input{flex:1 1 45%;font-size:14px;min-width:0;overflow-wrap:anywhere}
+#question9 input{font-size:16px}
+@media(hover:hover) and (pointer:fine){
+ button:enabled:hover,#results4 button:hover,#tools4 button:enabled:hover,#landing8 button:enabled:hover,.vbar button:hover{background:#203c56;color:#dbf5ff;border-color:#477493}
+ summary:hover,a:hover{color:white}
+}
+@media(max-width:850px),(max-height:500px){
+ #atlas4 .vbar{padding-inline:max(6px,env(safe-area-inset-left)) max(6px,env(safe-area-inset-right))}
+ #left4,#right4{position:absolute;top:0;bottom:0;max-height:100%;height:auto;box-shadow:0 4px 22px #020b1680}
+ #left4:not([hidden]){left:0;width:min(340px,90vw);max-height:100%;padding:12px 12px var(--safe) max(12px,env(safe-area-inset-left))}
+ #left4 button,#left4 select,#left4 label:has(input),#right4 button,dialog button,#tools4 button{min-height:44px}
+ #left4 input[type=search],#left4 input[type=text],dialog input,select{font-size:16px}
+ #right4{inset:auto 0 0;width:100%;max-width:100%;height:32%;max-height:76%;padding:6px 14px var(--safe);border-width:1px 0 0;border-radius:16px 16px 0 0;animation:none}
+ #right4.expanded8{height:66%}.handle8{display:block;min-width:60px;margin:auto!important;touch-action:none;padding:2px}
+ #info4 h2{margin-top:4px}
+ #tools4{max-width:calc(100% - 12px);padding:3px;gap:0;max-height:104px}
+ #tools4 button{min-width:44px;padding:5px}
+ #desk4:has(#right4:not([hidden])) #tools4{bottom:33%;max-height:min(25%,104px)}
+ #desk4:has(#right4:not([hidden])) #model4{bottom:min(58%,calc(33% + 104px))}
+ #desk4:has(#right4.expanded8:not([hidden])) #model4{bottom:66%}
+ #desk4:has(#right4:not([hidden])) #cut6{bottom:min(58%,calc(33% + 106px))}
+ #desk4:has(#right4.expanded8:not([hidden])) #cut6{bottom:66%}
+ #desk4:has(#right4.expanded8:not([hidden])) #tools4{display:none}
+ #msg4{top:6px;max-width:calc(100% - 76px);left:8px;transform:none}
+ #cube8{width:50px;height:50px}#orient8{top:60px;right:6px;max-width:58px}
+ #cut6{bottom:118px}
+ #question9{bottom:66px}#viewport4:has(#question9:not([hidden])) #msg4{font-size:12px}#guide8{overflow:auto}#left4 .modes5{flex-wrap:wrap}
+ #viewport4:has(#question9:not([hidden])) #tools4 button:not(#next4,#minus4,#plus4,#dot4){display:none}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #landing8{padding-bottom:8px}
+ #landing8>div{width:min(530px,99%);display:grid;grid-template-columns:1fr 1.2fr;column-gap:24px;align-items:center;align-content:center;padding:0}
+ #landing8 .mark{width:54px;height:54px;margin-bottom:4px;align-self:end}
+ #landing8 h1{font-size:28px}#landing8 p{margin:4px auto;font-size:12px;align-self:start}
+ #landing8>div>div{grid-area:1/2/4/3;gap:2px}
+ #landing8 button{min-height:44px;padding-block:6px}
+ #right4,#right4.expanded8{left:auto;top:0;bottom:0;max-height:100%;height:100%;width:min(330px,55%);border-radius:0}
+ .handle8{display:none}#desk4:has(#right4:not([hidden])) #tools4{display:none}
+ #desk4:has(#right4:not([hidden])) #model4,#desk4:has(#right4.expanded8:not([hidden])) #model4{bottom:0;right:min(330px,55%)}
+ #desk4:has(#right4:not([hidden])) #cut6,#desk4:has(#right4.expanded8:not([hidden])) #cut6{bottom:8px;left:23%;max-width:42%}
+ #question9{max-height:48%}
+}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

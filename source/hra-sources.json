@@ -1,0 +1,370 @@
+{
+  "ovaryR9": {
+    "file": "VH_F_Ovary_R.glb",
+    "version": "v1.1",
+    "gitBlob": "9af44606e833b9dd3a035e2a1d5698ae001302fd",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ovary-female-right/v1.1/raw/VH_F_Ovary_R.glb",
+    "doi": "https://doi.org/10.48539/HBM453.QTZX.449",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "repro8"
+  },
+  "tubeR9": {
+    "file": "VH_F_Fallopian_Tube_R.glb",
+    "version": "v1.1",
+    "gitBlob": "d653750c7bd1a112a6c9ed6f51be59cd2a6bc2a8",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/fallopian-tube-female-right/v1.1/raw/VH_F_Fallopian_Tube_R.glb",
+    "doi": "https://doi.org/10.48539/HBM875.FCDP.878",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "repro8"
+  },
+  "kidneyR9": {
+    "file": "VH_F_Kidney_R.glb",
+    "version": "v1.2",
+    "gitBlob": "f2dc4787682c1b355f17674a6069dd21001f896a",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/kidney-female-right/v1.2/raw/VH_F_Kidney_R.glb",
+    "doi": "https://doi.org/10.48539/HBM487.ZGCW.688",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "heartF9": {
+    "file": "VH_F_Heart.glb",
+    "version": "v1.2",
+    "gitBlob": "7e4709ac174f4f43bedb80ed488fdcb62d02aac3",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/heart-female/v1.2/raw/VH_F_Heart.glb",
+    "doi": "https://doi.org/10.48539/HBM384.VWVH.465",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "hipF9": {
+    "file": "VH_F_Pelvis.glb",
+    "version": "v1.2",
+    "gitBlob": "eb6e1ae3743c1d30250f2771e7185b4324b217e5",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/pelvis-female/v1.2/raw/VH_F_Pelvis.glb",
+    "doi": "https://doi.org/10.48539/HBM427.CCRP.887",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "bone"
+  },
+  "kneeFL9": {
+    "file": "VH_F_Knee_L.glb",
+    "version": "v1.1",
+    "gitBlob": "93a0754dfc8888aeb1dd94eb78c0f186b1ff190c",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/knee-female-left/v1.1/raw/VH_F_Knee_L.glb",
+    "doi": "https://doi.org/10.48539/HBM445.ZKHR.632",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "joints6"
+  },
+  "kneeFR9": {
+    "file": "VH_F_Knee_R.glb",
+    "version": "v1.1",
+    "gitBlob": "21c6783356b10448f2b53405fb9df3b0945f3c89",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/knee-female-right/v1.1/raw/VH_F_Knee_R.glb",
+    "doi": "https://doi.org/10.48539/HBM983.RDXQ.667",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "joints6"
+  },
+  "ureterFL9": {
+    "file": "VH_F_Ureter_L.glb",
+    "version": "v1.1",
+    "gitBlob": "6d1b5084eef08232a519e53cd244cf8f0f030483",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ureter-female-left/v1.1/raw/VH_F_Ureter_L.glb",
+    "doi": "https://doi.org/10.48539/HBM923.WCQQ.623",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "ureterFR9": {
+    "file": "VH_F_Ureter_R.glb",
+    "version": "v1.1",
+    "gitBlob": "e7cf8de3a1afbe4dc44bb736922a38079278398f",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/ureter-female-right/v1.1/raw/VH_F_Ureter_R.glb",
+    "doi": "https://doi.org/10.48539/HBM669.RFNC.442",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "bladderF9": {
+    "file": "VH_F_Urinary_Bladder.glb",
+    "version": "v1.1",
+    "gitBlob": "fb121cf1c9c6b3a1deddb1640120cd0dd7929d7c",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/urinary-bladder-female/v1.1/raw/VH_F_Urinary_Bladder.glb",
+    "doi": "https://doi.org/10.48539/HBM235.KQNP.897",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "spleenF9": {
+    "file": "VH_F_Spleen.glb",
+    "version": "v1.1",
+    "gitBlob": "129176e30a2270ec59406bc44d2a4b9ad62f8eb8",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/spleen-female/v1.1/raw/VH_F_Spleen.glb",
+    "doi": "https://doi.org/10.48539/HBM763.BRDT.574",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "thymusF9": {
+    "file": "VH_F_Thymus.glb",
+    "version": "v1.1",
+    "gitBlob": "6ad44331b3570cee681be2974e382413a79ba8dd",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/thymus-female/v1.1/raw/VH_F_Thymus.glb",
+    "doi": "https://doi.org/10.48539/HBM225.QSQG.238",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "sternF9": {
+    "file": "3d-vh-f-sternum.glb",
+    "version": "v1.0",
+    "gitBlob": "360a73c7ec96176eaa492ca782cff13abcd07de9",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/sternum-female/v1.0/raw/3d-vh-f-sternum.glb",
+    "doi": "https://doi.org/10.48539/HBM669.VLNS.645",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "bone"
+  },
+  "manubriumF9": {
+    "file": "3d-vh-f-manubrium.glb",
+    "version": "v1.0",
+    "gitBlob": "b11fb5048ef4f08b079e4e08b9ed9aff2cc376ca",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/manubrium-female/v1.0/raw/3d-vh-f-manubrium.glb",
+    "doi": "https://doi.org/10.48539/HBM668.VJNV.946",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "bone"
+  },
+  "skinM9": {
+    "file": "VH_M_Skin.glb",
+    "version": "v1.1",
+    "gitBlob": "b8ea75987e1c5079ef4249ad58206ce561e3bed7",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/skin-male/v1.1/raw/VH_M_Skin.glb",
+    "doi": "https://doi.org/10.48539/HBM592.CTHB.237",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "skin8"
+  },
+  "lungM9": {
+    "file": "VH_M_Lung.glb",
+    "version": "v1.2",
+    "gitBlob": "80262031f1f90abfd1287ce70aa1290657d68087",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/lung-male/v1.2/raw/VH_M_Lung.glb",
+    "doi": "https://doi.org/10.48539/HBM787.FWXN.723",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "resp6"
+  },
+  "vesselsF9": {
+    "file": "VH_F_Blood_Vasculature.glb",
+    "version": "v1.1",
+    "gitBlob": "035a8e3b2057a06bd7189ac848b70b986cf6b11e",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/blood-vasculature-female/v1.1/raw/VH_F_Blood_Vasculature.glb",
+    "doi": "https://doi.org/10.48539/HBM542.RNFN.859",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "vessel"
+  },
+  "eyeR9": {
+    "file": "VH_F_Eye_R.glb",
+    "version": "v1.1",
+    "gitBlob": "6d07e686c58a8ce6104131829d98e2068ca7d44f",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/eye-female-right/v1.1/raw/VH_F_Eye_R.glb",
+    "doi": "https://doi.org/10.48539/HBM276.NWLC.455",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "heartM9": {
+    "file": "VH_M_Heart.glb",
+    "version": "v1.2",
+    "gitBlob": "7efc2cf858b4434249a48c6f104842e1662c9043",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/heart-male/v1.2/raw/VH_M_Heart.glb",
+    "doi": "https://doi.org/10.48539/HBM373.VSTV.568",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "breastFL9": {
+    "file": "3d-vh-f-mammary-gland-l.glb",
+    "version": "v1.0",
+    "gitBlob": "0f43f1cf44e179a7e00b2ab6fe1399e0360ab95e",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/mammary-gland-female-left/v1.0/raw/3d-vh-f-mammary-gland-l.glb",
+    "doi": "https://doi.org/10.48539/HBM378.VWZG.633",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "breast9"
+  },
+  "breastFR9": {
+    "file": "3d-vh-f-mammary-gland-r.glb",
+    "version": "v1.0",
+    "gitBlob": "720c8cb9edfe1276843e4a972e2b34069f065170",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/mammary-gland-female-right/v1.0/raw/3d-vh-f-mammary-gland-r.glb",
+    "doi": "https://doi.org/10.48539/HBM989.SNHP.535",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "breast9"
+  },
+  "brainF9": {
+    "file": "3d-vh-f-allen-brain.glb",
+    "version": "v1.3",
+    "gitBlob": "46be1ef8f30b42b1bda45efc909d09badc2c1013",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/brain-female/v1.3/raw/3d-vh-f-allen-brain.glb",
+    "doi": "https://doi.org/10.48539/HBM425.NDKM.969",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "nerve"
+  },
+  "hipM9": {
+    "file": "VH_M_Pelvis.glb",
+    "version": "v1.2",
+    "gitBlob": "395bebeaa1313225704b1786aa433243b66e1652",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/pelvis-male/v1.2/raw/VH_M_Pelvis.glb",
+    "doi": "https://doi.org/10.48539/HBM893.QGJK.978",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "bone"
+  },
+  "vesselsM9": {
+    "file": "VH_M_Blood_Vasculature.glb",
+    "version": "v1.1",
+    "gitBlob": "b717228fb1f1d65e8c9909561d0a47d953d15a10",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/blood-vasculature-male/v1.1/raw/VH_M_Blood_Vasculature.glb",
+    "doi": "https://doi.org/10.48539/HBM624.HZFZ.385",
+    "authors": [
+      "Kristen Browne"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "vessel"
+  },
+  "kidneyML9": {
+    "file": "VH_M_Kidney_L.glb",
+    "version": "v1.2",
+    "gitBlob": "b243680fe62520242cabfa55a8d29a57dac5dcb7",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/kidney-male-left/v1.2/raw/VH_M_Kidney_L.glb",
+    "doi": "https://doi.org/10.48539/HBM562.JGPS.244",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "kidneyMR9": {
+    "file": "VH_M_Kidney_R.glb",
+    "version": "v1.2",
+    "gitBlob": "5c3330722f238d480571aff608411c9404d33b83",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/kidney-male-right/v1.2/raw/VH_M_Kidney_R.glb",
+    "doi": "https://doi.org/10.48539/HBM272.ZVPQ.979",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "kneeML9": {
+    "file": "VH_M_Knee_L.glb",
+    "version": "v1.1",
+    "gitBlob": "7cb498a6dd0f01cebe59ca26aa7d7888835782f7",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/knee-male-left/v1.1/raw/VH_M_Knee_L.glb",
+    "doi": "https://doi.org/10.48539/HBM592.GGXG.842",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "joints6"
+  }
+}
