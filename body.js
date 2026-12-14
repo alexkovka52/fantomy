@@ -7,7 +7,13 @@ labels10({
  preset11:'Комбинации слоёв|Combinații de straturi|Layer presets',
  organs11:'Внутренние органы|Organe interne|Internal organs',
  detail11:'Органы в теле|Organe în corp|Organs in context',
- frame11:'Общий вид|Vedere generală|General view',
+ frame11:'Скелет, мышцы и сосуды|Schelet, mușchi și vase|Skeleton, muscles and vessels',
+ show12:'Показать всё|Arată tot|Show all',
+ lungs12:'Лёгкие и гортань|Plămâni și laringe|Lungs and larynx',
+ colon12:'Толстая кишка|Intestinul gros|Large intestine',
+ ovaries12:'Оба яичника|Ambele ovare|Both ovaries',
+ pelvis12:'Яичники, трубы и матка|Ovare, trompe și uter|Ovaries, tubes and uterus',
+ sample12:'Кишка представлена референсной моделью. Форма и положение условны.|Intestinul este un model de referință. Forma și poziția sunt orientative.|The intestine is a reference model. Shape and position are illustrative.',
  separate11:'Два пространственно независимых вида. Слои между ними не совмещаются.|Două vederi independente. Straturile nu se suprapun între ele.|Two independent views. Layers cannot be combined across views.',
  save11:'Сохранить вид|Salvează vederea|Save view',
  fade11:'Полупрозрачность|Semitransparență|Translucency',
@@ -21,6 +27,7 @@ const native11=new Map(),system11=new Map(),fade11=new Set(),depths11=new Map();
 const base11={bone:'skeletal',muscle:'muscular',joints6:'joints6',tendon:'tendon6',vessel:'cardio6',nerve:'neuro6',resp6:'resp6',repro8:'reprod6',skin8:'skin6',breast9:'skin6'};
 function classify11(e,layer){
  const n=index.get(e.id)?.original||e.original||e.en||'';
+ if(['large','colonM12','omentumF12','omentumM12'].includes(e.g))return 'digestive6';
  if(layer==='repro8')return 'reprod6';
  if(/adrenal gland|pituitary gland|pineal body/i.test(n))return 'endo6';
  if(/hepatic biliary|hepatic duct|cystic duct|pancreatic duct|taenia (libera|mesocolica|omentalis)|appendix|ileocecal|mesocolon|sublingual gland|submandibular gland|^tongue$|^lip$|pharyngeal raphe|pterygomandibular raphe/i.test(n))return 'digestive6';
@@ -89,6 +96,21 @@ function depthAt11(k,id){
 function reset11(){
  active11=null;fade11.clear();depths11.clear();hidden4.clear();resetClip6();
 }
+// The public overview always rebuilds the native set, even after Clear or Solo.
+// Explicit preset/state restoration bypasses this entry point.
+async function openOverview12(frame=window.body10==='f'?'f':'h'){
+ if(state4.quiz)return;
+ if(resting8)enter8(false);
+ stopStudy10();reset11();filter10.value='all10';onlyFav4=false;
+ state4.mode='overview';state4.key='archive';state4.id=null;
+ layers5.clear();useSex8(frame);layers5.clear();
+ for(const k of Object.keys(pool5))if(!(frame==='m'&&k==='repro8'))layers5.add(k);
+ // HRA skin is a translucent outline. BP skin is opaque and optional.
+ const ids=[...native11.get(frame).keys()].filter(id=>frame!=='m'||!['skin6','reprod6'].includes(system11.get(id)));
+ active11={frame,ids:new Set(ids)};
+ return oldOpen11();
+}
+overviewButton5.onclick=()=>openOverview12();
 const oldOpen11=openBody5;
 openBody5=function(){reset11();return oldOpen11()};
 const oldSave11=snapshot8,oldRestore11=restore8;
@@ -131,9 +153,7 @@ function controls11(){
  const shown=new Set(overview5().map(e=>e.id));
  if(sex8!=='f'){
    const switcher=button4(tr(sex8==='m'?'detail11':'frame11'),()=>{
-     reset11();layers5.clear();useSex8(sex8==='m'?'h':'m');
-     for(const k of ['organ','bone','resp6','muscle'])if(pool5[k])layers5.add(k);
-     return openBody5();
+     return openOverview12(sex8==='m'?'h':'m');
    });
    box.append(switcher,el10('small',tr('separate11')));
  }
@@ -141,9 +161,21 @@ function controls11(){
  presets.add(new Option(tr('preset11'),''));
  const actions=new Map();
  function add(key,fn,label=tr(key)){actions.set(key,fn);presets.add(new Option(label,key))}
- add('all10',()=>select11(()=>true));
+ add('all10',()=>select11(()=>true),tr('show12'));
  add('clear9',()=>select11(()=>false));
- add('default10',()=>{layers5.clear();useSex8(sex8);for(const k of ['organ','bone','muscle','resp6'])if(pool5[k])layers5.add(k);return openBody5()});
+ add('default10',()=>openOverview12(sex8));
+ if(sex8!=='m'){
+   const subset=(label,keys)=>{
+     const ids=keys.flatMap(k=>detailGroups[k].ids);
+     if(ids.every(id=>frame.has(id)))add(label,()=>{reset11();return apply11(ids,true)});
+   };
+   subset('lungs12',sex8==='f'?['lung','larynxF10']:['lungM9','larynxM10']);
+   subset('colon12',[sex8==='f'?'large':'colonM12']);
+   if(sex8==='f'){
+     subset('ovaries12',['ovary','ovaryR9']);
+     subset('pelvis12',['uterus','ovary','ovaryR9','tube','tubeR9']);
+   }
+ }
  const combos={skeletal:['skeletal'],muscular:['muscular'],both:['skeletal','muscular'],joints6:['joints6'],organs11,internal:['skeletal',...organs11],neuro6:['neuro6'],nerves:['skeletal','neuro6'],lymph6:['lymph6','lymphoid11']};
  for(const [key,keys] of Object.entries(combos)){
    if(!keys.some(k=>rows.has(k))||keys[0]==='skeletal'&&keys.length>1&&(!rows.has('skeletal')||!keys.slice(1).some(k=>rows.has(k))))continue;
@@ -157,7 +189,9 @@ function controls11(){
  if(rows.has('skeletal')&&[...frame.values()].some(vessels))add('vascular',()=>select11(e=>vessels(e)||system11.get(e.id)==='skeletal'),tr('skeletal')+' + '+tr('vessel'));
  add('complex',()=>select11(e=>vessels(e)||[...organs11,'neuro6'].includes(system11.get(e.id))),['organs11','vessel','neuro6'].map(tr).join(' + '));
  presets.onchange=()=>actions.get(presets.value)?.();
- box.append(presets);
+ const show=button4(tr('show12'),()=>select11(()=>true));show.id='show12';
+ box.append(show,presets);
+ if([...shown].some(id=>['large','colonM12'].includes(frame.get(id)?.g)))box.append(el10('small',tr('sample12')));
  const regions=el10('select');regions.id='areas11';regions.ariaLabel=tr('allRegions');
  regions.add(new Option(tr('allRegions'),''));
  const areaItems=new Map();
@@ -228,7 +262,7 @@ const legacySync11=window.syncTools6;
 window.syncTools6=function(){
  legacySync11();
  if(state4.mode==='overview'&&!state4.quiz)sectionButton6.disabled=false;
- if(detailGroups[model4(state4.id)?.g]?.detachedCartilage)bottom6.disabled=true;
+ if(model4(state4.id)?.g==='node'||detailGroups[model4(state4.id)?.g]?.detachedCartilage)bottom6.disabled=true;
  angles11.forEach((a,i)=>{a.ariaLabel=tr(i?'el11':'az11');a.hidden=direction6.value!=='oblique11'});
 };
 // Clip only the submitted surfaces. No synthetic closing faces or tissue.

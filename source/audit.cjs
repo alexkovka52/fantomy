@@ -140,29 +140,31 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
    rows.push([sys,ref.length||'—',ids.length,checked.size?ids.filter(i=>checked.has(i.id)).length:'—',...['bp','m','f','vhf'].map(s=>ids.filter(e=>e.sex===s).length),ids.filter(e=>e.ru&&e.ro&&e.en&&e.la).length,ids.filter(e=>e.exam).length,0,ref.length?ref.filter(t=>!matched.has(+t[0])).length:'—']);
  }
  const overview={models:seen.size,scenes:Object.keys(data.groups).length,rendered:checked.size,reference:terms.length,localizationQueue:queue.length-1,exam:data.items.filter(e=>e.exam).length,pairs:pairs.length-1,paired:pairs.filter(x=>x.at(-1)==='both').length,body:Object.fromEntries(Object.entries(data.pools).map(([k,v])=>[k,new Set(Object.values(v).flat()).size])),problems};
- const previousQueue=queue.slice(1).filter(row=>!row[3]?.endsWith('11'));
+ const previousQueue=queue.slice(1).filter(row=>!/(11|12)$/.test(row[3]));
  const incoming=data.items.filter(e=>e.group?.endsWith('11'));
  if(incoming.length!==10||incoming.some(e=>!e.en||!e.ru||!e.ro||!e.la&&e.exam))problems.push('V11 labels or eligibility');
+ const added=data.items.filter(e=>e.group?.endsWith('12'));
+ if(added.length!==30||added.some(e=>!e.en||!layers.has(e.id)||e.exam))problems.push('new organ coverage');
  if(overview.exam<1585||previousQueue.length>2039||previousQueue.filter(row=>!String(row[3]).endsWith('10')).length>2011||overview.paired<964)problems.push('exam, language or pairing regression');
  const vhf=data.items.filter(e=>e.sex==='vhf');
  if(vhf.length!==76||vhf.some(e=>layers.has(e.id)||!e.exam))problems.push('VHF incomplete or mixed with overview');
- if(overview.body.bp<2217||overview.body.m<498||overview.body.f<832)problems.push('missing overview meshes');
+ if(overview.body.bp<2217||overview.body.m<527||overview.body.f<843)problems.push('missing overview meshes');
  console.log(JSON.stringify(overview));
  if(!process.argv.includes('--quick')){
   const write=(f,arr)=>save(f+'.tsv',arr.map(textRow).join('\n')+'\n');
-  write('V11-systems',rows);write('V11-translations',queue);write('V11-pairs',pairs);
-  write('V11-gaps',[['id','issue'],...issues]);
+  write('V12-systems',rows);write('V12-translations',queue);write('V12-pairs',pairs);
+  write('V12-gaps',[['id','issue'],...issues]);
   const links=new Map();
   for(const e of data.items)if(e.term){
     if(!links.has(+e.term))links.set(+e.term,[]);
     links.get(+e.term).push(e.id);
   }
-  write('V11-reference',[['TA2 ID','section','matching mesh IDs','mapping status'],...terms.map(([id])=>{
+  write('V12-reference',[['TA2 ID','section','matching mesh IDs','mapping status'],...terms.map(([id])=>{
     const ids=links.get(+id)||[];
     return [id,classify(+id),ids.join(','),ids.length?'candidate':'unresolved'];
   })]);
-  write('V11-coverage',[['id','source','body layers','webgl','exam','pointer','anatomical points','label status'],...data.items.map(e=>[e.id,e.sex,layers.get(e.id)?.join(',')||'-',checked.has(e.id),e.exam,'surface only',0,e.review])]);
-  save('V11-summary.json',JSON.stringify(overview,null,2)+'\n');
+  write('V12-coverage',[['id','source','body layers','webgl','exam','pointer','anatomical points','label status'],...data.items.map(e=>[e.id,e.sex,layers.get(e.id)?.join(',')||'-',checked.has(e.id),e.exam,'surface only',0,e.review])]);
+  save('V12-summary.json',JSON.stringify(overview,null,2)+'\n');
  }
  if(seen.size<3634||overview.scenes<140||problems.length)process.exitCode=1;
  }finally{await b.close()}

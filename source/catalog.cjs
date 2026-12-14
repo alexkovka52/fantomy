@@ -44,7 +44,7 @@ const root=path.resolve(__dirname,'..');
     for(const body of ['m','f']){
       window.body10=body;
       for(const k of ['left','right'])check(detailGroups[k+body+'9'].ids.length===10,'lung '+body+k);
-      check(taxonomy6.reprod6.filter(sceneAllowed10).every(k=>body==='m'?k==='male':k!=='male'),'sex '+body);
+      check(taxonomy6.reprod6.filter(sceneAllowed10).every(k=>body==='m'?['male','prostateM12'].includes(k):!['male','prostateM12'].includes(k)),'sex '+body);
       for(const [term,expected] of [['сердце','heart'],['left kidney','kidney'],['правое лёгкое','right'],['plamanul drept','right'],['pulmo dexter','right']]){
          const found=find10(term).filter(r=>r.r.terms.has(fold10(term)));
          check(found.filter(r=>!r.r.parentOnly).length===1&&found[0].body===body&&found[0].k.startsWith(expected),term+' '+body+' '+found.map(x=>x.k));
@@ -59,11 +59,25 @@ const root=path.resolve(__dirname,'..');
       check(detailGroups[key].ids.every(id=>side10(model4(id))===side),'laterality '+key);
     const queries=['femur','гортань','venă','musculus','бедренная кость','pulmo dexter','heart','femru'];
     const ms=queries.map(q=>{const t=performance.now();find10(q);return +(performance.now()-t).toFixed(1)});
-    return {issues,rows,meshes:universe4.length,withName:indexed.length,terms:catalogue10.size,ms};
+    const inventory=universe4.map(e=>{
+      const r=byMesh10.get(e.id),body=forBody10(e);
+      const frame=[...native11].find(([,items])=>items.has(e.id))?.[0];
+      const status=frame?'overview':e.detached?'separate: VHF registration unverified':
+         e.g==='node'?'separate: node without registration':detailGroups[e.g]?.detachedCartilage?
+         'separate: aggregate cartilage already present':'unclassified';
+      check(status!=='unclassified','no registration decision '+e.id);
+      return [e.id,r.key,body,frame||'-',system11.get(e.id)||systems10.get(e.g)||'-',
+        e.en||e.original||'-',status,r.parentOnly?'group':'direct',
+        ...['ru','ro','en','la'].map(l=>Number(!!e[l])),Number(dEligible(e)),e.review9||'legacy'];
+    });
+    return {issues,rows,inventory,meshes:universe4.length,withName:indexed.length,terms:catalogue10.size,ms};
   });
-  const {rows,...summary}=result;console.log(JSON.stringify({...summary,concepts:rows.length,paired:rows.filter(r=>r[1]!=='-'&&r[7]!=='-').length}));
+  const {rows,inventory,...summary}=result;console.log(JSON.stringify({...summary,concepts:rows.length,paired:rows.filter(r=>r[1]!=='-'&&r[7]!=='-').length}));
+  if(process.argv.includes('--report'))fs.writeFileSync(path.join(root,'audit','V12-inventory.tsv'),
+    [['mesh','concept','body','space','system','name','registration','index','ru','ro','en','la','exam','review'],...inventory]
+      .map(row=>row.map(x=>String(x).replace(/[\t\r\n]/g,' ')).join('\t')).join('\n')+'\n');
   const fields=['geometry','overview','exam','languages','children','search'];
-  if(process.argv.includes('--report'))fs.writeFileSync(path.join(root,'audit','V11-concepts.tsv'),
+  if(process.argv.includes('--report'))fs.writeFileSync(path.join(root,'audit','V12-concepts.tsv'),
     [['concept',...['m','f'].flatMap(s=>fields.map(k=>s+'_'+k)),'comparison'],...rows].map(r=>r.join('\t')).join('\n')+'\n');
   assert.deepEqual(result.issues,[]);
   await p.evaluate(async()=>{

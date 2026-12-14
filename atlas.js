@@ -121,6 +121,21 @@ for(const sex of ['F','M']){
  hraTitles9['adipose'+sex+'11']='skin6|abd7|Подкожный жир живота · участки|Țesut adipos subcutanat abdominal · regiuni|Abdominal subcutaneous fat · regions|Tela subcutanea abdominis';
  hraTitles9['mainbronchus'+sex+'11']='resp6|thorax7|Хрящи главных бронхов|Cartilajele bronhiilor principale|Main bronchial cartilages|Cartilagines bronchiales';
 }
+// The legacy SBU filename does not encode the spatial frame. Its ten
+// nodes all declare #VHFemaleOrgans and match the pinned v1.2 GLB.
+Object.assign(detailGroups.large,{sex:'f',frame:'f'});
+for(const id of detailGroups.large.ids){
+ femaleIds8.add(id);femalePools8.organ.set(id,model4(id));
+}
+detailGroups.node.sex='f';
+for(const id of detailGroups.large.ids)model4(id).tint9=[.76,.49,.43];
+
+Object.assign(hraTitles9,{
+ colonM12:'digestive6|abd7|Толстая кишка|Intestinul gros|Large intestine|Intestinum crassum',
+ omentumF12:'digestive6|abd7|Сальник|Oment|Omentum|Omentum',
+ omentumM12:'digestive6|abd7|Сальник|Oment|Omentum|Omentum',
+ prostateM12:'reprod6|pelvis7|Предстательная железа и протоки|Prostata și ductele|Prostate and ducts|Prostata'
+});
 Object.assign(detailItems,hra9[1]);
 for(const [key,g] of Object.entries(hra9[0])){
  register9(key,g,hraTitles9[key]);
@@ -136,6 +151,10 @@ for(const [key,g] of Object.entries(hra9[0])){
    if(g.layer==='vessel')vesselIds6.add(id);
  }
 }
+register9('limbsF12',{
+ ids:universe4.filter(e=>e.detached&&e.sourceId?.startsWith('VHF:')).map(e=>e.id),
+ sex:'f',frame:'f',detached:true,file:'Visible Human Female',ref:detailGroups.vhf_thigh_left.ref
+},'muscular|lower|Мышцы обеих нижних конечностей|Mușchii ambelor membre inferioare|Muscles of both lower limbs|Musculi membrorum inferiorum');
 for(const id of detailGroups.knee.ids)humanMale9.joints6.set(id,model4(id));
 femalePools8.resp6??=new Map();
 for(const id of detailGroups.lung.ids){
@@ -200,7 +219,7 @@ const verifiedTerms10=new Map();
 for(const e of universe4)if(e.en&&e.ru&&e.ro&&e.la&&e.ontology?.includes(':')&&e.review9!=='conflict'&&e.review9!=='candidate'){
  verifiedTerms10.set(e.ontology+'|'+e.en.toLowerCase(),e);
 }
-for(const e of universe4)if(e.g?.endsWith('10')){
+for(const e of universe4)if(e.g?.endsWith('10')||e.g==='colonM12'){
  if(e.g.startsWith('intervertebraldisk'))labelDisc10(e);
  const term=verifiedTerms10.get(e.ontology+'|'+e.en?.toLowerCase());
  if(term&&!e.ru)Object.assign(e,{ru:term.ru,ro:term.ro,la:term.la,termSource:term.termSource,review9:'editorial'});
@@ -219,6 +238,28 @@ for(const e of Object.values(hra9[1]))if(e.g.endsWith('11')){
  };
  const pair=descriptions[e.en];
  if(pair)Object.assign(e,{ru:pair[0],ro:pair[1],review9:'candidate',termSource:'HRA label, editorial translation'});
+}
+for(const key of ['ovary','ovaryR9'])for(const id of detailGroups[key].ids)model4(id).tint9=[.88,.69,.46];
+const prostateLabels12=[
+ 'Левый семявыносящий проток|Canal deferent stâng','Правый семявыносящий проток|Canal deferent drept',
+ 'Семенной пузырёк|Veziculă seminală','Семявыбрасывающий проток|Canal ejaculator',
+ 'Предстательная маточка|Utricul prostatic','Семенной холмик|Colicul seminal',
+ 'Проток простаты|Duct prostatic','Проток простаты|Duct prostatic',
+ 'Верхушка простаты|Vârful prostatei','Основание простаты|Baza prostatei',
+ ...['Периферическая зона простаты|Zona periferică a prostatei','Переходная зона простаты|Zona de tranziție a prostatei','Центральная зона простаты|Zona centrală a prostatei','Передняя фиброзно-мышечная строма простаты|Stroma fibromusculară anterioară a prostatei'].flatMap(x=>[x,x])
+];
+for(const e of Object.values(hra9[1]))if(e.g.endsWith('12')){
+ if(e.g==='colonM12'){
+   e.tint9=[.76,.49,.43];
+   const source=detailGroups.large.ids.map(model4).find(x=>x.en?.toLowerCase()===e.en.toLowerCase()&&x.ontology===e.ontology);
+   if(source)Object.assign(e,{ru:source.ru,ro:source.ro,la:source.la});
+ }else if(e.g==='prostateM12'){
+   const n=Number(e.id.split('_')[1]),[ru,ro]=prostateLabels12[n].split('|');
+   const side=e.node.endsWith('_L')?'l':e.node.endsWith('_R')?'r':'';
+   const suffix=side&&n>1;
+   Object.assign(e,{side,ru:ru+(suffix?side==='l'?' · слева':' · справа':''),ro:ro+(suffix?side==='l'?' · stânga':' · dreapta':'')});
+ }else Object.assign(e,{ru:'Сальник',ro:'Oment',la:'Omentum'});
+ e.review9='candidate';
 }
 label9('bones','Кости|Oase|Bones|Ossa');
 label9('heart','Сердце · детали клапанов и мышц|Inimă · detalii valvulare și musculare|Heart · valve and muscle details|Cor · valvae et musculi');
@@ -269,7 +310,7 @@ function icon9(button,key,label=''){
 }
 const note9=document.createElement('small'),muscles9=button4('',()=>{
  const female=window.body10==='f';regional7=false;sys5.value='muscular';filtered5(false);
- if(female)scene4('vhf_thigh_left');else filtered5(true);
+ if(female)scene4('limbsF12');else filtered5(true);
  refresh5();
 }),clear9=button4('',()=>{layers5.clear();state4.id=null;panel4();refresh5();list4();render4(false)});
 note9.id='source9';layersBox5.after(clear9,note9,muscles9);
@@ -347,7 +388,12 @@ selector8.onchange=async()=>{
  if(state4.quiz)return;
  window.body10=selector8.value;save4('body10',window.body10);
  const y=yaw,p=pitch,z=viewScale;
- state4.run++;visible=[];free8();layers5.clear();useSex8(selector8.value);
+ state4.run++;visible=[];free8();layers5.clear();
+ if(window.openOverview12){
+   await openOverview12();
+   return;
+ }
+ useSex8(selector8.value);
  for(const k of ['bone','organ',sex8==='m'?'muscle':'resp6'])if(pool5[k])layers5.add(k);
  const frame=sex8;await openBody5();
  if(frame!==sex8||resting8)return;

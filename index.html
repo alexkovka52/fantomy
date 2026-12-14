@@ -86,10 +86,12 @@ async function decode(id){
   const points=[anchor];
  const labelAnchors=points.map(i=>Array.from(verts.subarray(i*3,i*3+3)));
  const short=nv<=65535, indexed=short||!!gl.getExtension('OES_element_index_uint');
- const vertexCount=indexed?nv:ni,flat=new Float32Array((vertexCount+points.length)*6);
+ // Keep positions and landmark coordinates at source precision. Only lighting normals use SNORM8.
+ const vertexCount=indexed?nv:ni,flat=new Float32Array((vertexCount+points.length)*4);
+ const lighting=new Int8Array(flat.buffer);
  for(let i=0;i<nv;i++){const a=i*3,d=Math.hypot(normals[a],normals[a+1],normals[a+2])||1;for(let k=0;k<3;k++)normals[a+k]/=d}
- for(let i=0;i<vertexCount;i++){const a=(indexed?i:faces[i])*3;for(let k=0;k<3;k++){flat[i*6+k]=verts[a+k];flat[i*6+k+3]=normals[a+k]}}
- labelAnchors.forEach((v,i)=>flat.set(v,(vertexCount+i)*6));
+ for(let i=0;i<vertexCount;i++){const a=(indexed?i:faces[i])*3;for(let k=0;k<3;k++){flat[i*4+k]=verts[a+k];lighting[i*16+12+k]=Math.round(normals[a+k]*127)}}
+ labelAnchors.forEach((v,i)=>flat.set(v,(vertexCount+i)*4));
  const buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,flat,gl.STATIC_DRAW);
  let elements=null,bytes4=flat.byteLength;const type=short?gl.UNSIGNED_SHORT:gl.UNSIGNED_INT;
  if(indexed){elements=gl.createBuffer();const data=short?new Uint16Array(faces):faces;bytes4+=data.byteLength;gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,elements);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,data,gl.STATIC_DRAW)}
@@ -111,7 +113,7 @@ function initGL10(){
 }
 function fit(which=visible){const loaded=which.map(e=>geo.get(e.id)).filter(Boolean);if(!loaded.length){draw();return}
  const low=[0,1,2].map(k=>Math.min(...loaded.map(g=>g.lo[k]))),high=[0,1,2].map(k=>Math.max(...loaded.map(g=>g.hi[k])));
- origin=low.map((x,k)=>(x+high[k])/2);extent=Math.max(1,Math.hypot(...low.map((x,k)=>high[k]-x))*.54);viewScale=1;draw()}
+ origin=low.map((x,k)=>(x+high[k])/2);extent=Math.max(1,Math.hypot(...low.map((x,k)=>high[k]-x))*.54);if(window.fitExtent12)extent=fitExtent12(low,high,extent);viewScale=1;draw()}
 function draw(picking=false){if(!gl)return;const ratio=pixel4(),w=Math.max(1,Math.round(canvas.clientWidth*ratio)),h=Math.max(1,Math.round(canvas.clientHeight*ratio));if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
  gl.uniform1f(uni.clipY,detail&&detail.slice<100&&detail.limits?detail.limits[1]-(detail.limits[1]-detail.limits[0])*detail.slice/100:-30000);if(window.clipPlane6)gl.uniform4fv(uni.section6,window.clipPlane6);gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  gl.uniform3fv(uni.origin,origin);gl.uniform4f(uni.rot,Math.cos(yaw),Math.sin(yaw),Math.cos(pitch),Math.sin(pitch));
@@ -124,9 +126,9 @@ function draw(picking=false){if(!gl)return;const ratio=pixel4(),w=Math.max(1,Mat
  const chosen=examState?.current?examState.type!=='find'&&examState.current.id===e.id:sel?.id===e.id;
  const skinFade=!picking&&window.skinFade8&&isSkin9(e)&&visible.length>1;const faded=!picking&&!chosen&&window.faded11?.(e.id);if(skinFade||faded){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}const translucent=skinFade||faded||transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,skinFade?.16:faded?.23:translucent?opacity:1);
   gl.uniform3fv(uni.color,picking?[(code&255)/255,(code>>8)/255,0]:detail?dTint(e):chosen?[.22,.78,1]:(e.tint9||colors[e.layer]||dTint(e)));
- gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);if(g.elements){gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.elements);gl.drawElements(gl.TRIANGLES,g.count,g.type,0)}else gl.drawArrays(gl.TRIANGLES,0,g.count)});gl.depthMask(true);gl.disable(gl.BLEND);
+ gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,16,0);gl.vertexAttribPointer(attr.normal,3,gl.BYTE,true,16,12);if(g.elements){gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.elements);gl.drawElements(gl.TRIANGLES,g.count,g.type,0)}else gl.drawArrays(gl.TRIANGLES,0,g.count)});gl.depthMask(true);gl.disable(gl.BLEND);
  const target=examState?.type==='visual'?examState.current:null;
- if(target&&!picking&&visible.includes(target)&&geo.has(target.id)){const g=geo.get(target.id);gl.uniform1i(uni.marker,1);gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);gl.drawArrays(gl.POINTS,g.count,1);gl.uniform1i(uni.marker,0)} if(!window.quizActive9)dots4(picking); }
+ if(target&&!picking&&visible.includes(target)&&geo.has(target.id)){const g=geo.get(target.id);gl.uniform1i(uni.marker,1);gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,16,0);gl.vertexAttribPointer(attr.normal,3,gl.BYTE,true,16,12);gl.drawArrays(gl.POINTS,g.marker4,1);gl.uniform1i(uni.marker,0)} if(!window.quizActive9)dots4(picking); }
 function hit(x,y){return pickRegion10(x,y)}
 let drag=null;canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,ox:e.clientX,oy:e.clientY,moved:false};canvas.setPointerCapture(e.pointerId)};
 canvas.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.moved||=Math.hypot(e.clientX-drag.ox,e.clientY-drag.oy)>4;if(drag.moved){yaw+=dx*.009;pitch=Math.max(-1.5,Math.min(1.5,pitch+dy*.009));draw()}drag.x=e.clientX;drag.y=e.clientY};
@@ -320,7 +322,7 @@ function dLabels(){if(!detail||!gl||paintingLabels)return;paintingLabels=true;
  gl.uniform1i(uni.marker,1);gl.uniform1i(uni.pick,1);gl.uniform1f(uni.alpha,1);gl.depthMask(false);gl.uniform3f(uni.color,1,0,1);
  for(const e of sql){const g=geo.get(e.id);if(!g||detail.test&&!detail.test.order.includes(e.id))continue;for(const [an,point] of g.labelAnchors.entries()){const p=point.map((v,k)=>v-origin[k]),ax=p[0]*Math.cos(yaw)-p[1]*Math.sin(yaw),ay=p[0]*Math.sin(yaw)+p[1]*Math.cos(yaw),az=p[2]*Math.cos(pitch)-ay*Math.sin(pitch);
  const nx=ax*viewScale/extent*Math.min(1,h/w),ny=az*viewScale/extent*Math.min(1,w/h);if(Math.abs(nx)>.98||Math.abs(ny)>.98)continue;
- gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(attr.normal,3,gl.FLOAT,false,24,12);gl.drawArrays(gl.POINTS,g.count+an,1);
+ gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,16,0);gl.vertexAttribPointer(attr.normal,3,gl.BYTE,true,16,12);gl.drawArrays(gl.POINTS,g.marker4+an,1);
  const rgba=new Uint8Array(4);gl.readPixels(Math.floor((nx+1)*w/2),Math.floor((ny+1)*h/2),1,1,gl.RGBA,gl.UNSIGNED_BYTE,rgba);if(rgba[0]!==255||rgba[2]!==255)continue;
  const x=(nx+1)*rect.width/2,y=(1-ny)*rect.height/2;
  const label=detail.test?String(detail.test.order.indexOf(e.id)+1):dName(e,detail.lang);

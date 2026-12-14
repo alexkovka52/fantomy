@@ -47,10 +47,12 @@ const stats={engine:'Chrome / SwiftShader',sizes:[],timings:{},errors:[]};
    $('locale4').value='ru';$('locale4').onchange({target:$('locale4')});
    for(const frame of ['m','f']){
      const t=performance.now();selector8.value=frame;await selector8.onchange();gl.finish();
-     check(visible.length&&visible.every(e=>geo.has(e.id))&&!visible.some(e=>pool5.repro8?.has(e.id)),'defaults '+frame);
-     if(frame!=='m')check(visible.filter(e=>/bronchopulmonary/.test(e.node)).length===20,'lung count '+frame);
+     check(visible.length&&visible.every(e=>geo.has(e.id)&&forBody10(e)===frame),'defaults '+frame);
+     check(visible.some(e=>e.g===(frame==='m'?'prostateM12':'ovaryR9')),'internal organs '+frame);
+     check(visible.filter(e=>/bronchopulmonary/.test(e.node)).length===20,'lung count '+frame);
      timing[frame]={ms:Math.round(performance.now()-t),loaded:visible.length};
-     for(const layer of frame==='m'?['muscle','vessel','repro8']:frame==='f'?['repro8','vessel','nerve','bone']:['vessel','resp6']){
+     reset11();
+     for(const layer of ['repro8','vessel','nerve','bone','resp6']){
        const start=performance.now();layers5.clear();layers5.add(layer);await render4();gl.finish();
        check(visible.length===pool5[layer].size&&visible.every(e=>geo.has(e.id)),frame+layer);
        timing[frame+layer]={ms:Math.round(performance.now()-start),loaded:visible.length};

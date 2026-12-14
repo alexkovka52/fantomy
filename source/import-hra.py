@@ -1,6 +1,6 @@
 """Import pinned HRA GLB meshes into lazy offline bundles. Python 3.10+ and numpy.
 Run python source/import-hra.py [cache-dir] from the repository. Includes the WebGL audit.
-Only glTF basis/units and lossless compression change. Reject transformed nodes.
+Only glTF basis/units and lossless compression change. Apply glTF node TRS.
 """
 import base64, gzip, hashlib, json, math, struct, sys, urllib.request, subprocess
 from pathlib import Path
@@ -81,8 +81,30 @@ def import_object(key, src):
     g = groups[key] = {**src, 'ids':[], 'sha':hashlib.sha256(data).hexdigest()}
     parts = {}
     bounds = []
-    for node in j['nodes']:
-        assert not any(k in node for k in ('translation','matrix','scale','rotation','skin'))
+    # Compose only the native glTF node transforms, parent first.
+    transforms = {}
+    def walk(i, parent):
+        node = j['nodes'][i]
+        if i in transforms or any(k in node for k in ('matrix','skin','weights')):
+            raise ValueError('Unsupported or instanced transformation')
+        q = np.array(node.get('rotation',[0,0,0,1]),dtype=float)
+        if not np.isclose(np.linalg.norm(q),1):
+            raise ValueError('Invalid rotation')
+        x,y,z,w = q / np.linalg.norm(q)
+        rotation = np.array([[1-2*(y*y+z*z),2*(x*y-w*z),2*(x*z+w*y)],
+                             [2*(x*y+w*z),1-2*(x*x+z*z),2*(y*z-w*x)],
+                             [2*(x*z-w*y),2*(y*z+w*x),1-2*(x*x+y*y)]])
+        local = np.eye(4)
+        local[:3,:3] = rotation @ np.diag(node.get('scale',[1,1,1]))
+        local[:3,3] = node.get('translation',[0,0,0])
+        if not np.isfinite(local).all() or np.linalg.det(local[:3,:3])<=0:
+            raise ValueError('Invalid native coordinates')
+        transforms[i] = parent @ local
+        for child in node.get('children',[]):
+            walk(child,transforms[i])
+    for i in j['scenes'][j.get('scene',0)]['nodes']:
+        walk(i,np.eye(4))
+    for i,node in enumerate(j['nodes']):
         if 'mesh' not in node:
             continue
         mesh = node['mesh']
@@ -91,6 +113,11 @@ def import_object(key, src):
         xyz = accessor(j,buf,pr['attributes']['POSITION'])
         faces = accessor(j,buf,pr['indices']).ravel().astype('<u4')
         assert np.isfinite(xyz).all() and 0<len(faces) and faces.max()<len(xyz) and len(faces)%3==0
+        matrix = transforms[i][:3]
+        transformed = not np.array_equal(matrix,np.eye(4)[:3])
+        if transformed:
+            x,y,z = xyz.astype(float).T
+            xyz = np.stack([a*x+b*y+c*z+d for a,b,c,d in matrix],axis=1)
         verts = np.stack((xyz[:,0],-xyz[:,2],xyz[:,1]),axis=1).astype('<f4')*1000
         raw = struct.pack('<II',len(verts),len(faces))+verts.tobytes()+faces.tobytes()
         code = base64.b64encode(gzip.compress(raw,compresslevel=6,mtime=0)).decode()
@@ -107,6 +134,8 @@ def import_object(key, src):
         items[ident] = dict(id=ident,node=node['name'],en=name,ontology=extras.get('ontologyid',''),
                             g=key,layer=src['layer'],sha=hashlib.sha256(raw).hexdigest(),
                             space=extras.get('source_spatial_entity',''),bounds=np.round(box.astype(float),2).tolist())
+        if transformed:
+            items[ident]['nativeTRS'] = matrix.tolist()
         g['ids'].append(ident)
         parts[ident] = code
     bundle(key,parts)
@@ -122,7 +151,7 @@ before = mode.read_bytes()
 try:
     mode.write_text('const localPacks9 = true;\n',encoding='ascii')
     subprocess.run(['node',str(root/'source/audit.cjs')],check=True)
-    for suite in ('catalog', 'body'):
+    for suite in ('catalog', 'body', 'overview'):
         subprocess.run(['node',str(root/'source'/f'{suite}.cjs'),'--report'],check=True)
 except BaseException:
     mode.write_bytes(before)

@@ -695,5 +695,59 @@
       "FMA:13144"
     ],
     "detachedCartilage": true
+  },
+  "omentumF12": {
+    "file": "3d-vh-f-omentum.glb",
+    "version": "v1.0",
+    "gitBlob": "a4f7d8ff0440136d1af1420f001017c1646ec977",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/omentum-female/v1.0/raw/3d-vh-f-omentum.glb",
+    "doi": "https://doi.org/10.48539/HBM636.GWRW.698",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ"
+  },
+  "omentumM12": {
+    "file": "3d-vh-m-omentum.glb",
+    "version": "v1.0",
+    "gitBlob": "6a9ba1491e98117aa7104d32dc8beab7f1f4d2a9",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/omentum-male/v1.0/raw/3d-vh-m-omentum.glb",
+    "doi": "https://doi.org/10.48539/HBM428.TMNG.749",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
+  },
+  "prostateM12": {
+    "file": "3d-vh-m-prostate.glb",
+    "version": "v1.2",
+    "gitBlob": "14ecc739c5f245c44a0f342ff00eac37b45381bf",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/prostate-male/v1.2/raw/3d-vh-m-prostate.glb",
+    "doi": "https://doi.org/10.48539/HBM545.CTNV.442",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "repro8"
+  },
+  "colonM12": {
+    "file": "3d-sbu-m-large-intestine.glb",
+    "version": "v1.3",
+    "gitBlob": "32961c11a2b6aee00ef4ed68721a039b5c98cf8c",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/3489e89d03ef443e3c017902b5776c0764853394/digital-objects/ref-organ/large-intestine-male/v1.3/raw/3d-sbu-m-large-intestine.glb",
+    "doi": "https://doi.org/10.48539/HBM487.ZKSN.693",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ"
   }
 }

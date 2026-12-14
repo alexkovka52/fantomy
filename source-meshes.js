@@ -96,6 +96,12 @@ async function officialMesh9(e){
   const xyz=new Float32Array(raw,8,3*v),src=positions.array;
   for(let i=0;i<v;i++){
     const j=i*positions.stride;
+    if(e.nativeTRS){
+      const matrix=e.nativeTRS;
+      const mm=k=>Math.fround(matrix[k][0]*src[j]+matrix[k][1]*src[j+1]+matrix[k][2]*src[j+2]+matrix[k][3])*1000;
+      xyz[3*i]=mm(0);xyz[3*i+1]=-mm(2);xyz[3*i+2]=mm(1);
+      continue;
+    }
     xyz[3*i]=src[j]*1000;
     xyz[3*i+1]=-src[j+2]*1000;
     xyz[3*i+2]=src[j+1]*1000;

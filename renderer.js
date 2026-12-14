@@ -16,8 +16,9 @@ function outside10(g,w,h,s){
 let markerState10;
 function drawMarkers10(){
  if(!state4.showDots||!visible.length)return;
- if(state4.mode==='overview'&&!state4.id)return;
- const selected=['overview','body'].includes(state4.mode)?state4.id:null;
+ const overview=state4.mode==='overview'||state4.key==='limbsF12';
+ if(overview&&!state4.id)return;
+ const selected=overview||state4.mode==='body'?state4.id:null;
  markerBuffer10??=gl.createBuffer();
  gl.bindBuffer(gl.ARRAY_BUFFER,markerBuffer10);
  if(markerState10?.objects!==visible||markerState10.selected!==selected||markerState10.loaded!==geo.size){
@@ -100,4 +101,18 @@ function order11(objects,transparent,picking){
    submitted11={objects,order,skin:window.skinFade8,fade};
  }
  return order;
+}
+
+// Fit the projected source bounds to the actual viewport once, on an explicit
+// refit. Opening the mobile drawer must not reset the camera or its origin.
+function fitExtent12(lo,hi,fallback){
+ const w=canvas.clientWidth,h=canvas.clientHeight;
+ if(!w||!h||resting8||state4.quiz||!(state4.mode==='overview'||state4.key==='limbsF12'))return fallback;
+ const [x,y,z]=hi.map((v,i)=>v-lo[i]);
+ const a=Math.abs(Math.cos(yaw)),b=Math.abs(Math.sin(yaw));
+ const width=x*a+y*b;
+ const height=z*Math.abs(Math.cos(pitch))+(x*b+y*a)*Math.abs(Math.sin(pitch));
+ const inset=h>440?64:42;
+ const scale=Math.max(width/(w*.91),height/Math.max(1,h-2*inset));
+ return Math.max(1,scale*Math.min(w,h)/2);
 }
