@@ -2,6 +2,14 @@
 Object.assign(i18n4,{
  oral15:'Полость рта|Cavitatea bucală|Oral cavity|Cavitas oris',
  pending15:'Перевод требует проверки. Только для изучения.|Traducerea necesită verificare. Doar pentru studiu.|Translation pending review. Study only.|Interpretatio recognoscenda. Ad studium tantum.',
+ questions15:'Язык вопросов|Limba întrebărilor|Question language|Lingua quaestionum',
+ answers15:'Язык ответов|Limba răspunsurilor|Answer language|Lingua responsorum',
+ sameLanguage15:'Как у вопросов|Ca la întrebări|Same as questions|Ut in quaestionibus',
+ area15:'Область|Regiune|Region|Regio',
+ timer15:'Показывать время|Afișează timpul|Show timer|Ostende tempus',
+ review15:'Разбор ошибок|Analiza greșelilor|Review mistakes|Revisio errorum',
+ results15:'Результаты|Rezultate|Results|Exitus',
+ again15:'Проверить ещё раз|Testează din nou|Test again|Iterum proba',
  advancedOptions15:'Параметры|Opțiuni|Options|Optiones',
  amount15:'Число вопросов|Număr de întrebări|Questions|Quaestiones',
  level15:'Сложность|Dificultate|Difficulty|Difficultas',
@@ -207,12 +215,15 @@ function setup13(){
  const count=select('count13',[10,20,30,50,100,0].map(n=>[n,n||tr('all13')]));
  const difficulty=select('level13',['mixed13','basic13','medium13','advanced13'].map(k=>[k,tr(k)]));
  const lang=select('lang13',languages4.map(k=>[k,k.toUpperCase()]));lang.value=lang4;
+ const answer=select('answer15',[['',tr('sameLanguage15')],...languages4.map(k=>[k,k.toUpperCase()])]);
+ const area=select('area15',[['',tr('allRegions')]]);
+ const timer=el10('input');timer.type='checkbox';timer.id='timer15';
  const info=el10('p'),start=button4(tr('start'),run),settings=el10('div');
  function field(label,control){
    const row=el10('label',tr(label));control.ariaLabel=tr(label);row.append(control);return row;
  }
  const optional=el10('details');optional.id='optional15';
- optional.append(el10('summary',tr('advancedOptions15')),field('scene',group),field('one9',item),field('level15',difficulty),field('language',lang));
+ optional.append(el10('summary',tr('advancedOptions15')),field('area15',area),field('scene',group),field('one9',item),field('level15',difficulty),field('questions15',lang),field('answers15',answer),field('timer15',timer));
  info.id='limit15';info.setAttribute('aria-live','polite');start.className='begin15';
  const close=button4('',()=>dialog.close());close.className='dismiss15';icon9(close,'close15');close.ariaLabel=tr('close');
  const heading=el10('h3',tr('exam'));heading.id='examTitle15';dialog.setAttribute('aria-labelledby',heading.id);
@@ -221,16 +232,16 @@ function setup13(){
  let bank=[],scenes={};
  function rebuild(){
    const pool=new Map();scenes={};
-   for(const k of group.value?[group.value]:groupKeys()){
+   for(const k of group.value?[group.value]:groupKeys().filter(inArea)){
      const pair=['ovary','ovaryR9'].includes(k)?['ovary','ovaryR9']:['tube','tubeR9'].includes(k)?['tube','tubeR9']:[k];
      const ids=[...new Set(pair.flatMap(g=>detailGroups[g].ids))].filter(id=>allowed10(model4(id)));
      if(ids.length<2)continue;
-     const names=ids.map(id=>model4(id)[lang.value]);
+     const names=ids.map(id=>model4(id)[lang.value]),responses=ids.map(id=>model4(id)[answer.value||lang.value]);
      ids.forEach((id,i)=>{
        const e=model4(id);
        if(group.value&&!detailGroups[group.value].ids.includes(id))return;
        if(system.value==="lymphoid11"&&system11.get(id)!=="lymphoid11")return;
-       if(!dEligible(e)||!names[i]||names.indexOf(names[i])!==names.lastIndexOf(names[i])||k==='femur'&&id==='knee_3')return;
+       if(!dEligible(e)||!names[i]||!responses[i]||responses.indexOf(responses[i])!==responses.lastIndexOf(responses[i])||names.indexOf(names[i])!==names.lastIndexOf(names[i])||k==='femur'&&id==='knee_3')return;
        // Prefer smaller registered scenes but keep every accessible target.
        const concept=byMesh10.get(id)?.key||id;
        if(!pool.has(concept)||scenes[pool.get(concept).id].length>ids.length){pool.set(concept,e);scenes[id]=ids}
@@ -245,16 +256,25 @@ function setup13(){
    const n=selected().length;start.disabled=!n;
    info.textContent=n?tr('available13')+' · '+n+' / '+tr('limit13')+' · '+Math.min(+count.value||n,n):tr('noQuestion9');
  }
- system.onchange=()=>{
-   settings.hidden=!system.value;group.options.length=1;
-   for(const k of groupKeys())group.add(new Option(sceneTitle4(k),k));rebuild();
+ const inArea=k=>!area.value||regions7[area.value]?.includes(k);
+ area.onchange=()=>{
+   group.options.length=1;
+   for(const k of groupKeys().filter(inArea))group.add(new Option(sceneTitle4(k),k));
+   rebuild();
  };
- group.onchange=lang.onchange=rebuild;count.onchange=item.onchange=update;
+ system.onchange=()=>{
+   settings.hidden=!system.value;area.options.length=1;
+   const keys=new Set(groupKeys());
+   for(const [k,groups] of Object.entries(regions7))if(groups.some(g=>keys.has(g)))area.add(new Option(tr(k),k));
+   area.parentElement.hidden=area.options.length===1;
+   area.onchange();
+ };
+ group.onchange=lang.onchange=answer.onchange=rebuild;count.onchange=item.onchange=update;
  function run(){
    const order=shuffle(selected()).slice(0,+count.value||bank.length);if(!order.length)return;
    const formats13=shuffle(order.map((e,i)=>difficulty.value==='advanced13'?(i%3===2?'typed9':'locate9'):difficulty.value==='basic13'?(i%3===2?'choice9':'locate9'):difficulty.value==='medium13'?'locate9':i%10<7?'locate9':i%10<9?'typed9':'choice9'));
    remember13();dialog.close();lang4=lang.value;locale4();state4.key=group.value||'archive';
-   begin9(order,formats13[0],'system9',{order,system:system.value,formats13,level:difficulty.value,scenes13:Object.fromEntries(order.map(e=>[e.id,scenes[e.id]]))});
+   begin9(order,formats13[0],'system9',{order,system:system.value,region:area.value||regions10.get(group.value)||null,answerLang:answer.value||lang.value,timed:timer.checked,formats13,level:difficulty.value,scenes13:Object.fromEntries(order.map(e=>[e.id,scenes[e.id]]))});
  }
  dialog.showModal();
 }
@@ -275,11 +295,21 @@ showQuestion9=function(){
  originalQuestion13();const q=state4.quiz;if(!q)return;
  const e=q.order[q.n],p=el10('progress');p.max=q.order.length;p.value=q.n+Number(q.wait);
  question9.hidden=false;question9.prepend(el10('small',[tr(q.system), (q.n+1)+' / '+q.order.length].filter(Boolean).join(' · ')),p);
+ if(q.timed){
+   const timer=el10('time');timer.className='clock15';question9.prepend(timer);
+   function updateClock(){
+     if(!timer.isConnected||q!==state4.quiz)return;
+     const seconds=Math.floor(((q.elapsed||0)+(q.clock?Math.max(0,Date.now()-q.clock):0))/1000);
+     timer.textContent=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+     if(!q.wait)setTimeout(updateClock,500);
+   }
+   updateClock();
+ }
  if(!q.wait)return;
  const a=q.attempts.at(-1);
  const feedback=el10('p',null,'feedback15');
  icon9(feedback,a.correct?'yes15':a.skipped?'skip15':'no15',tr(a.correct?'correct':a.skipped?'skipped13':'wrong15'));
- question9.append(feedback,el10('p',[...new Set([name4(e),e.la].filter(Boolean))].join(' · ')),el10('small',sceneTitle4(primary10(e)||e.g)));
+ question9.append(feedback,el10('p',[...new Set([name4(e),answerLabel15(e,q),e.la].filter(Boolean))].join(' · ')),el10('small',sceneTitle4(primary10(e)||e.g)));
  if(!a.correct)question9.append(el10('p',tr('error13')+' · '+(a.response||'—')));
  const before=cam8();fit([e]);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  const after=cam8();putCam8(before);
@@ -294,17 +324,17 @@ showQuestion9=function(){
 };
 summary9=function(q){
  const missed=q.attempts.filter(a=>!a.correct),skip=missed.filter(a=>a.skipped).length;
- question9.hidden=false;question9.replaceChildren(el10('strong',Math.round(100*q.score/q.order.length)+'% · '+Math.round(q.elapsed/1000)+' s'),
+ question9.hidden=false;question9.replaceChildren(el10('strong',Math.round(100*q.score/q.order.length)+'% · '+duration10(q.elapsed)+' · '+q.score+'/'+q.order.length),
  el10('p',tr('correct')+' '+q.score+' · '+tr('incorrect13')+' '+(missed.length-skip)+' · '+tr('skipped13')+' '+skip));
- for(const key of ['kind','sys']){
+ for(const key of ['kind','sys','group15']){
    for(const value of new Set(q.attempts.map(a=>a[key]).filter(Boolean))){
      const rows=q.attempts.filter(a=>a[key]===value);
-     question9.append(el10('p',tr(value)+' · '+rows.filter(a=>a.correct).length+'/'+rows.length));
+     question9.append(el10('p',(key==='group15'?sceneTitle4(value):tr(value))+' · '+rows.filter(a=>a.correct).length+'/'+rows.length));
    }
  }
- if(missed.length)question9.append(button4(tr('repeat'),()=>begin9(missed.map(a=>model4(a.id)),'locate9',q.scope,{system:q.system,scenes13:q.scenes13})));
+ if(missed.length)question9.append(el10('strong',tr('review15')),button4(tr('repeat'),()=>begin9(missed.map(a=>model4(a.id)),'locate9',q.scope,{system:q.system,scenes13:q.scenes13})));
  question9.append(button4(tr('exam'),setup13),button4(tr('study'),()=>{enter8(false);tab13('catalog13')}));
- for(const a of missed)question9.append(button4((a.response||'—')+' → '+name4(model4(a.id)),()=>{enter8(false);state4.key=primary10(model4(a.id));state4.mode='solo';pick4(model4(a.id),true)}));
+ for(const a of missed)question9.append(button4((a.response||'—')+' → '+name4(model4(a.id)),()=>reviewMistake15(q,a)));
 };
 
 const limbPanel13=el10('details');limbPanel13.dataset.section='controls13';muscles9.after(limbPanel13);
@@ -324,4 +354,40 @@ refresh5=function(){
    r.oninput=()=>{isolated13.set(id,r.value/100);draw()};
    el.append(c,name);limbPanel13.append(el,r);
  }
+};
+
+async function reviewMistake15(q,a){
+ const e=model4(a.id),scene=q.scenes13?.[a.id]||detailGroups[e.g]?.ids;
+ const key=primary10(e)||e.g;
+ const examine=()=>{enter8(false);state4.key=key;state4.mode='solo';pick4(e,true);tab13('catalog13')};
+ if(!scene?.includes(e.id)||scene.length<2)return examine();
+ const review={...q,review15:true,ready:false,kind:a.kind,wait:true,clock:null,order:[e],attempts:[a],n:0,scenes13:{[e.id]:scene}};
+ state4.quiz=review;window.quizActive9=true;state4.mode='scene';state4.id=null;
+ useSex8(space9(key));resetClip6();panel4();list4();refresh5();question9.hidden=true;
+ await render4();
+ if(state4.quiz!==review)return;
+ const close=()=>{
+   state4.quiz=null;window.quizActive9=false;next4.hidden=true;
+   visible=[];sel=null;free8();draw();refresh5();panel4();list4();setMsg4('');
+ };
+ question9.hidden=false;
+ const prompt=a.kind==='locate9'?tr('find')+' · '+name4(e):tr('identify9');
+ setMsg4(prompt);
+ question9.replaceChildren(el10('strong',tr('review15')),el10('p',tr('error13')+' · '+(a.response||'—')),
+   el10('p',[...new Set([name4(e),answerLabel15(e,q),e.la].filter(Boolean))].join(' · ')),el10('small',sceneTitle4(key)),
+   button4(tr('results15'),()=>{close();summary9(q)}),
+   button4(tr('study'),()=>{close();examine()}),
+   button4(tr('again15'),()=>{close();begin9([e],'locate9',q.scope,{system:q.system,answerLang:q.answerLang,scenes13:review.scenes13})}));
+ if(geo.has(e.id))fit([e]);else setMsg4(tr('failed'));
+ next4.hidden=true;
+}
+// Reviewing a result must never create a draft or write a second result.
+const persistQuiz15=storeQuiz8;
+storeQuiz8=function(){if(!state4.quiz?.review15)persistQuiz15()};
+window.removeEventListener('pagehide',persistQuiz15);
+window.addEventListener('pagehide',storeQuiz8);
+const finishQuiz15=finish4;
+finish4=function(){
+ if(state4.quiz?.review15){question9.querySelector('button')?.click();return}
+ return finishQuiz15();
 };

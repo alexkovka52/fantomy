@@ -32,7 +32,7 @@ function recordExam10(q){
  const skipped=q.attempts.filter(a=>a.skipped).length,total=q.order.length;
  const row={uid,started:q.started,date:new Date().toISOString(),key:state4.key,scene:sceneTitle4(state4.key),
   total,score:q.score,skipped,wrong:total-q.score-skipped,percent:Math.round(q.score/total*100),attempts:q.attempts,
-  kind:q.kind,lang:q.lang||lang4,scope:q.scope,system:q.system,region:q.region,elapsed:q.elapsed||0,body:q.body};
+  kind:q.kind,lang:q.lang||lang4,answerLang:q.answerLang||q.lang||lang4,scope:q.scope,system:q.system,region:q.region,elapsed:q.elapsed||0,body:q.body};
  history5.push(row);save4('atlas5-results',JSON.stringify(history5));showStats5();
 }
 let studied10=null,activeAt10=0,lastAction10=Date.now();

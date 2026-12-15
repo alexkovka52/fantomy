@@ -29,6 +29,17 @@ const {resolve}=require('node:path');
            document.documentElement.dataset.theme=theme;lang4=lang;locale4();locale8();
            const mark=document.querySelector('.mark'),word=document.querySelector('.word15');
            if(!mark.naturalWidth||!getComputedStyle(word).fontFamily.includes('Manrope'))return 'brand';
+           const lum=rgb=>{
+             const [r,g,b]=rgb.match(/[0-9.]+/g).slice(0,3).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);
+             return .2126*r+.7152*g+.0722*b;
+           };
+           const fg=lum(getComputedStyle(word).color);
+           let bg;
+           for(let node=word;node;node=node.parentElement){
+             const color=getComputedStyle(node).backgroundColor;
+             if(color!=='rgba(0, 0, 0, 0)'){bg=lum(color);break}
+           }
+           if(!word.textContent.trim()||bg===undefined||(Math.max(fg,bg)+.05)/(Math.min(fg,bg)+.05)<4.5)return 'brand contrast';
            if(front8.innerText.includes('Рукоятка грудины'))return 'leaked title';
            const elements=[document.documentElement,front8,document.querySelector('.vbar'),...front8.querySelectorAll('button:not([hidden])')];
            const bad=elements.find(e=>e.scrollWidth>e.clientWidth+2);
@@ -57,6 +68,9 @@ const {resolve}=require('node:path');
    await p.selectOption('#sys13','skeletal');
    await p.click('#optional15 summary');
    assert.ok(await p.locator('#group13').isVisible());
+   assert.ok(await p.locator('#answer15').isVisible());
+   await p.selectOption('#answer15','ro');
+   await p.check('#timer15');
    await p.click('#setup13 .dismiss15');
    await p.click('#startStudy8');
    await p.evaluate(()=>{

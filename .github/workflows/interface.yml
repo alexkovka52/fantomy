@@ -24,5 +24,7 @@ jobs:
         if: always()
       - run: node source/studio.cjs
         if: always()
+      - run: node source/hra15-browser.cjs
+        if: always()
       - run: node source/audit.cjs
         if: always()

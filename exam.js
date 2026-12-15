@@ -70,7 +70,7 @@ target4=function(){
  const q=state4.quiz;
  if(!q||resting8)return beforeTarget9();
  const e=q.order[q.n];if(!e)return [];
- if(q.kind!=='locate9'&&q.kind)return [e];
+ if(!q.review15&&q.kind!=='locate9'&&q.kind)return [e];
  if(q.scenes13)return q.scenes13[e.id].map(model4);
  const group=detailGroups[state4.key];
  if(group?.ids.includes(e.id)&&group.ids.length<=110&&q.scope==='scope9')return group.ids.map(model4);
@@ -79,6 +79,28 @@ target4=function(){
  return [e,...(q.options||[]).map(model4).filter(o=>o&&o.id!==e.id&&o.g===e.g)];
 };
 function answerKey9(e){return e?.id}
+function answerLabel15(e,q){return e?.[q.answerLang||q.lang]||name4(e)}
+// Allow one internal transposition in a long word. Never change digits, side, word order,
+// number of letters, or replace another registered anatomical term.
+function matches15(input,target,q){
+ const value=norm(input);
+ if(!value)return false;
+ const valid=[answerLabel15(target,q),target.la].filter(Boolean).map(norm);
+ if(valid.includes(value))return true;
+ const words=value.split(' ');
+ const close=label=>{
+   const terms=label.split(' ');
+   if(terms.length!==words.length)return false;
+   const diff=terms.map((w,i)=>w===words[i]?null:i).filter(i=>i!==null);
+   if(diff.length!==1)return false;
+   const a=terms[diff[0]],b=words[diff[0]];
+   if(a.length<7||a.length!==b.length||!/^[\p{L}]+$/u.test(a))return false;
+   for(let i=1;i<a.length-2;i++)if(a.slice(0,i)+a[i+1]+a[i]+a.slice(i+2)===b)return true;
+   return false;
+ };
+ if(!valid.some(close))return false;
+ return !universe4.some(e=>e.id!==target.id&&languages4.some(k=>e[k]&&norm(e[k])===value));
+}
 function feedback9(q){
  const target=q.order[q.n];
  if(!target)return '';
@@ -95,14 +117,14 @@ function showQuestion9(){
  const box=document.createElement('div');
  if(q.kind==='typed9'){
    const input=document.createElement('input');input.maxLength=500;
-   input.placeholder=input.ariaLabel=tr('typed9');input.autocomplete='off';
+   input.lang=q.answerLang||q.lang;input.placeholder=input.ariaLabel=tr('typed9')+' · '+input.lang.toUpperCase();input.autocomplete='off';
    const check=()=>{if(input.value.trim())answer4(null,input.value)};
    input.onkeydown=ev=>{if(ev.key==='Enter')check()};
    box.append(input,button4(tr('check9'),check));
  }else if(q.kind==='choice9'){
    const seen=new Set();
    for(const id of q.options){
-     const e=model4(id),label=name4(e);
+     const e=model4(id),label=answerLabel15(e,q);
      if(!seen.has(label)){seen.add(label);box.append(button4(label,()=>answer4(e)))}
    }
  }
@@ -122,11 +144,11 @@ answer4=function(e,input,confirmed=false){
    if(!visible.some(x=>x.id===e.id)||!geo.has(e.id))return;
    q.pending=e.id;showQuestion9();storeQuiz8();draw();return;
  }
- const correct=input!==undefined?[name4(target),target.la].some(x=>x&&norm(input)===norm(x)):
+ const correct=input!==undefined?matches15(input,target,q):
    !!e&&e.id===target.id;
  tickExam10();
- q.attempts.push({...questionSnapshot10(target),kind:q.kind,questionId:q.uid+"/"+q.n,date:new Date().toISOString(),body:q.body,lang:q.lang,correct,selected:e?.id,skipped:!input&&!e,
-    response:(input||name4(e)||'').slice(0,500),ms:q.questionTime||0});
+ q.attempts.push({...questionSnapshot10(target),group15:primary10(target),answerLang:q.answerLang||q.lang,correctAnswer:answerLabel15(target,q),kind:q.kind,questionId:q.uid+"/"+q.n,date:new Date().toISOString(),body:q.body,lang:q.lang,correct,selected:e?.id,skipped:!input&&!e,
+    response:(input||answerLabel15(e,q)||'').slice(0,500),ms:q.questionTime||0});
  q.questionTime=0;q.clock=null;
  q.score+=Number(correct);q.wait=true;
  showQuestion9();storeQuiz8();
@@ -140,11 +162,11 @@ async function step9(resume=false){
    if(q.formats13)q.kind=q.formats13[q.n];
    const alternatives=new Map();
    for(const other of shuffle([...detailGroups[e.g]?.ids||[]].map(model4).concat(q.order))){
-     if(allowed10(other)&&dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
+     if(allowed10(other)&&dEligible(other)&&answerLabel15(other,q)!==answerLabel15(e,q))alternatives.set(answerLabel15(other,q),other.id);
      if(alternatives.size===3)break;
    }
    if(alternatives.size<3)for(const other of universe4){
-     if(allowed10(other)&&dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
+     if(allowed10(other)&&dEligible(other)&&answerLabel15(other,q)!==answerLabel15(e,q))alternatives.set(answerLabel15(other,q),other.id);
      if(alternatives.size===3)break;
    }
    q.options=shuffle([e.id,...alternatives.values()]);
@@ -182,7 +204,7 @@ function summary9(q){
 }
 finish4=function(){
  const q=state4.quiz;if(!q)return;tickExam10();
- for(const e of q.order.slice(q.attempts.length))q.attempts.push({...questionSnapshot10(e),kind:q.formats13?.[q.attempts.length]||q.kind,questionId:q.uid+'/'+q.attempts.length,body:q.body,lang:q.lang,date:new Date().toISOString(),ms:0,correct:false,skipped:true});
+ for(const e of q.order.slice(q.attempts.length))q.attempts.push({...questionSnapshot10(e),group15:primary10(e),answerLang:q.answerLang||q.lang,correctAnswer:answerLabel15(e,q),kind:q.formats13?.[q.attempts.length]||q.kind,questionId:q.uid+'/'+q.attempts.length,body:q.body,lang:q.lang,date:new Date().toISOString(),ms:0,correct:false,skipped:true});
  state4.run++;state4.quiz=null;window.quizActive9=false;next4.hidden=true;save4('atlas8-quiz','null');
  saveResult5(q);refresh5();panel4();list4();summary9(q);
  visible=[];sel=null;free8();draw();

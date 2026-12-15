@@ -9,7 +9,7 @@ for(const [width,height] of [[360,800],[800,360],[1280,800]]){
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await p.keyboard.press('Escape');
 }
-await p.click('#startQuiz8');await p.selectOption('#sys13','skeletal');await p.click('#optional15 summary');await p.selectOption('#group13','wristR');await p.selectOption('#level13','medium13');
+await p.click('#startQuiz8');await p.selectOption('#sys13','skeletal');await p.click('#optional15 summary');await p.selectOption('#group13','wristR');await p.selectOption('#level13','medium13');await p.selectOption('#answer15','ro');await p.check('#timer15');
 await p.click('#setup13 .begin15');await p.waitForFunction(()=>state4.quiz?.ready);
 console.log(await p.evaluate(()=>[visible.length,geo.size,question9.innerText,$('msg4').getBoundingClientRect().height]));
 const point=await p.evaluate(()=>{
@@ -29,10 +29,32 @@ await p.evaluate(()=>{const q=state4.quiz;pick4(q.order[0]);pick4(visible.find(e
 await p.click('#confirm13');assert.equal(await p.evaluate(()=>state4.quiz.attempts[0].correct),false);
 await p.waitForTimeout(400);console.log(await p.evaluate(()=>[question9.innerText,visible.map(tint13).filter(Boolean),next4.id]));
 await p.reload();await p.evaluate(()=>resQuiz8.click());await p.waitForFunction(()=>state4.quiz?.ready);
+await p.evaluate(()=>{
+ const q=state4.quiz;
+ if(!q.wait||q.answerLang!=='ro'||!q.timed||!question9.querySelector('time'))throw Error('draft language or timer');
+ const a=q.attempts[0];
+ if(a.correctAnswer!==q.order[0].ro||a.answerLang!=='ro'||!a.group15)throw Error('answer metadata');
+ if(!tint13(q.order[0])||!tint13(model4(a.selected)))throw Error('feedback');
+ if(matches15('left femur',{en:'Right femur'},{answerLang:'en'}))throw Error('side mismatch');
+ if(!matches15('mandbiula',{la:'Mandibula'},{answerLang:'la'}))throw Error('transposition');
+});
 await p.evaluate(()=>next4.click());await p.waitForFunction(()=>state4.quiz?.ready);
 await p.evaluate(()=>pick4(state4.quiz.order[1]));await p.click('#confirm13');assert.equal(await p.evaluate(()=>state4.quiz.score),1);
 await p.evaluate(async()=>{await next4.onclick();answer4(null);finish4()});
 console.log(await p.evaluate(()=>[history5.at(-1).score,history5.at(-1).skipped,question9.innerText.slice(0,100)]));
+await p.evaluate(async()=>{
+ const n=history5.length;
+ const last=history5.at(-1);
+ const button=[...question9.querySelectorAll('button')].find(b=>b.innerText.includes('→'));
+ if(!button)throw Error('review link');button.click();
+});
+await p.waitForFunction(()=>state4.quiz?.review15&&!question9.hidden);
+await p.evaluate(()=>{
+ const n=history5.length;storeQuiz8();
+ if(json8('atlas8-quiz'))throw Error('unexpected review draft');
+ question9.querySelector('button').click();
+ if(state4.quiz||n!==history5.length)throw Error('duplicate result');
+});
 await p.evaluate(()=>home8());await p.click('#startStudy8');await p.click('#nav13 button:last-child');
 console.log(await p.evaluate(async()=>{state4.mode='overview';useSex8('m');await apply11(detailGroups.wristR.ids,true);left13.hidden=false;return [left13.innerText.slice(0,250),layersBox5.hidden,document.querySelectorAll('.children13').length]}));
 await p.evaluate(()=>{const d=document.querySelector('.children13');d.parentNode.open=true;d.open=true;d.dispatchEvent(new Event('toggle'));const c=[...d.querySelectorAll('input[type=checkbox]')].reverse().find(x=>x.checked);if(!c)throw Error('no checkbox');c.click()});

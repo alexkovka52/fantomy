@@ -146,7 +146,9 @@ body,#atlas4,#atlas4 *,dialog,dialog *{font-family:var(--type)!important}
 
 #atlas4 #landing8{place-items:safe center;align-content:safe center;padding:0 16px max(42px,env(safe-area-inset-bottom))}
 #atlas4 #landing8>div{display:grid;grid-template-columns:minmax(0,1fr);width:min(338px,100%);padding:14px 0;gap:30px;align-items:center}
-#atlas4 #landing8 .brand15{margin:0;gap:12px}
+#atlas4 #landing8 .brand15{background:transparent;color:var(--ink);padding:0;margin:0 0 8px;gap:12px;flex-wrap:nowrap}
+#atlas4 #landing8 .word15{color:inherit;margin:0}
+#setup13 header{background:transparent;color:var(--ink);padding:0}
 #atlas4 #landing8 .mark{width:58px;height:58px;margin:0;border-radius:inherit!important}
 #atlas4 #landing8 .word15{font-size:clamp(34px,9vw,41px)}
 #atlas4 #landing8 .actions15{display:grid;grid-area:auto;grid-template-columns:minmax(0,1fr);gap:10px}
@@ -223,3 +225,8 @@ body,#atlas4,#atlas4 *,dialog,dialog *{font-family:var(--type)!important}
 #atlas4 #left4 .actions13 button:only-child{grid-column:1/-1}
 #atlas4 #left4[data-page="controls13"] #bodyLayers5{min-height:0}
 #atlas4 #left4 .row11 button:focus-visible{outline-offset:-2px}
+
+#setup13 label[hidden]{display:none}
+#setup13 label:has(#timer15){grid-template-columns:1fr 24px;align-items:center;min-height:36px}
+#timer15{width:20px;height:20px}
+#question9 time.clock15{float:right;font-size:13px;font-variant-numeric:tabular-nums;margin-inline-start:6px}
