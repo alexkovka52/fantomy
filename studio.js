@@ -1,5 +1,15 @@
 'use strict';
 Object.assign(i18n4,{
+ advancedOptions15:'Параметры|Opțiuni|Options|Optiones',
+ amount15:'Число вопросов|Număr de întrebări|Questions|Quaestiones',
+ level15:'Сложность|Dificultate|Difficulty|Difficultas',
+ recent15:'Недавние|Recente|Recent|Recentia',
+ previous15:'Назад|Înapoi|Back|Retro',
+ noSelection15:'Откройте модель, чтобы управлять слоями|Deschide un model pentru a gestiona straturile|Open a model to manage its layers|Aperi exemplar ad strata regenda',
+ undoVisibility15:'Вернуть видимость|Restabilește vizibilitatea|Restore visibility|Restitue visibilitatem',
+ wrong15:'Неверно|Incorect|Incorrect|Falsum',
+ pause15:'Сохранить и выйти|Salvează și ieși|Save and exit|Serva et exi',
+ saved15:'Сохранённые сцены|Scene salvate|Saved scenes|Scaenae servatae',
  incorrect13:'Ошибки|Greșeli|Incorrect|Errores',skipped13:'Пропущено|Omise|Skipped|Omissa',
  separate13:'Только в отдельной сцене|Doar în scenă separată|Separate scene only|Scaena separata',
  unavailable13:'Нет совместимой модели|Model compatibil indisponibil|No compatible model|Exemplar deest',
@@ -20,6 +30,8 @@ nav13.id='nav13';bodySelect13.id='bodySelect13';
 const tabs13=['home13','catalog13','controls13'],scroll13={};
 function tab13(id){
  if(state4.quiz)return;
+ if(left13.classList.contains('searching')&&id!=='catalog13')left13.classList.remove('searching');
+ if(id==='catalog13')list4();
  scroll13[left13.dataset.page]=left13.scrollTop;
  left13.dataset.page=id;
  [...nav13.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(tabs13[i]===id)));
@@ -70,8 +82,21 @@ function locale13(){
  });
  bodySelect13.replaceChildren(new Option(tr('male8'),'m'),new Option(tr('female8'),'f'));
  bodySelect13.value=window.body10;bodySelect13.ariaLabel=selector8.ariaLabel;
- overview13.textContent=tr('full13');
- homePanel13.replaceChildren(button4(tr('full13'),open13),button4(tr('study'),()=>tab13('catalog13')),button4(tr('exam'),setup13),button4(tr('home13')+' ↗',()=>home8()));
+ icon9(overview13,'layers15',tr('full13'));
+ for(const [button,key] of [[$('resume8'),'resume8'],[resQuiz8,'resumeQuiz8']]){
+   button.classList.add('resume15');icon9(button,'resume15',tr(key));
+ }
+ if(state4.quiz){
+   icon9($('menu4'),'back15');$('menu4').title=$('menu4').ariaLabel=tr('pause15');
+ }
+ profile14.hidden=!!state4.quiz;
+ $('nav13').ariaLabel=tr('menu');
+ homePanel13.replaceChildren();
+ for(const [key,icon,fn] of [['study','study',()=>tab13('catalog13')],['full13','layers15',open13],['exam','test',setup13],['home13','back15',()=>home8()]]){
+   const b=button4('',fn);icon9(b,icon,tr(key));homePanel13.append(b);
+ }
+ muscles9.hidden=window.body10!=='f'||!!state4.quiz||state4.mode==='overview'||state4.key==='limbsF12';
+ overviewButton5.hidden=examMenu5||state4.mode==='overview';
 }
 const prevLocale13=locale8;
 locale8=function(){prevLocale13();locale13()};
@@ -150,11 +175,10 @@ controls11=function(){
       note.style.display='block';d.append(note);
     }
  }
- if(sex8!=='m'){
+ if(sex8==='f'){
    const link=button4(tr('muscular')+' · '+tr('separate13'),()=>{
      remember13();
-     if(sex8==='f'){scene4('limbsF12');tab13('controls13')}
-     else openOverview12('m');
+     scene4('limbsF12');refresh5();tab13('controls13');
    });
    bar.append(link);
  }
@@ -171,8 +195,16 @@ function setup13(){
  const difficulty=select('level13',['mixed13','basic13','medium13','advanced13'].map(k=>[k,tr(k)]));
  const lang=select('lang13',languages4.map(k=>[k,k.toUpperCase()]));lang.value=lang4;
  const info=el10('p'),start=button4(tr('start'),run),settings=el10('div');
- settings.append(group,item,count,difficulty,lang,info,start);settings.hidden=true;
- dialog.append(button4('× '+tr('close'),()=>dialog.close()),el10('h3',tr('exam')),system,settings);
+ function field(label,control){
+   const row=el10('label',tr(label));control.ariaLabel=tr(label);row.append(control);return row;
+ }
+ const optional=el10('details');optional.id='optional15';
+ optional.append(el10('summary',tr('advancedOptions15')),field('scene',group),field('one9',item),field('level15',difficulty),field('language',lang));
+ info.id='limit15';info.setAttribute('aria-live','polite');start.className='begin15';
+ const close=button4('',()=>dialog.close());close.className='dismiss15';icon9(close,'close15');close.ariaLabel=tr('close');
+ const heading=el10('h3',tr('exam'));heading.id='examTitle15';dialog.setAttribute('aria-labelledby',heading.id);
+ settings.append(field('amount15',count),optional,info,start);settings.hidden=true;
+ dialog.append(close,heading,field('choose13',system),settings);system.autofocus=true;
  let bank=[],scenes={};
  function rebuild(){
    const pool=new Map();scenes={};
@@ -186,7 +218,7 @@ function setup13(){
        if(group.value&&!detailGroups[group.value].ids.includes(id))return;
        if(system.value==="lymphoid11"&&system11.get(id)!=="lymphoid11")return;
        if(!dEligible(e)||!names[i]||names.indexOf(names[i])!==names.lastIndexOf(names[i])||k==='femur'&&id==='knee_3')return;
-       if(ids.length>110&&group.value==='')return;
+       // Prefer smaller registered scenes but keep every accessible target.
        const concept=byMesh10.get(id)?.key||id;
        if(!pool.has(concept)||scenes[pool.get(concept).id].length>ids.length){pool.set(concept,e);scenes[id]=ids}
      });
@@ -232,13 +264,16 @@ showQuestion9=function(){
  question9.hidden=false;question9.prepend(el10('small',[tr(q.system), (q.n+1)+' / '+q.order.length].filter(Boolean).join(' · ')),p);
  if(!q.wait)return;
  const a=q.attempts.at(-1);
- question9.append(el10('p',name4(e)+' · '+e.la),el10('small',sceneTitle4(primary10(e)||e.g)));
+ const feedback=el10('p',null,'feedback15');
+ icon9(feedback,a.correct?'yes15':a.skipped?'skip15':'no15',tr(a.correct?'correct':a.skipped?'skipped13':'wrong15'));
+ question9.append(feedback,el10('p',[...new Set([name4(e),e.la].filter(Boolean))].join(' · ')),el10('small',sceneTitle4(primary10(e)||e.g)));
  if(!a.correct)question9.append(el10('p',tr('error13')+' · '+(a.response||'—')));
- const before=cam8();fit([e]);const after=cam8();putCam8(before);
+ const before=cam8();fit([e]);if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const after=cam8();putCam8(before);
  const start=performance.now(),n=q.n;
  function animate(t){
    if(q!==state4.quiz||q.n!==n)return;
-   const u=Math.min(1,(t-start)/340),mix=(x,y)=>x+(y-x)*u;
+   const u=Math.max(0,Math.min(1,(t-start)/340)),mix=(x,y)=>x+(y-x)*u;
    putCam8({...after,origin:before.origin.map((x,i)=>mix(x,after.origin[i])),extent:mix(before.extent,after.extent),viewScale:mix(before.viewScale,1)});
    if(u<1)requestAnimationFrame(animate);
  }

@@ -1,8 +1,20 @@
 <!doctype html>
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fantomy · Privacy</title>
-<style>body{max-width:660px;margin:32px auto;padding:0 20px;font:16px/1.6 system-ui;background:#112227;color:#ebf4f5}a{color:#62d9cf}article{margin:36px 0}h1{font-size:22px}nav{display:flex;gap:20px;flex-wrap:wrap}</style>
-<nav><a href="./">Fantomy</a><a href="#ru">Русский</a><a href="#ro">Română</a><a href="#en">English</a></nav>
+<link rel="icon" href="fantomy.svg"><link rel="stylesheet" href="palette.css">
+<style>
+ body{max-width:660px;margin:32px auto;padding:0 20px;font:16px/1.65 var(--type);overflow-wrap:anywhere}
+ a{color:var(--accent);text-underline-offset:4px}
+ .brand15{text-decoration:none;justify-content:start}
+ article{margin:36px 0}h1{font-size:22px;line-height:1.35}
+ nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+ nav a{min-height:44px;display:inline-flex;align-items:center}
+</style>
+<script>
+const color=location.search.includes('theme=light')?'light':location.search.includes('theme=dark')?'dark':matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.dataset.theme=color;
+</script>
+<nav><a class="brand15" href="./"><span class="emblem15"><img src="fantomy.svg" width="38" height="38" alt=""></span><span class="word15">Fantomy</span></a><a href="#ru">Русский</a><a href="#ro">Română</a><a href="#en">English</a></nav>
 <article id="ru"><h1>Конфиденциальность и условия использования</h1>
 <p>Проект от 14 декабря 2026 года. Юридическая проверка не проводилась. До публичного запуска оператор должен указать свои контакты, юрисдикцию, поставщиков услуг и сроки хранения резервных копий и журналов.</p>
 <p>Fantomy предназначен для обучения. В атласе есть неполные модели и непроверенные переводы. Не используйте его для диагностики, лечения или планирования операций. Лицензии и авторство доступны в настройках.</p>

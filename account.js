@@ -44,7 +44,7 @@ function theme10(){
  const setting=read4('theme10','dark');
  const light=setting==='light'||setting==='auto'&&matchMedia('(prefers-color-scheme:light)').matches;
  document.documentElement.dataset.theme=light?'light':'dark';
- document.querySelector('meta[name=theme-color]').content=light?'#e9f0f2':'#0e191e';
+ document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
 }
 theme10();matchMedia('(prefers-color-scheme:light)').addEventListener('change',theme10);
 function action10(key,fn){
@@ -78,7 +78,7 @@ function showAccount10(mode){
  const signed=account10&&status10!=='expired';
  mode=mode||(signed?'password':'login');
  const reset=mode==='redeem',signup=mode==='register';
- page10.append(el10('small',tr('upload10')),link10(tr('legal10'),'privacy.html#'+lang4));
+ page10.append(el10('small',tr('upload10')),link10(tr('legal10'),'privacy.html?theme='+document.documentElement.dataset.theme+'#'+lang4));
  if(!reset){
    if(signed)actions10(...['password','email','delete'].map((m,i)=>action10(['update10','change10','delete10'][i],()=>settings10('account10',m))));
    else actions10(...['login','register','forgot'].map((m,i)=>action10(['login10','registration10','forgot10'][i],()=>settings10('account10',m))));
@@ -242,7 +242,7 @@ settings10=function(tab='profile10',mode){
  heading.replaceChildren(heading.firstElementChild,tr('profile10'));
  profileNav14.replaceChildren();
  for(const k of personal14){
-   const b=button4(tr(k),()=>settings10(k));b.setAttribute('aria-pressed',String(tab===k));profileNav14.append(b);
+   const b=button4('',()=>settings10(k));icon9(b,k,tr(k));b.setAttribute('aria-pressed',String(tab===k));profileNav14.append(b);
  }
  if(tab==='profile10'){
    const total=history5.length,mean=total?Math.round(history5.reduce((s,x)=>s+100*x.score/Math.max(1,x.total),0)/total):null;

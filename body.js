@@ -218,8 +218,12 @@ function controls11(){
    };
    label.append(input,tr(k)+' · '+ids.length);
    const solo=button4(tr('solo'),()=>select11(e=>system11.get(e.id)===k));
-   const fade=button4('◐',()=>{fade11.has(k)?fade11.delete(k):fade11.add(k);fade.setAttribute('aria-pressed',String(fade11.has(k)));draw();remember8()});
+   const fade=button4('',()=>{
+     for(const id of ids)window.alpha13?.delete(id);
+     fade11.has(k)?fade11.delete(k):fade11.add(k);fade.setAttribute('aria-pressed',String(fade11.has(k)));draw();remember8();refresh5()});
    fade.title=fade.ariaLabel=tr('fade11')+' · '+tr(k);fade.setAttribute('aria-pressed',String(fade11.has(k)));
+   icon9(solo,'isolate15');solo.ariaLabel=solo.title=tr('solo')+' · '+tr(k);
+   icon9(fade,'fade15');
    row.append(label,solo,fade);details.append(row);window.children13?.(details,k,ids,shown);
  }
  if(sex8==='m')for(const k of ['back','forearm','calf','glut']){

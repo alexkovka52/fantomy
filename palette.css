@@ -1,0 +1,24 @@
+@font-face{font-family:Manrope;src:url(latin.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(latin-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF}
+@font-face{font-family:Manrope;src:url(cyrillic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1}
+/* Shared by the atlas, standalone privacy page and browser shell. */
+:root{
+ color-scheme:dark;
+ --bg:#211318;--panel:#321e23;--tile:#482a2c;--ink:#fff5e8;--muted:#e3bfab;
+ --line:#78504a;--accent:#ffad65;--active:#652e21;--danger:#ff9b8d;
+ --primary:#bd390f;--on-primary:#fffaf3;--press:#9b2b09;--logo-paper:#ffeed8;
+ --type:Manrope,"Segoe UI",system-ui,sans-serif;
+ --cyan:var(--accent);--radius:12px;--radius-small:9px;--radius-action:15px;
+ --space:4px;--elev:0 5px 16px #37140418;--small:12px;--normal:14px;--ease:160ms ease;
+ accent-color:var(--accent);background:var(--bg);color:var(--ink);font-family:var(--type)
+}
+:root[data-theme=light]{
+ color-scheme:light;
+ --bg:#fff1dc;--panel:#fffbf5;--tile:#ffe4c5;--ink:#361b19;--muted:#754132;
+ --line:#dba27d;--accent:#a5330a;--active:#ffd5ad;--danger:#a52024;
+ --logo-paper:var(--bg)
+}
+.brand15{display:flex;gap:12px;justify-content:center;align-items:center;color:var(--ink)}
+.brand15 .emblem15{display:grid;place-items:center;flex:none;background:var(--logo-paper);border-radius:23%}
+.brand15 img{display:block;mix-blend-mode:multiply}
+.brand15 .word15{font:800 1.6rem/1.18 var(--type);letter-spacing:-.055em;transform:skewX(-8deg);padding-right:.11em}
