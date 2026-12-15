@@ -9,8 +9,8 @@ for(const [width,height] of [[360,800],[800,360],[1280,800]]){
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await p.keyboard.press('Escape');
 }
-await p.click('#startQuiz8');await p.selectOption('#sys13','skeletal');await p.selectOption('#group13','wristR');await p.selectOption('#level13','medium13');
-await p.click('#setup13 button:last-child');await p.waitForFunction(()=>state4.quiz?.ready);
+await p.click('#startQuiz8');await p.selectOption('#sys13','skeletal');await p.click('#optional15 summary');await p.selectOption('#group13','wristR');await p.selectOption('#level13','medium13');
+await p.click('#setup13 .begin15');await p.waitForFunction(()=>state4.quiz?.ready);
 console.log(await p.evaluate(()=>[visible.length,geo.size,question9.innerText,$('msg4').getBoundingClientRect().height]));
 const point=await p.evaluate(()=>{
  const r=canvas.getBoundingClientRect();draw(true);

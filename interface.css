@@ -212,3 +212,13 @@ body,#atlas4,#atlas4 *,dialog,dialog *{font-family:var(--type)!important}
  #settings5.personal14[open]{animation:arrive .18s ease-out}
 }
 @media(prefers-reduced-motion:reduce){#atlas4 *,dialog *{animation:none!important;transition:none!important;scale:1!important}}
+
+#atlas4 #left4 .row11{grid-template-columns:minmax(0,1fr) 40px 40px}
+#atlas4 .row11 button{display:grid;place-items:center}
+#atlas4 .row11 svg{width:18px;height:18px}
+#atlas4 #left4 .actions13{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+#atlas4 #left4 .actions13 button{min-height:44px;overflow-wrap:anywhere}
+#atlas4 #left4 .actions13 button:nth-child(odd):last-child{grid-column:1/-1}
+#atlas4 #left4 .actions13 button:only-child{grid-column:1/-1}
+#atlas4 #left4[data-page="controls13"] #bodyLayers5{min-height:0}
+#atlas4 #left4 .row11 button:focus-visible{outline-offset:-2px}
