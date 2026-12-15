@@ -63,7 +63,11 @@ selector8.onchange=async()=>{
  window.body10=selector8.value;save4('body10',window.body10);await open13();
 };
 function locale13(){
- [...nav13.children].forEach((b,i)=>b.textContent=tr(tabs13[i]));
+ [...nav13.children].forEach((b,i)=>{
+   const paths=['M3 10l9-7 9 7v11h-7v-7h-4v7H3Z','M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14','M3 7h5m4 0h9M3 17h10m4 0h4M8 4h4v6H8zM13 14h4v6h-4z'];
+   b.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[i]+'"/></svg>';
+   b.append(tr(tabs13[i]));
+ });
  bodySelect13.replaceChildren(new Option(tr('male8'),'m'),new Option(tr('female8'),'f'));
  bodySelect13.value=window.body10;bodySelect13.ariaLabel=selector8.ariaLabel;
  overview13.textContent=tr('full13');
@@ -78,6 +82,11 @@ $('menu4').onclick=function(ev){if(state4.quiz){home8();return}menu13?.call(this
 const exam13=$('exam4').onclick;
 $('exam4').onclick=()=>state4.quiz?exam13():setup13();
 locale13();left13.dataset.page='catalog13';
+front8.querySelector('p').removeAttribute('role');
+front8.querySelector('p').hidden=true;helpHome8.hidden=true;
+const meta14=document.querySelector('meta[name="theme-color"]');
+function palette14(){if(meta14)meta14.content=getComputedStyle(document.documentElement).getPropertyValue('--bg').trim()}
+new MutationObserver(palette14).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});palette14();
 window.alpha13=new Map();
 window.pickSkin13=e=>state4.quiz||alpha13.get(e.id)>=.5;
 window.opacity13=e=>{

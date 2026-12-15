@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <title>Fantomy</title>
-<meta name="theme-color" content="#0c1727">
+<meta name="theme-color" content="#301e22">
 <link rel="icon" type="image/svg+xml" href="fantomy.svg">
 <style>
 :root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#203a37;background:#f6f5ef;--ink:#183f39;--muted:#536b64;--line:#d4dbd1}
@@ -802,7 +802,7 @@ function checkBounds8(){if(!limits8||resting8||!visible.length){recenter8.hidden
 const drawWithCube8=draw;draw=function(picking=false){drawWithCube8(picking);if(!picking)checkBounds8()};
 canvas.onkeydown=e=>{if(state4.quiz)return;const delta={ArrowLeft:[-24,0],ArrowRight:[24,0],ArrowUp:[0,-24],ArrowDown:[0,24]}[e.key];if(delta){e.preventDefault();panCamera8(...delta);draw();remember8()}else if('+-='.includes(e.key)){e.preventDefault();zoom(e.key==='-'?1/1.15:1.15);remember8()}};
 const studyMeta8=document.createElement('small');front8.querySelector('div>div')?.append(studyMeta8);
-const lastLocale8=locale8;locale8=function(){lastLocale8();const s=json8('atlas8-last');studyMeta8.textContent=s?[s.key==='archive'?tr('whole'):sceneTitle4(s.key),s.id&&model4(s.id)?name4(model4(s.id)):'',s.when?new Date(s.when).toLocaleDateString(lang4==='la'?'en':lang4):''].filter(Boolean).join(' · '):''};
+const lastLocale8=locale8;locale8=function(){lastLocale8();studyMeta8.textContent=''};
 locale8();
 const tutorial8=document.createElement('dialog'),helpTitle8=document.createElement('h2'),helpText8=document.createElement('p'),helpNext8=button4('',()=>{helpStep8=(helpStep8+1)%3;helpPage8()}),helpDone8=button4('',()=>tutorial8.close());let helpStep8=0;
 Object.assign(i18n4,{helpLayers8:'Открой меню, выбери «Обзор тела» и отметь нужные слои. При касании структуры появится её карточка.|Deschide meniul, alege vederea corpului și straturile. Atinge o structură pentru a vedea detalii.|Open the menu, choose Body overview and select layers. Tap a structure to see its information.|Aperi catalogum corporis et elige strata. Tange structuram ad nomen videndum.',helpCube8:'Нажми на грань куба для стандартного ракурса или на угол для косого вида. Полный экран закрывается кнопкой справа вверху.|Apasă fața cubului sau un colț pentru vedere oblică. Ieși din ecran complet din dreapta sus.|Select a cube face for a standard view or a corner for an oblique view. Exit full screen at the top right.|Elige faciem cubi vel angulum ad aspectum mutandum. Exi supra ad dextram.'});

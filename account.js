@@ -133,7 +133,7 @@ function profile10(){
    }
    save4('atlas5-name',nick.value);settings10('profile10');output10.textContent=tr('savedOk10');
  }),action10(account10?'account10':'login10',()=>settings10('account10')));
- stats10(page10);page10.append(action10('map10',()=>settings10('map10')));results10(page10,history5.slice(-3));
+ results10(page10,history5.slice(-3));
 }
 async function cache10(){
  page10.append(el10('p',tr('offlineNote10')));
@@ -227,7 +227,40 @@ function settings10(tab='profile10',mode){
  if(!dialog10.open)dialog10.showModal();
 }
 tabs10.onchange=()=>settings10(tabs10.value);
-gear5.onclick=()=>settings10();
+const personal14=['profile10','stats10','history10','map10','review10','saved10','account10','sync10'];
+const profileNav14=el10('nav');profileNav14.id='profileNav14';tabs10.before(profileNav14);
+const openSection14=settings10;
+settings10=function(tab='profile10',mode){
+ const personal=personal14.includes(tab);
+ dialog10.classList.toggle('personal14',personal);
+ openSection14(tab,mode);
+ tabs10.hidden=personal;profileNav14.hidden=!personal;
+ if(!personal){
+   options9(tabs10,allTabs10.filter(k=>!personal14.includes(k)),'settings');tabs10.value=tab;return;
+ }
+ const heading=dialog10.querySelector('h2');
+ heading.replaceChildren(heading.firstElementChild,tr('profile10'));
+ profileNav14.replaceChildren();
+ for(const k of personal14){
+   const b=button4(tr(k),()=>settings10(k));b.setAttribute('aria-pressed',String(tab===k));profileNav14.append(b);
+ }
+ if(tab==='profile10'){
+   const total=history5.length,mean=total?Math.round(history5.reduce((s,x)=>s+100*x.score/Math.max(1,x.total),0)/total):null;
+   const recent=[...history5,...events10].map(x=>x.date).filter(Boolean).sort().at(-1);
+   const metrics=el10('section');metrics.id='metrics14';
+   const labels=['Экзамены|Examene|Exams|Examina','Средний результат|Media|Average|Media','Активность|Activitate|Last active|Activitas'];
+   [total,mean===null?'—':mean+'%',recent?date10(recent):'—'].forEach((v,i)=>{
+     const cell=el10('div');cell.append(el10('small',labels[i].split('|')[languages4.indexOf(lang4)]),el10('strong',String(v)));metrics.append(cell);
+   });
+   page10.prepend(metrics);
+ }
+};
+const profile14=button4('',()=>settings10('profile10'));profile14.id='profile14';
+profile14.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></svg>';
+gear5.before(profile14);
+const label14=()=>profile14.title=profile14.ariaLabel=tr('profile10');
+label14();const localeProfile14=locale8;locale8=function(){localeProfile14();label14()};
+gear5.onclick=()=>settings10('language');
 dialog10.addEventListener('close',()=>{page10.replaceChildren();output10.textContent=''});
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();install10=e});
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>statusView10('unavailable'));
