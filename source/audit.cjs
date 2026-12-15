@@ -1,5 +1,5 @@
 // Run from any working directory with Node, Chrome and Playwright installed.
-const {chromium}=require('playwright'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),zlib=require('node:zlib');
+const {chromium}=require('playwright-core'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),zlib=require('node:zlib');
 const root=path.resolve(__dirname,'..');
 const read=name=>fs.readFileSync(path.join(root,name),'utf8');
 const save=(name,value)=>fs.writeFileSync(path.join(root,'audit',name),value);
@@ -61,13 +61,13 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
     lang4=code;locale4();refresh5();
     for(const key of Object.keys(title4))if(!sceneTitle4(key))languageErrors.push(key+' '+code);
    }
-   return {groups:t,systems:taxonomy6,pools:{bp:smooth(malePools8),m:smooth(humanMale9),f:smooth(femalePools8)},regions:regions7,ui:[...badUi,...languageErrors],items:universe4.map(e=>({id:e.id,en:e.en,la:e.la,ru:e.ru,ro:e.ro,layer:e.layer,ontology:e.ontology||e.fma||e.sourceId,group:e.g,sex:e.detached?'vhf':index.has(e.id)?'bp':femaleIds8.has(e.id)?'f':isMaleHra9(e.id)?'m':'other',exam:dEligible(e),pack:e.pack,sha:e.pack?e.sha:null,node:e.node,term:e.taCandidate,source:e.termSource,review:e.review9||'legacy',original:e.detached?e.en:e.original}))};
+   return {groups:t,systems:taxonomy6,pools:{bp:smooth(malePools8),m:smooth(humanMale9),f:smooth(femalePools8)},regions:regions7,ui:[...badUi,...languageErrors],items:universe4.map(e=>({id:e.id,en:e.en,la:e.la,ru:e.ru,ro:e.ro,layer:e.layer,ontology:e.ontology||e.fma||e.sourceId,group:e.g,sex:e.detached?'vhf':index.has(e.id)?'bp':femaleIds8.has(e.id)?'f':isMaleHra9(e.id)?'m':'other',exam:dEligible(e),remote:e.officialOnly15,search:byMesh10.has(e.id),system:system11.get(e.id),pack:e.pack,sha:e.pack?e.sha:null,node:e.node,term:e.taCandidate,source:e.termSource,review:e.review9||'legacy',original:e.detached?e.en:e.original}))};
  });
  problems.push(...data.ui.map(k=>'UI '+k));
  const byId=new Map(data.items.map(e=>[e.id,e]));
  // Source mode verifies all remote mesh digests in officialMesh9 during the full render.
  // The quick check only inspects their manifest entries.
- if(!offline)for(const e of data.items.filter(x=>x.pack)){
+ for(const e of data.items.filter(x=>x.pack&&(!offline||x.remote))){
    if(seen.has(e.id)||!/^[a-f0-9]{64}$/.test(e.sha))problems.push('source '+e.id);
    seen.set(e.id,'source');
  }
@@ -87,7 +87,8 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
  const queue=[['id','reason','source name','model group','status']];
  for(const item of data.items){
    const {id,pack,sha,sex}=item;
-   if((!pack||offline)&&(seen.get(id)!==(pack||id)+'.js'||sha&&sha!==modelHashes[id]))problems.push('file '+id);
+   if(!item.search)problems.push('missing search '+id);
+   if((!pack||offline&&!item.remote)&&(seen.get(id)!==(pack||id)+'.js'||sha&&sha!==modelHashes[id]))problems.push('file '+id);
    if(item.group&&!data.groups[item.group]?.ids.includes(id))issues.push([id,'parent']);
    if(!layers.has(id))issues.push([id,sex==='vhf'?'separate specimen, no registration to HRA':'no body layer']);
    if(!item.exam)issues.push([id,'no eligible exam']);
@@ -140,7 +141,9 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
    rows.push([sys,ref.length||'—',ids.length,checked.size?ids.filter(i=>checked.has(i.id)).length:'—',...['bp','m','f','vhf'].map(s=>ids.filter(e=>e.sex===s).length),ids.filter(e=>e.ru&&e.ro&&e.en&&e.la).length,ids.filter(e=>e.exam).length,0,ref.length?ref.filter(t=>!matched.has(+t[0])).length:'—']);
  }
  const overview={models:seen.size,scenes:Object.keys(data.groups).length,rendered:checked.size,reference:terms.length,localizationQueue:queue.length-1,exam:data.items.filter(e=>e.exam).length,pairs:pairs.length-1,paired:pairs.filter(x=>x.at(-1)==='both').length,body:Object.fromEntries(Object.entries(data.pools).map(([k,v])=>[k,new Set(Object.values(v).flat()).size])),problems};
- const previousQueue=queue.slice(1).filter(row=>!/(11|12)$/.test(row[3]));
+ const incoming15=data.items.filter(e=>e.remote);
+ if(incoming15.length!==45||incoming15.some(e=>!e.ru||!e.ro||!e.la||!e.en||!layers.has(e.id)||!e.system||e.exam))problems.push('HRA 15 integration');
+ const previousQueue=queue.slice(1).filter(row=>!/(11|12|15)$/.test(row[3]));
  const incoming=data.items.filter(e=>e.group?.endsWith('11'));
  if(incoming.length!==10||incoming.some(e=>!e.en||!e.ru||!e.ro||!e.la&&e.exam))problems.push('V11 labels or eligibility');
  const added=data.items.filter(e=>e.group?.endsWith('12'));
@@ -148,10 +151,24 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
  if(overview.exam<1585||previousQueue.length>2039||previousQueue.filter(row=>!String(row[3]).endsWith('10')).length>2011||overview.paired<964)problems.push('exam, language or pairing regression');
  const vhf=data.items.filter(e=>e.sex==='vhf');
  if(vhf.length!==76||vhf.some(e=>layers.has(e.id)||!e.exam))problems.push('VHF incomplete or mixed with overview');
- if(overview.body.bp<2217||overview.body.m<527||overview.body.f<843)problems.push('missing overview meshes');
+ if(overview.body.bp<2217||overview.body.m<550||overview.body.f<865)problems.push('missing overview meshes');
  console.log(JSON.stringify(overview));
  if(!process.argv.includes('--quick')){
-  const write=(f,arr)=>save(f+'.tsv',arr.map(textRow).join('\n')+'\n');
+  const write=(f,arr)=>save(f.replace('V12-','V15-')+'.tsv',arr.map(textRow).join('\n')+'\n');
+  const common=new Map();
+  for(const e of data.items){
+    const canonical=String(e.ontology||'').toUpperCase().replace(/^FMA:?/,'FMA:');
+    const key=/^(UBERON|FMA):[0-9]+$/.test(canonical)?canonical:'unmapped/'+e.id;
+    if(!common.has(key))common.set(key,{bp:[],m:[],f:[],vhf:[],other:[]});
+    common.get(key)[e.sex].push(e);
+  }
+  const bodyRows=[['concept','BP male','HRA male','HRA female','VHF separate','coverage','exam candidate ids','search ids','overview ids']];
+  for(const [key,set] of common){
+    const all=Object.values(set).flat(),male=set.bp.length+set.m.length,female=set.f.length+set.vhf.length;
+    const list=arr=>arr.map(e=>e.id).join(',');
+    bodyRows.push([key,list(set.bp),list(set.m),list(set.f),list(set.vhf),key.startsWith('unmapped/')?'unmapped':male&&female?'both':'review sex, source or registration',list(all.filter(e=>e.exam)),list(all.filter(e=>e.search)),list(all.filter(e=>layers.has(e.id)))]);
+  }
+  write('V15-concepts',bodyRows);
   write('V12-systems',rows);write('V12-translations',queue);write('V12-pairs',pairs);
   write('V12-gaps',[['id','issue'],...issues]);
   const links=new Map();
@@ -164,7 +181,7 @@ const textRow=row=>row.map(x=>String(x??'').replace(/[\n\t\r]/g,' ')).join('\t')
     return [id,classify(+id),ids.join(','),ids.length?'candidate':'unresolved'];
   })]);
   write('V12-coverage',[['id','source','body layers','webgl','exam','pointer','anatomical points','label status'],...data.items.map(e=>[e.id,e.sex,layers.get(e.id)?.join(',')||'-',checked.has(e.id),e.exam,'surface only',0,e.review])]);
-  save('V12-summary.json',JSON.stringify(overview,null,2)+'\n');
+  save('V15-summary.json',JSON.stringify(overview,null,2)+'\n');
  }
  if(seen.size<3634||overview.scenes<140||problems.length)process.exitCode=1;
  }finally{await b.close()}
