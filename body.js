@@ -26,6 +26,7 @@ const frames11={m:malePools8,h:humanMale9,f:femalePools8};
 const native11=new Map(),system11=new Map(),fade11=new Set(),depths11=new Map();
 const base11={bone:'skeletal',muscle:'muscular',joints6:'joints6',tendon:'tendon6',vessel:'cardio6',nerve:'neuro6',resp6:'resp6',repro8:'reprod6',skin8:'skin6',breast9:'skin6'};
 function classify11(e,layer){
+ if(e.officialOnly15)return e.ontology==='UBERON:0001684'?'skeletal':'digestive6';
  const n=index.get(e.id)?.original||e.original||e.en||'';
  if(['large','colonM12','omentumF12','omentumM12'].includes(e.g))return 'digestive6';
  if(layer==='repro8')return 'reprod6';
@@ -106,7 +107,8 @@ async function openOverview12(frame=window.body10==='f'?'f':'h'){
  layers5.clear();useSex8(frame);layers5.clear();
  for(const k of Object.keys(pool5))if(!(frame==='m'&&k==='repro8'))layers5.add(k);
  // HRA skin is a translucent outline. BP skin is opaque and optional.
- const ids=[...native11.get(frame).keys()].filter(id=>frame!=='m'||!['skin6','reprod6'].includes(system11.get(id)));
+ const ids=[...native11.get(frame).keys()].filter(id=>
+   frame==='m'?!['skin6','reprod6'].includes(system11.get(id)):!model4(id).g?.startsWith('oral'));
  active11={frame,ids:new Set(ids)};
  return oldOpen11();
 }
@@ -171,6 +173,7 @@ function controls11(){
      if(ids.every(id=>frame.has(id)))add(label,()=>{reset11();return apply11(ids,true)});
    };
    subset('lungs12',sex8==='f'?['lung','larynxF10']:['lungM9','larynxM10']);
+   subset('oral15',[sex8==='f'?'oralF15':'oralM15']);
    subset('colon12',[sex8==='f'?'large':'colonM12']);
    if(sex8==='f'){
      subset('ovaries12',['ovary','ovaryR9']);

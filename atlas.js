@@ -136,6 +136,175 @@ Object.assign(hraTitles9,{
  omentumM12:'digestive6|abd7|Сальник|Oment|Omentum|Omentum',
  prostateM12:'reprod6|pelvis7|Предстательная железа и протоки|Prostata și ductele|Prostate and ducts|Prostata'
 });
+// Pinned HRA v1.0 releases. The browser checks the original GLB and each decoded mesh.
+Object.assign(hraTitles9,{
+  "oralF15": "digestive6|head7|Полость рта|Cavitatea bucală|Oral cavity|Cavitas oris",
+  "epiploicF15": "digestive6|abd7|Сальниковый отросток поперечной ободочной кишки|Apendice epiploic al colonului transvers|Epiploic appendage of transverse colon|Appendix omentalis coli transversi",
+  "oralM15": "digestive6|head7|Полость рта|Cavitatea bucală|Oral cavity|Cavitas oris",
+  "epiploicM15": "digestive6|abd7|Сальниковый отросток поперечной ободочной кишки|Apendice epiploic al colonului transvers|Epiploic appendage of transverse colon|Appendix omentalis coli transversi"
+});
+Object.assign(hra9[0],{
+  "oralF15": {
+    "file": "3d-vh-f-mouth.glb",
+    "version": "v1.0",
+    "md5": "fe810cf868cfb818e0cbc1fc657a671c",
+    "url": "https://cdn.humanatlas.io/dvc/hra-kg/files/md5/fe/810cf868cfb818e0cbc1fc657a671c",
+    "doi": "https://doi.org/10.48539/HBM856.VZWZ.422",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ",
+    "sha": "bd8e24e9d52b49719c6a1cafa1f54fc40c1d3f811b9d32df78d5c20ebb78c197",
+    "bytes": 103690760,
+    "ids": [
+      "oralF15_0",
+      "oralF15_1",
+      "oralF15_2",
+      "oralF15_3",
+      "oralF15_4",
+      "oralF15_5",
+      "oralF15_6",
+      "oralF15_7",
+      "oralF15_8",
+      "oralF15_9",
+      "oralF15_10",
+      "oralF15_11",
+      "oralF15_12",
+      "oralF15_13",
+      "oralF15_14",
+      "oralF15_15",
+      "oralF15_16",
+      "oralF15_17",
+      "oralF15_18",
+      "oralF15_19",
+      "oralF15_20"
+    ]
+  },
+  "epiploicF15": {
+    "file": "3d-vh-f-epiploic-appendage-of-transverse-colon.glb",
+    "version": "v1.0",
+    "gitBlob": "da77534980fafbae9404cb8d810b8ff3771980a5",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/981d3633e9766f7daedbaf66ee913b2af1ab93aa/digital-objects/ref-organ/epiploic-appendage-of-transverse-colon-female/v1.0/raw/3d-vh-f-epiploic-appendage-of-transverse-colon.glb",
+    "doi": "https://doi.org/10.48539/HBM926.ZRGW.252",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "f",
+    "layer": "organ",
+    "sha": "410a5fd45b40a7b36294076d5aa9448ca24bf8fa1104245a0f0bf74570184607",
+    "bytes": 535024,
+    "ids": [
+      "epiploicF15_0"
+    ]
+  },
+  "oralM15": {
+    "file": "3d-vh-m-mouth.glb",
+    "version": "v1.0",
+    "gitBlob": "141812bc3200e7f6a637eda77ce8931f6f5909bf",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/981d3633e9766f7daedbaf66ee913b2af1ab93aa/digital-objects/ref-organ/mouth-male/v1.0/raw/3d-vh-m-mouth.glb",
+    "doi": "https://doi.org/10.48539/HBM568.RFGM.978",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ",
+    "sha": "aa5bf5f40c45c4679f05d31e7708df3e89b9897c2ff95aa89dbfaf3c501578be",
+    "bytes": 53487620,
+    "ids": [
+      "oralM15_0",
+      "oralM15_1",
+      "oralM15_2",
+      "oralM15_3",
+      "oralM15_4",
+      "oralM15_5",
+      "oralM15_6",
+      "oralM15_7",
+      "oralM15_8",
+      "oralM15_9",
+      "oralM15_10",
+      "oralM15_11",
+      "oralM15_12",
+      "oralM15_13",
+      "oralM15_14",
+      "oralM15_15",
+      "oralM15_16",
+      "oralM15_17",
+      "oralM15_18",
+      "oralM15_19",
+      "oralM15_20",
+      "oralM15_21"
+    ]
+  },
+  "epiploicM15": {
+    "file": "3d-vh-m-epiploic-appendage-of-transverse-colon.glb",
+    "version": "v1.0",
+    "gitBlob": "d74dd87eb17aafd5faa2e5e2be82cb5deade9e94",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/981d3633e9766f7daedbaf66ee913b2af1ab93aa/digital-objects/ref-organ/epiploic-appendage-of-transverse-colon-male/v1.0/raw/3d-vh-m-epiploic-appendage-of-transverse-colon.glb",
+    "doi": "https://doi.org/10.48539/HBM829.BSRC.927",
+    "authors": [
+      "Heidi Schlehlein"
+    ],
+    "license": "CC BY 4.0",
+    "sex": "m",
+    "layer": "organ",
+    "sha": "3b6e014cf6176bc59ffaca8f6ca22601ab77678247b1b3d6d2ea12e370f89c3c",
+    "bytes": 1366476,
+    "ids": [
+      "epiploicM15_0"
+    ]
+  }
+});
+Object.assign(hra9[1],{
+ oralF15_0:{"id":"oralF15_0","node":"VH_F_submandibular_gland_L","en":"Left submandibular gland","ontology":"FMA:59803","g":"oralF15","layer":"organ","sha":"9ab073adac2dd316dd0e43ab9641e64f3aad733f276068f532d955441a141e70","space":"#VHFemaleOrgans","bounds":[[20.2,19.79,652.45],[46.47,41.65,686.85]],"pack":"hra-oralF15-0","officialOnly15":true,"ru":"Левая поднижнечелюстная железа","ro":"Glanda submandibulară stângă","la":"Glandula submandibularis sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","tint9":[0.9,0.61,0.34]},
+ oralF15_1:{"id":"oralF15_1","node":"VH_F_submandibular_gland_R","en":"Right submandibular gland","ontology":"FMA:59802","g":"oralF15","layer":"organ","sha":"2da64973d5bc272eed5c381e6e6cdc52582bc632ef7c1ef8c2162ac2a51b3bb0","space":"#VHFemaleOrgans","bounds":[[-52.32,15.33,645.78],[-29.91,38.32,685.79]],"pack":"hra-oralF15-1","officialOnly15":true,"ru":"Правая поднижнечелюстная железа","ro":"Glanda submandibulară dreaptă","la":"Glandula submandibularis dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralF15_2:{"id":"oralF15_2","node":"VH_F_parotid_gland_R","en":"Right parotid gland","ontology":"FMA:59797","g":"oralF15","layer":"organ","sha":"a268569b7a91d69631ca664d909300de3cded8c343eb504f23af39083f828aaf","space":"#VHFemaleOrgans","bounds":[[-79.04,11.84,655.74],[-39.9,75.04,747.33]],"pack":"hra-oralF15-2","officialOnly15":true,"ru":"Правая околоушная железа","ro":"Glanda parotidă dreaptă","la":"Glandula parotidea dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralF15_3:{"id":"oralF15_3","node":"VH_F_parotid_gland_L","en":"Left parotid gland","ontology":"FMA:59798","g":"oralF15","layer":"organ","sha":"4eed7fc7b362d0aaf3761f02238a34d280e06f64217988df6cf4f099ef949f72","space":"#VHFemaleOrgans","bounds":[[29.01,15.83,660.56],[65.96,74.7,754.13]],"pack":"hra-oralF15-3","officialOnly15":true,"ru":"Левая околоушная железа","ro":"Glanda parotidă stângă","la":"Glandula parotidea sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","tint9":[0.9,0.61,0.34]},
+ oralF15_4:{"id":"oralF15_4","node":"VH_F_sublingual_gland_R","en":"Right sublingual gland","ontology":"FMA:59804","g":"oralF15","layer":"organ","sha":"5f33f12407e56e8b2162e380b4cfca4a085cb68e13457b4559c971c6f3b81f1c","space":"#VHFemaleOrgans","bounds":[[-34.28,-18.56,670.08],[-5.92,18.75,690.57]],"pack":"hra-oralF15-4","officialOnly15":true,"ru":"Правая подъязычная железа","ro":"Glanda sublinguală dreaptă","la":"Glandula sublingualis dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralF15_5:{"id":"oralF15_5","node":"VH_F_sublingual_gland_L","en":"Left sublingual gland","ontology":"FMA:59805","g":"oralF15","layer":"organ","sha":"89a0bf325b49cc62f031e1ca3fb0dfc1a448014551c1b589de757469d8e77d68","space":"#VHFemaleOrgans","bounds":[[-0.12,-19.9,670.06],[25.49,19.66,689.62]],"pack":"hra-oralF15-5","officialOnly15":true,"ru":"Левая подъязычная железа","ro":"Glanda sublinguală stângă","la":"Glandula sublingualis sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","midlineReview":true,"tint9":[0.9,0.61,0.34]},
+ oralF15_6:{"id":"oralF15_6","node":"VH_F_buccal_mucosa","en":"Buccal mucosa","ontology":"UBERON:0006956","g":"oralF15","layer":"organ","sha":"7db524036d03cbd04c09e0e181c848a8f300149d85ec451fbef3d293ac2fad2f","space":"#VHFemaleOrgans","bounds":[[-73.74,-53.69,660.42],[62.72,31.34,721.32]],"pack":"hra-oralF15-6","officialOnly15":true,"ru":"Слизистая оболочка щеки","ro":"Mucoasa obrazului","la":"Tunica mucosa buccae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_7:{"id":"oralF15_7","node":"VH_F_frenulum_of_upper_lip","en":"Frenulum of upper lip","ontology":"UBERON:0016912","g":"oralF15","layer":"organ","sha":"ab225f85dda4112ad44a6d78881a5ad52743b6de670f818bac75aaa2824c4395","space":"#VHFemaleOrgans","bounds":[[-10.69,-39.09,687.21],[-2.66,-30.32,698.44]],"pack":"hra-oralF15-7","officialOnly15":true,"ru":"Уздечка верхней губы","ro":"Frâul buzei superioare","la":"Frenulum labii superioris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_8:{"id":"oralF15_8","node":"VH_F_frenulum_of_lower_lip","en":"Frenulum of lower lip","ontology":"UBERON:0016913","g":"oralF15","layer":"organ","sha":"8ba42d6c5620fc0c826105005a86360e23db9bedb07bbdf734f53759b5b4f84f","space":"#VHFemaleOrgans","bounds":[[-9.67,-36.16,670.6],[-1.28,-24.88,683.05]],"pack":"hra-oralF15-8","officialOnly15":true,"ru":"Уздечка нижней губы","ro":"Frâul buzei inferioare","la":"Frenulum labii inferioris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_9:{"id":"oralF15_9","node":"VH_F_mouth_floor","en":"Mouth floor","ontology":"UBERON:0003679","g":"oralF15","layer":"organ","sha":"c0f522d7c69a7db413990c2459786062a60e7bfc1ffa544791484efc7966bd51","space":"#VHFemaleOrgans","bounds":[[-29.56,-22.27,681.02],[19.1,23.16,694]],"pack":"hra-oralF15-9","officialOnly15":true,"ru":"Дно полости рта","ro":"Planșeul cavității bucale","la":"Fundus cavitatis oris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_10:{"id":"oralF15_10","node":"VH_F_ginviva_of_upper_jaw","en":"Gingiva of upper jaw","ontology":"UBERON:0011601","g":"oralF15","layer":"organ","sha":"265f059076a3bf5450801d91d06d51b1842e9b212e7240d36019ff6f29d1acae","space":"#VHFemaleOrgans","bounds":[[-35.29,-34.59,705.01],[28.77,19.54,729.37]],"pack":"hra-oralF15-10","officialOnly15":true,"ru":"Десна верхней челюсти","ro":"Gingia maxilară","la":"Gingiva maxillaris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_11:{"id":"oralF15_11","node":"VH_F_gingiva_of_lower_jaw","en":"Gingiva of lower jaw","ontology":"UBERON:0011602","g":"oralF15","layer":"organ","sha":"f754250e9136e324651093547847c710f5761682bf341bcca3fdde30b38ec770","space":"#VHFemaleOrgans","bounds":[[-44.96,-34,657.5],[38.24,27.06,712.5]],"pack":"hra-oralF15-11","officialOnly15":true,"ru":"Десна нижней челюсти","ro":"Gingia mandibulară","la":"Gingiva mandibularis","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_12:{"id":"oralF15_12","node":"VH_F_posterior_part_of_tongue","en":"Posterior part of tongue","ontology":"UBERON:0010033","g":"oralF15","layer":"organ","sha":"6ef30f2dbe142eb5cbe5b7e0286d62f7a65cdf41e04c6be014348019b49f99b3","space":"#VHFemaleOrgans","bounds":[[-29.07,1.21,655.95],[17.29,45.63,700.44]],"pack":"hra-oralF15-12","officialOnly15":true,"ru":"Задняя часть языка","ro":"Partea posterioară a limbii","la":"Pars posterior linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralF15_13:{"id":"oralF15_13","node":"VH_F_dorsal_tongue","en":"Superior surface of tongue","ontology":"UBERON:0007371","g":"oralF15","layer":"organ","sha":"bd02caf6ec6b666b9a6b9c2ca9c90a28c78879093cb54d92a9eb941df45af658","space":"#VHFemaleOrgans","bounds":[[-28.55,-34.68,692.67],[17.99,39.32,719.28]],"pack":"hra-oralF15-13","officialOnly15":true,"ru":"Спинка языка","ro":"Dosul limbii","la":"Dorsum linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralF15_14:{"id":"oralF15_14","node":"VH_F_ventral_tongue","en":"Inferior surface of tongue","ontology":"UBERON:0007373","g":"oralF15","layer":"organ","sha":"95d669500ba4a4e5553e8c785589a98f65e34ea398f1170cd8d4b85cd22a2ac2","space":"#VHFemaleOrgans","bounds":[[-28.13,-34.76,682.04],[16.78,21.05,697.8]],"pack":"hra-oralF15-14","officialOnly15":true,"ru":"Нижняя поверхность языка","ro":"Fața inferioară a limbii","la":"Facies inferior linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralF15_15:{"id":"oralF15_15","node":"VH_F_fungiform_papillae","en":"Fungiform papilla","ontology":"UBERON:0002448","g":"oralF15","layer":"organ","sha":"60dcca18857836c7170b32418194e642ea31b776f5e2ad3d3e01bec69ffe003b","space":"#VHFemaleOrgans","bounds":[[-24.67,-32.71,699.16],[16.87,12.69,714.18]],"pack":"hra-oralF15-15","officialOnly15":true,"ru":"Грибовидные сосочки языка","ro":"Papile fungiforme","la":"Papillae fungiformes","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_16:{"id":"oralF15_16","node":"VH_F_circumvallate_papillae","en":"Vallate papilla","ontology":"UBERON:0000396","g":"oralF15","layer":"organ","sha":"444a622373283136c4f40fcadeee8f0a82de9565018605aa8aab955b68b54253","space":"#VHFemaleOrgans","bounds":[[-28.25,20.03,697.47],[16.95,36.81,706.65]],"pack":"hra-oralF15-16","officialOnly15":true,"ru":"Желобовидные сосочки языка","ro":"Papile circumvalate","la":"Papillae vallatae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_17:{"id":"oralF15_17","node":"VH_F_hard_palate","en":"Hard palate","ontology":"UBERON:0003216","g":"oralF15","layer":"organ","sha":"b7b371090e2a43950cb090693a96725c4433d501f2c25374a2e808a981175796","space":"#VHFemaleOrgans","bounds":[[-34.55,-31.06,706.8],[27.94,19.54,730.94]],"pack":"hra-oralF15-17","officialOnly15":true,"ru":"Твёрдое нёбо","ro":"Palatul dur","la":"Palatum durum","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ oralF15_18:{"id":"oralF15_18","node":"VH_F_mucosa_of_soft_palate","en":"Mucosa of soft palate","ontology":"UBERON:0005024","g":"oralF15","layer":"organ","sha":"1a7cff329bedede3afa0474e10c61b08b885f0c30095e9224aa05fa7ded2a670","space":"#VHFemaleOrgans","bounds":[[-34.25,9.69,681.9],[21.11,49.19,731.1]],"pack":"hra-oralF15-18","officialOnly15":true,"ru":"Слизистая оболочка мягкого нёба","ro":"Mucoasa palatului moale","la":"Tunica mucosa palati mollis","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralF15_19:{"id":"oralF15_19","node":"VH_F_set_of_lower_jaw_teeth","en":"Lower teeth","ontology":"UBERON:0009679","g":"oralF15","layer":"organ","sha":"5495e0abf4ff2cbfdd5ef260a0ee5f3d18acfac72c05b3012e1e1fea909186d0","space":"#VHFemaleOrgans","bounds":[[-36.54,-35.57,676.68],[28.77,19.28,706.13]],"pack":"hra-oralF15-19","officialOnly15":true,"ru":"Зубы нижней челюсти","ro":"Dinții inferiori","la":"Dentes inferiores","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ oralF15_20:{"id":"oralF15_20","node":"VH_F_set_of_upper_jaw_teeth","en":"Upper teeth","ontology":"UBERON:0009680","g":"oralF15","layer":"organ","sha":"d29f736d28eaafe30266ddcf1e5ce88a92a16e884544c2ae860e912489f447fb","space":"#VHFemaleOrgans","bounds":[[-34.7,-37.13,698.12],[28.37,19.3,722.74]],"pack":"hra-oralF15-20","officialOnly15":true,"ru":"Зубы верхней челюсти","ro":"Dinții superiori","la":"Dentes superiores","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ epiploicF15_0:{"id":"epiploicF15_0","node":"VH_F_epiploic_appendage_of_transverse_colon","en":"epiploic appendage of transverse colon","ontology":"FMA:15046","g":"epiploicF15","layer":"organ","sha":"cca1b7a9cacc5ead4c5619d06f8830c6db188905562b1ce86121e826303a15d0","space":"#VHFemaleOrgans","bounds":[[-47.1,-44.28,165.54],[22.6,-19.55,189]],"pack":"hra-epiploicF15-0","officialOnly15":true,"ru":"Сальниковый отросток поперечной ободочной кишки","ro":"Apendice epiploic al colonului transvers","la":"Appendix omentalis coli transversi","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","nativeTRS":[[1.43089783,0,0,0.05618905],[0,1.43089783,0,-0.400635332],[0,0,1.43089783,0.20669938599999993]],"tint9":[0.95,0.71,0.29]},
+ oralM15_0:{"id":"oralM15_0","node":"VH_M_submandibular_gland_R","en":"Right submandibular gland","ontology":"FMA:59802","g":"oralM15","layer":"organ","sha":"bd16f7566b1fac2ceefdfa46b020eed2d54664dbaddea4701e929d865de9d967","space":"#VHMaleOrgans","bounds":[[-49.24,-56.91,681.77],[-26.44,-36.64,717.8]],"pack":"hra-oralM15-0","officialOnly15":true,"ru":"Правая поднижнечелюстная железа","ro":"Glanda submandibulară dreaptă","la":"Glandula submandibularis dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralM15_1:{"id":"oralM15_1","node":"VH_M_submandibular_gland_L","en":"Left submandibular gland","ontology":"FMA:59803","g":"oralM15","layer":"organ","sha":"d9b0d183dd5e4c3a586a9fc8726ca31bff3268c55fbdfa6d80b8709f38bbed38","space":"#VHMaleOrgans","bounds":[[19.62,-55.15,681.24],[45.28,-35.23,714.2]],"pack":"hra-oralM15-1","officialOnly15":true,"ru":"Левая поднижнечелюстная железа","ro":"Glanda submandibulară stângă","la":"Glandula submandibularis sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","tint9":[0.9,0.61,0.34]},
+ oralM15_2:{"id":"oralM15_2","node":"VH_M_parotid_gland_R","en":"Right parotid gland","ontology":"FMA:59797","g":"oralM15","layer":"organ","sha":"b11f14d743a707b8ed211107457dde496e68d6c5722e13199e57708d5b8a5bb9","space":"#VHMaleOrgans","bounds":[[-64.54,-60.26,691.41],[-34.18,-4.55,775.33]],"pack":"hra-oralM15-2","officialOnly15":true,"ru":"Правая околоушная железа","ro":"Glanda parotidă dreaptă","la":"Glandula parotidea dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralM15_3:{"id":"oralM15_3","node":"VH_M_parotid_gland_L","en":"Left parotid gland","ontology":"FMA:59798","g":"oralM15","layer":"organ","sha":"eb335361008acd3c716025ad7105ea7b98ae01b76c848b708537ee49e0a55763","space":"#VHMaleOrgans","bounds":[[30.47,-59.8,689.52],[64.71,-7.26,772.64]],"pack":"hra-oralM15-3","officialOnly15":true,"ru":"Левая околоушная железа","ro":"Glanda parotidă stângă","la":"Glandula parotidea sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","tint9":[0.9,0.61,0.34]},
+ oralM15_4:{"id":"oralM15_4","node":"VH_M_sublingual_gland_L","en":"Left sublingual gland","ontology":"FMA:59805","g":"oralM15","layer":"organ","sha":"1ad0cafa6082e4086d0ad4e925fdce9a8872b44ec0f7a9b66501a4b974b8e360","space":"#VHMaleOrgans","bounds":[[0.78,-89.96,699.39],[24.65,-54.95,716.63]],"pack":"hra-oralM15-4","officialOnly15":true,"ru":"Левая подъязычная железа","ro":"Glanda sublinguală stângă","la":"Glandula sublingualis sinistra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"l","tint9":[0.9,0.61,0.34]},
+ oralM15_5:{"id":"oralM15_5","node":"VH_M_sublingual_gland_R","en":"Right sublingual gland","ontology":"FMA:59804","g":"oralM15","layer":"organ","sha":"22dc10646442a39a8dc8f153649bf27a3c4c9b2b305daaa4064e24acaa6f5b41","space":"#VHMaleOrgans","bounds":[[-28.89,-88.56,701.61],[-4.29,-54.68,720.79]],"pack":"hra-oralM15-5","officialOnly15":true,"ru":"Правая подъязычная железа","ro":"Glanda sublinguală dreaptă","la":"Glandula sublingualis dextra","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","side":"r","tint9":[0.9,0.61,0.34]},
+ oralM15_6:{"id":"oralM15_6","node":"VH_M_buccal_mucosa","en":"Buccal mucosa","ontology":"UBERON:0006956","g":"oralM15","layer":"organ","sha":"ff045b27d80b0b55d36c8d1ed602b9d6ff29818087b1e8cb78ca8cf43af1c904","space":"#VHMaleOrgans","bounds":[[-62.15,-129.91,700.24],[64.97,-43.68,758.47]],"pack":"hra-oralM15-6","officialOnly15":true,"ru":"Слизистая оболочка щеки","ro":"Mucoasa obrazului","la":"Tunica mucosa buccae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_7:{"id":"oralM15_7","node":"VH_M_frenulum_of_upper_lip","en":"Frenulum of upper lip","ontology":"UBERON:0016912","g":"oralM15","layer":"organ","sha":"29bd2bba4ec43792a19b58b031d7b89382d02b74c5b597cdf7abde286a265d89","space":"#VHMaleOrgans","bounds":[[-4.63,-106.79,722.66],[2.85,-103.04,733.85]],"pack":"hra-oralM15-7","officialOnly15":true,"ru":"Уздечка верхней губы","ro":"Frâul buzei superioare","la":"Frenulum labii superioris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_8:{"id":"oralM15_8","node":"VH_M_frenulum_of_lower_lip","en":"Frenulum of lower lip","ontology":"UBERON:0016913","g":"oralM15","layer":"organ","sha":"43a837d84916d68cc79fe59d714ae571ce4057b6c89e78996f4cf0c3881fd0d9","space":"#VHMaleOrgans","bounds":[[-4.5,-105.96,709.4],[2.44,-97.99,719]],"pack":"hra-oralM15-8","officialOnly15":true,"ru":"Уздечка нижней губы","ro":"Frâul buzei inferioare","la":"Frenulum labii inferioris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_9:{"id":"oralM15_9","node":"VH_M_mouth_floor","en":"Mouth floor","ontology":"UBERON:0003679","g":"oralM15","layer":"organ","sha":"937e0acb148d7fd1428c52cf75a8daed905f272dd65eb7a7f4be67a019d4e014","space":"#VHMaleOrgans","bounds":[[-24.03,-92.08,709.57],[19.52,-51.13,723.67]],"pack":"hra-oralM15-9","officialOnly15":true,"ru":"Дно полости рта","ro":"Planșeul cavității bucale","la":"Fundus cavitatis oris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_10:{"id":"oralM15_10","node":"VH_M_gingiva_of_lower_jaw","en":"Gingiva of lower jaw","ontology":"UBERON:0011602","g":"oralM15","layer":"organ","sha":"74210c391b78b74c2f2e1269fc7eba615cecab86086feb5f4bd08462741b403e","space":"#VHMaleOrgans","bounds":[[-38.09,-102.77,687.99],[36.56,-49.05,739.32]],"pack":"hra-oralM15-10","officialOnly15":true,"ru":"Десна нижней челюсти","ro":"Gingia mandibulară","la":"Gingiva mandibularis","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_11:{"id":"oralM15_11","node":"VH_M_ginviva_of_upper_jaw","en":"Gingiva of upper jaw","ontology":"UBERON:0011601","g":"oralM15","layer":"organ","sha":"3b8c18d1dbf2b1da21e19c8addb221139774ef56bc41689d27de5a1642dcdce8","space":"#VHMaleOrgans","bounds":[[-27.62,-103.79,730.71],[29.86,-55.06,755.84]],"pack":"hra-oralM15-11","officialOnly15":true,"ru":"Десна верхней челюсти","ro":"Gingia maxilară","la":"Gingiva maxillaris","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_12:{"id":"oralM15_12","node":"VH_M_posterior_part_of_tongue","en":"Posterior part of tongue","ontology":"UBERON:0010033","g":"oralM15","layer":"organ","sha":"1e21e308d6be6950852890e450bc22704fd75477df912ba41d22dc85c5d27327","space":"#VHMaleOrgans","bounds":[[-23.65,-70.81,689.35],[18.3,-31.16,727.82]],"pack":"hra-oralM15-12","officialOnly15":true,"ru":"Задняя часть языка","ro":"Partea posterioară a limbii","la":"Pars posterior linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralM15_13:{"id":"oralM15_13","node":"VH_M_dorsal_tongue","en":"Superior surface of tongue","ontology":"UBERON:0007371","g":"oralM15","layer":"organ","sha":"bd490d4a3fb8e5886be5c35289fb515f477e06491c5457a55897ea2beac8d24d","space":"#VHMaleOrgans","bounds":[[-22.78,-103.62,721.53],[18.92,-37.12,745.13]],"pack":"hra-oralM15-13","officialOnly15":true,"ru":"Спинка языка","ro":"Dosul limbii","la":"Dorsum linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralM15_14:{"id":"oralM15_14","node":"VH_M_ventral_tongue","en":"Inferior surface of tongue","ontology":"UBERON:0007373","g":"oralM15","layer":"organ","sha":"4807c278064b91db8f5bf2cc2308d68658bb224bd61852d6be4d4a7ec7ae0817","space":"#VHMaleOrgans","bounds":[[-22.54,-103.69,710.6],[17.49,-52.98,724.12]],"pack":"hra-oralM15-14","officialOnly15":true,"ru":"Нижняя поверхность языка","ro":"Fața inferioară a limbii","la":"Facies inferior linguae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.84,0.36,0.35]},
+ oralM15_15:{"id":"oralM15_15","node":"VH_M_fungiform_papillae","en":"Fungiform papilla","ontology":"UBERON:0002448","g":"oralM15","layer":"organ","sha":"06a1decab5307fe3fdef8fd499879fa0369cbc8b402b31f68a48c888c27c0ae7","space":"#VHMaleOrgans","bounds":[[-19.05,-101.99,724.83],[18.12,-61.76,739.8]],"pack":"hra-oralM15-15","officialOnly15":true,"ru":"Грибовидные сосочки языка","ro":"Papile fungiforme","la":"Papillae fungiformes","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_16:{"id":"oralM15_16","node":"VH_M_circumvallate_papillae","en":"Vallate papilla","ontology":"UBERON:0000396","g":"oralM15","layer":"organ","sha":"855424dd6128c00db49ccec839a8a42e74bbd3d67df877bfd1f765dcec384c1a","space":"#VHMaleOrgans","bounds":[[-22.15,-55.08,726.07],[18.53,-39.29,733.05]],"pack":"hra-oralM15-16","officialOnly15":true,"ru":"Желобовидные сосочки языка","ro":"Papile circumvalate","la":"Papillae vallatae","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_17:{"id":"oralM15_17","node":"VH_M_hard_palate","en":"Hard palate","ontology":"UBERON:0003216","g":"oralM15","layer":"organ","sha":"cc07a4f84b9d00e176e17696a338fb2e0cc53813d948f70a9b19dd14f53d43c7","space":"#VHMaleOrgans","bounds":[[-26.15,-101,732.14],[29.25,-55.94,755.94]],"pack":"hra-oralM15-17","officialOnly15":true,"ru":"Твёрдое нёбо","ro":"Palatul dur","la":"Palatum durum","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ oralM15_18:{"id":"oralM15_18","node":"VH_M_mucosa_of_soft_palate","en":"Mucosa of soft palate","ontology":"UBERON:0005024","g":"oralM15","layer":"organ","sha":"5f6739a77d5c605279fe749c2bdab4dcf1631c5c31c792eaeebe85715a67a46d","space":"#VHMaleOrgans","bounds":[[-27.89,-64.59,713.08],[23.23,-27.69,755.74]],"pack":"hra-oralM15-18","officialOnly15":true,"ru":"Слизистая оболочка мягкого нёба","ro":"Mucoasa palatului moale","la":"Tunica mucosa palati mollis","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.89,0.53,0.48]},
+ oralM15_19:{"id":"oralM15_19","node":"VH_M_set_of_lower_jaw_teeth","en":"Lower teeth","ontology":"UBERON:0009679","g":"oralM15","layer":"organ","sha":"45d3e6d6a8c5b8786fb4bfcfc1f64ecfcafe91f91653057c3749a74f46324137","space":"#VHMaleOrgans","bounds":[[-30.35,-104.44,704.64],[28.28,-55.58,734.57]],"pack":"hra-oralM15-19","officialOnly15":true,"ru":"Зубы нижней челюсти","ro":"Dinții inferiori","la":"Dentes inferiores","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ oralM15_20:{"id":"oralM15_20","node":"VH_M_set_of_upper_jaw_teeth","en":"Upper teeth","ontology":"UBERON:0009680","g":"oralM15","layer":"organ","sha":"e858040b15e3d3272dc18c6c8f0eecf8feb292ab84779a28e2b58ddc24f4ff18","space":"#VHMaleOrgans","bounds":[[-27.62,-105.91,724.75],[29.2,-55.99,748.81]],"pack":"hra-oralM15-20","officialOnly15":true,"ru":"Зубы верхней челюсти","ro":"Dinții superiori","la":"Dentes superiores","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ oralM15_21:{"id":"oralM15_21","node":"VH_M_mandible","en":"Mandible","ontology":"UBERON:0001684","g":"oralM15","layer":"bone","sha":"5cae269715ebc1968c51c96901ea158fc5260629f446abb148cb84d8b5452bf8","space":"#VHMaleOrgans","bounds":[[-55.11,-100.75,680.21],[55.85,-25.58,778.91]],"pack":"hra-oralM15-21","officialOnly15":true,"ru":"Нижняя челюсть","ro":"Mandibulă","la":"Mandibula","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.96,0.84,0.67]},
+ epiploicM15_0:{"id":"epiploicM15_0","node":"VH_M_epiploic_appendage_of_transverse_colon","en":"epiploic appendage of transverse colon","ontology":"FMA:15046","g":"epiploicM15","layer":"organ","sha":"ecd3ae0aeab6d5569a6df077f8723bd679b8bf6db372e3c2137457d3578d7839","space":"#VHMaleOrgans","bounds":[[6.49,-125.54,263.29],[92.55,-80.93,301.66]],"pack":"hra-epiploicM15-0","officialOnly15":true,"ru":"Сальниковый отросток поперечной ободочной кишки","ro":"Apendice epiploic al colonului transvers","la":"Appendix omentalis coli transversi","review9":"candidate","termSource":"HRA v1.0 crosswalk (EN) · editorial (LA/RU/RO)","tint9":[0.95,0.71,0.29]}
+});
 Object.assign(detailItems,hra9[1]);
 for(const [key,g] of Object.entries(hra9[0])){
  register9(key,g,hraTitles9[key]);
@@ -267,7 +436,7 @@ label9('heart','Сердце · детали клапанов и мышц|Inimă
 // Retain geometry in the lobe. Do not assert a segment ID or examine it.
 Object.assign(detailItems.lungM9_11,{ru:'Левая нижняя доля · участок на проверке',ro:'Lobul inferior stâng · regiune în verificare',en:'Left lower lobe · region under review',la:'Lobus inferior sinister · pars incerta',review9:'conflict'});
 const eligible9=dEligible;
-dEligible=e=>!!e&&!!e.en&&!['candidate','conflict'].includes(e.review9)&&(e.detached?!!(e.sourceId&&e.ru&&e.ro&&e.la):eligible9(e));
+dEligible=e=>!!e&&!e.officialOnly15&&!!e.en&&!['candidate','conflict'].includes(e.review9)&&(e.detached?!!(e.sourceId&&e.ru&&e.ro&&e.la):eligible9(e));
 Object.assign(i18n4,{
   maleHra9:'Мужской · HRA|Masculin · HRA|Male · HRA|Mas · HRA',
   breast9:'Молочные железы|Glande mamare|Mammary glands|Glandulae mammariae',
@@ -365,6 +534,7 @@ panel4=function(){
  const e=model4(state4.id);if(!e||state4.quiz)return;
  if(compact9())$('left4').hidden=true;
  const panel=$('info4'),source=detailGroups[e.g];
+ if(e.officialOnly15){const note=document.createElement('p');note.textContent=tr('pending15');panel.append(note)}
  if(state4.mode==='body'){
    const l=document.createElement('label'),slider=document.createElement('input');
    slider.type='range';slider.min=5;slider.max=100;slider.value=state4.alpha9??38;

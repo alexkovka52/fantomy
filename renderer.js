@@ -26,7 +26,7 @@ function drawMarkers10(){
    let count=0;
    for(const [i,e] of visible.entries()){
      const g=geo.get(e.id);
-     if(!g||(selected&&e.id!==selected))continue;
+     if(!g||e.officialOnly15||(selected&&e.id!==selected))continue;
      const j=count++*6;
      data.set(g.labelAnchors[0],j);
      data[j+3]=((i+1)&255)/255;data[j+4]=((i+1)>>8)/255;

@@ -57,7 +57,7 @@ async function fetchMesh(id){
 }
 async function decode(id){
   let bytes;
-  if(detailItems[id]?.pack&&!localPacks9)bytes=await officialMesh9(detailItems[id]);
+  if(detailItems[id]?.pack&&(!localPacks9||detailItems[id].officialOnly15))bytes=await officialMesh9(detailItems[id]);
   else{
     const packed=Uint8Array.from(atob(await fetchMesh(id)),c=>c.charCodeAt(0));
     bytes=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();

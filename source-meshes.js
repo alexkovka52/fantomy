@@ -26,7 +26,7 @@ function cancelUnused10(objects){
  }
 }
 async function getVerified9({url,sha},signal){
-  if(!url.startsWith('https://raw.githubusercontent.com/'))throw Error('Unexpected data source');
+  if(!url.startsWith('https://raw.githubusercontent.com/')&&url!=='https://cdn.humanatlas.io/dvc/hra-kg/files/md5/fe/810cf868cfb818e0cbc1fc657a671c')throw Error('Unexpected data source');
   let cache;
   try{
     if(location.protocol==='https:'||['localhost','127.0.0.1'].includes(location.hostname))cache=await caches.open('fantomy-models-v9');

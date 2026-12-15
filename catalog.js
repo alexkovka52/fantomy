@@ -101,7 +101,7 @@ function groupNames10(k){
  return [detailGroups[k].title,...(title4[k]||'').split('|')].map(s=>s.replace(/\s*·\s*(♀|♂|HRA|BodyParts3D|Allen).*$/i,''));
 }
 // Only explicit concept links are used to align organ-level entries.
-const equivalents10={colonM12:"large",omentumM12:"omentumF12",mainbronchusM11:"mainbronchusF11",adiposeM11:"adiposeF11",heartM9:'heart',heartF9:'heart',kidneyML9:'kidney',kidneyMR9:'kidneyR9',lungM9:'lung',kneeFR9:'knee',kneeML9:'kneeFL9',eyeML10:'eye',eyeMR10:'eyeR9',hipM9:'hipF9',vesselsM9:'vesselsF9',skinM9:'skin',liverM10:'liver',pancreasM10:'pancreas',smallintestineM10:'small',spinalcordM10:'spine',spleenM10:'spleenF9',thymusM10:'thymusF9',ureterML10:'ureterFL9',ureterMR10:'ureterFR9',urinarybladderM10:'bladderF9'};
+const equivalents10={oralM15:'oralF15',epiploicM15:'epiploicF15',colonM12:"large",omentumM12:"omentumF12",mainbronchusM11:"mainbronchusF11",adiposeM11:"adiposeF11",heartM9:'heart',heartF9:'heart',kidneyML9:'kidney',kidneyMR9:'kidneyR9',lungM9:'lung',kneeFR9:'knee',kneeML9:'kneeFL9',eyeML10:'eye',eyeMR10:'eyeR9',hipM9:'hipF9',vesselsM9:'vesselsF9',skinM9:'skin',liverM10:'liver',pancreasM10:'pancreas',smallintestineM10:'small',spinalcordM10:'spine',spleenM10:'spleenF9',thymusM10:'thymusF9',ureterML10:'ureterFL9',ureterMR10:'ureterFR9',urinarybladderM10:'bladderF9'};
 for(const k of Object.keys(detailGroups)){
  if(!title4[k])continue;
  const common=equivalents10[k]||k.replace(/^(both|left|right|ru|rm|rl|lu|ll|airway|thorax)m9$/,'$1f9').replace(/M([LR]?)10$/,(_,side)=>'F'+side+'10');

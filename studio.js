@@ -1,5 +1,7 @@
 'use strict';
 Object.assign(i18n4,{
+ oral15:'Полость рта|Cavitatea bucală|Oral cavity|Cavitas oris',
+ pending15:'Перевод требует проверки. Только для изучения.|Traducerea necesită verificare. Doar pentru studiu.|Translation pending review. Study only.|Interpretatio recognoscenda. Ad studium tantum.',
  advancedOptions15:'Параметры|Opțiuni|Options|Optiones',
  amount15:'Число вопросов|Număr de întrebări|Questions|Quaestiones',
  level15:'Сложность|Dificultate|Difficulty|Difficultas',
@@ -150,6 +152,17 @@ window.children13=(parent,k,ids,shown)=>{
        apply11(next,!shown.size);remember13();
      };
      l.append(c,label);line.append(l,slider13(list,label));box.append(line);
+   }
+   if(k==='resp6'&&sex8!=='m'){
+     const sex=sex8==='f'?'f':'m';
+     for(const [side,letter] of [['right','R'],['left','L']]){
+       const key=side+sex+'9',segments=detailGroups[key].ids;
+       const whole=ids.filter(id=>{
+         const e=model4(id);
+         return segments.includes(id)||(['lung','lungM9'].includes(e.g)&&e.node.includes('_hilum')&&e.node.endsWith('_'+letter));
+       });
+       if(whole.length)row(details,whole,sceneTitle4(key));
+     }
    }
    for(const [g,list] of groups){
      if(groups.size>1&&list.length>1&&detailGroups[g])row(details,list,sceneTitle4(g));
