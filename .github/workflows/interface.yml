@@ -25,6 +25,8 @@ jobs:
       - run: node source/studio.cjs
         if: always()
       - run: node source/hra15-browser.cjs
-        if: always()
+        if: github.event_name == 'workflow_dispatch'
       - run: node source/audit.cjs
+        if: github.event_name == 'workflow_dispatch'
+      - run: node source/whole15.cjs
         if: always()

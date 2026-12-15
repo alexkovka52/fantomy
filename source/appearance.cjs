@@ -19,6 +19,7 @@ const {resolve}=require('node:path');
      if(state4.id||visible.length||!resting8)throw Error('Scene loaded on launch');
    });
    await p.setViewportSize({width:390,height:844});
+   await p.evaluate(()=>document.documentElement.dataset.theme='light');
    console.log('FANTOMY15JPEG '+(await p.screenshot({type:'jpeg',quality:78})).toString('base64'));
    let count=0;
    for(const [w,h] of [[320,568],[360,800],[390,844],[412,915],[430,932],[768,1024],[1366,768],[1920,1080],[2560,1440]]){
