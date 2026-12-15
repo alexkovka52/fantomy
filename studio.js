@@ -204,7 +204,7 @@ function setup13(){
  const close=button4('',()=>dialog.close());close.className='dismiss15';icon9(close,'close15');close.ariaLabel=tr('close');
  const heading=el10('h3',tr('exam'));heading.id='examTitle15';dialog.setAttribute('aria-labelledby',heading.id);
  settings.append(field('amount15',count),optional,info,start);settings.hidden=true;
- dialog.append(close,heading,field('choose13',system),settings);system.autofocus=true;
+ const top=el10('header');top.append(heading,close);dialog.append(top,field('choose13',system),settings);system.autofocus=true;
  let bank=[],scenes={};
  function rebuild(){
    const pool=new Map();scenes={};

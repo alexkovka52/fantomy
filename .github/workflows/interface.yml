@@ -15,9 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false
       - run: npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
       - run: node source/appearance.cjs
       - run: node source/studio.cjs
+        if: always()
