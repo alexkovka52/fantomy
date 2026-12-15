@@ -122,10 +122,10 @@ function draw(picking=false){if(!gl)return;const ratio=pixel4(),w=Math.max(1,Mat
   const transparent=!picking&&!examState&&opacity<1;
   const order=window.order11?order11(visible,transparent,picking):visible.map((e,i)=>({e,i}));if(transparent){const depth=e=>{const g=geo.get(e.id);return g?((g.lo[0]+g.hi[0])*Math.sin(yaw)+(g.lo[1]+g.hi[1])*Math.cos(yaw))*Math.cos(pitch)+(g.lo[2]+g.hi[2])*Math.sin(pitch):0};order.sort((a,b)=>Number(b.e.id===sel?.id)-Number(a.e.id===sel?.id)||depth(b.e)-depth(a.e));gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}
 
-  if(transparent&&window.skinFade8)order.sort((a,b)=>Number(isSkin9(a.e))-Number(isSkin9(b.e)));order.forEach(({e,i})=>{const g=geo.get(e.id);if(!g||outside10(g,w,h,s)||picking&&window.skinFade8&&isSkin9(e)&&visible.length>1)return;const code=i+1;
+  if(transparent&&window.skinFade8)order.sort((a,b)=>Number(isSkin9(a.e))-Number(isSkin9(b.e)));order.forEach(({e,i})=>{const g=geo.get(e.id);if(!g||outside10(g,w,h,s)||picking&&window.skinFade8&&isSkin9(e)&&visible.length>1&&!window.pickSkin13?.(e))return;const code=i+1;
  const chosen=examState?.current?examState.type!=='find'&&examState.current.id===e.id:sel?.id===e.id;
- const skinFade=!picking&&window.skinFade8&&isSkin9(e)&&visible.length>1;const faded=!picking&&!chosen&&window.faded11?.(e.id);if(skinFade||faded){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}const translucent=skinFade||faded||transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,skinFade?.16:faded?.23:translucent?opacity:1);
-  gl.uniform3fv(uni.color,picking?[(code&255)/255,(code>>8)/255,0]:detail?dTint(e):chosen?[.22,.78,1]:(e.tint9||colors[e.layer]||dTint(e)));
+ const alpha13=picking?null:window.opacity13?.(e);const skinFade=alpha13==null&&!picking&&window.skinFade8&&isSkin9(e)&&visible.length>1;const faded=alpha13!=null?alpha13<1:!picking&&!chosen&&window.faded11?.(e.id);if(skinFade||faded){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA)}const translucent=skinFade||faded||transparent&&!chosen;gl.depthMask(!translucent);gl.uniform1f(uni.alpha,alpha13??(skinFade?.16:faded?.23:translucent?opacity:1));
+  gl.uniform3fv(uni.color,picking?[(code&255)/255,(code>>8)/255,0]:window.tint13?.(e)??(detail?dTint(e):chosen?[.22,.78,1]:(e.tint9||colors[e.layer]||dTint(e))));
  gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,16,0);gl.vertexAttribPointer(attr.normal,3,gl.BYTE,true,16,12);if(g.elements){gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.elements);gl.drawElements(gl.TRIANGLES,g.count,g.type,0)}else gl.drawArrays(gl.TRIANGLES,0,g.count)});gl.depthMask(true);gl.disable(gl.BLEND);
  const target=examState?.type==='visual'?examState.current:null;
  if(target&&!picking&&visible.includes(target)&&geo.has(target.id)){const g=geo.get(target.id);gl.uniform1i(uni.marker,1);gl.bindBuffer(gl.ARRAY_BUFFER,g.buffer);gl.vertexAttribPointer(attr.pos,3,gl.FLOAT,false,16,0);gl.vertexAttribPointer(attr.normal,3,gl.BYTE,true,16,12);gl.drawArrays(gl.POINTS,g.marker4,1);gl.uniform1i(uni.marker,0)} if(!window.quizActive9)dots4(picking); }
@@ -823,4 +823,5 @@ const translateHelp8=locale8;locale8=function(){translateHelp8();helpHome8.textC
 <script src="sync.js"></script>
 <script src="account.js"></script>
 <script src="body.js"></script>
+<script src="studio.js"></script>
 </html>

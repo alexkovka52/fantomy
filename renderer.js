@@ -46,7 +46,7 @@ function pickRegion10(x,y){
  const rect=canvas.getBoundingClientRect(),ratio=pixel4(),w=Math.round(rect.width*ratio),h=Math.round(rect.height*ratio);
  const px=Math.floor((x-rect.left)*ratio),py=h-1-Math.floor((y-rect.top)*ratio);
  if(px<0||py<0||px>=w||py>=h)return;
- const radius=matchMedia('(pointer:coarse)').matches?Math.ceil(10*ratio):2;
+ const radius=state4.quiz?0:matchMedia('(pointer:coarse)').matches?Math.ceil(10*ratio):2;
  const left=Math.max(0,px-radius),bottom=Math.max(0,py-radius),width=Math.min(w,px+radius+1)-left,height=Math.min(h,py+radius+1)-bottom;
  const out=new Uint8Array(width*height*4);
  pickBox10={x:px,y:py,r:radius};
@@ -90,7 +90,7 @@ function releaseMarkers10(){
 // Non-transparent camera motion does not change the submission order.
 let submitted11;
 function order11(objects,transparent,picking){
- const fade=!picking&&state4.mode==='overview'&&window.fadeKey11?.();
+ const fade=!picking&&(state4.mode==='overview'||state4.key==='limbsF12')&&window.fadeKey11?.();
  if(!transparent&&submitted11?.objects===objects&&submitted11.skin===window.skinFade8&&submitted11.fade===fade&&submitted11.order.length===objects.length)return submitted11.order;
  const order=objects.map((e,i)=>({e,i}));
  if(!transparent){

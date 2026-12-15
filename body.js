@@ -94,7 +94,7 @@ function depthAt11(k,id){
  return k==='back'?depthOf(id):g.depths?.[id]??Infinity;
 }
 function reset11(){
- active11=null;fade11.clear();depths11.clear();hidden4.clear();resetClip6();
+ window.alpha13=new Map();active11=null;fade11.clear();depths11.clear();hidden4.clear();resetClip6();
 }
 // The public overview always rebuilds the native set, even after Clear or Solo.
 // Explicit preset/state restoration bypasses this entry point.
@@ -117,13 +117,14 @@ const oldSave11=snapshot8,oldRestore11=restore8;
 snapshot8=function(){
  const s=oldSave11();s.angles11=angles11.map(a=>a.value);
  if(s.mode==='overview'||s.mode==='solo'&&s.key==='archive'){
-   s.visibility11={ids:subset11()?[...subset11()]:null,fade:[...fade11],depth:[...depths11]};
+   s.visibility11={opacity:[...(window.alpha13||[])],ids:subset11()?[...subset11()]:null,fade:[...fade11],depth:[...depths11]};
  }
  return s;
 };
 restore8=function(s){
  reset11();
  const v=s?.visibility11;
+ window.alpha13=new Map(v?.opacity||[]);
  if(v?.ids)active11={frame:s.sex,ids:new Set(v.ids)};
  for(const k of v?.fade||[])fade11.add(k);
  for(const [k,n] of v?.depth||[])if(detailGroups[k])depths11.set(k,n);
@@ -219,7 +220,7 @@ function controls11(){
    const solo=button4(tr('solo'),()=>select11(e=>system11.get(e.id)===k));
    const fade=button4('◐',()=>{fade11.has(k)?fade11.delete(k):fade11.add(k);fade.setAttribute('aria-pressed',String(fade11.has(k)));draw();remember8()});
    fade.title=fade.ariaLabel=tr('fade11')+' · '+tr(k);fade.setAttribute('aria-pressed',String(fade11.has(k)));
-   row.append(label,solo,fade);details.append(row);
+   row.append(label,solo,fade);details.append(row);window.children13?.(details,k,ids,shown);
  }
  if(sex8==='m')for(const k of ['back','forearm','calf','glut']){
    const g=detailGroups[k];if(!g?.depths&&k!=='back')continue;

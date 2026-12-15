@@ -71,6 +71,7 @@ target4=function(){
  if(!q||resting8)return beforeTarget9();
  const e=q.order[q.n];if(!e)return [];
  if(q.kind!=='locate9'&&q.kind)return [e];
+ if(q.scenes13)return q.scenes13[e.id].map(model4);
  const group=detailGroups[state4.key];
  if(group?.ids.includes(e.id)&&group.ids.length<=110&&q.scope==='scope9')return group.ids.map(model4);
  const g=detailGroups[e.g];
@@ -105,18 +106,26 @@ function showQuestion9(){
      if(!seen.has(label)){seen.add(label);box.append(button4(label,()=>answer4(e)))}
    }
  }
+ if(q.kind==='locate9'){
+   const confirm=button4(tr('confirm13'),()=>answer4(model4(q.pending),undefined,true));
+   confirm.id='confirm13';confirm.disabled=!q.pending;box.append(confirm);
+ }
  box.append(button4(tr('skip9'),()=>answer4(null)));
  question9.append(box);
 }
-answer4=function(e,input){
+answer4=function(e,input,confirmed=false){
  const q=state4.quiz;
  if(!q||q.wait||(!q.ready&&(e||input)))return;
  if(e&&q.kind!=='locate9'&&q.kind!=='choice9')return;
  const target=q.order[q.n];
+ if(e&&q.kind==='locate9'&&!confirmed){
+   if(!visible.some(x=>x.id===e.id)||!geo.has(e.id))return;
+   q.pending=e.id;showQuestion9();storeQuiz8();draw();return;
+ }
  const correct=input!==undefined?[name4(target),target.la].some(x=>x&&norm(input)===norm(x)):
-   !!e&&(answerKey9(e)===answerKey9(target)||(e.ontology===target.ontology&&e.g===target.g&&norm(name4(e))===norm(name4(target))));
+   !!e&&e.id===target.id;
  tickExam10();
- q.attempts.push({...questionSnapshot10(target),correct,selected:e?.id,skipped:!input&&!e,
+ q.attempts.push({...questionSnapshot10(target),kind:q.kind,questionId:q.uid+"/"+q.n,date:new Date().toISOString(),body:q.body,lang:q.lang,correct,selected:e?.id,skipped:!input&&!e,
     response:(input||name4(e)||'').slice(0,500),ms:q.questionTime||0});
  q.questionTime=0;q.clock=null;
  q.score+=Number(correct);q.wait=true;
@@ -127,7 +136,8 @@ pick4=function(e,refit=false){if(state4.quiz&&state4.quiz.kind!=='locate9')retur
 async function step9(resume=false){
  const q=state4.quiz,e=q.order[q.n];
  if(!resume){
-   q.wait=false;
+   q.wait=false;q.pending=null;
+   if(q.formats13)q.kind=q.formats13[q.n];
    const alternatives=new Map();
    for(const other of shuffle([...detailGroups[e.g]?.ids||[]].map(model4).concat(q.order))){
      if(allowed10(other)&&dEligible(other)&&name4(other)!==name4(e))alternatives.set(name4(other),other.id);
@@ -143,15 +153,15 @@ async function step9(resume=false){
  if(space9(e.g)!==sex8)useSex8(space9(e.g));
  panel4();list4();refresh5();await render4();
  if(q!==state4.quiz)return;
- if(!geo.has(e.id)){setMsg4(tr('failed'));question9.hidden=false;question9.replaceChildren(button4(tr('repeat'),()=>step9(true)),button4(tr('skip9'),()=>answer4(null)));return}
+ if(!geo.has(e.id)||q.scenes13&&q.kind==="locate9"&&visible.filter(x=>geo.has(x.id)).length<2){setMsg4(tr('failed'));question9.hidden=false;question9.replaceChildren(button4(tr('repeat'),()=>step9(true)),button4(tr('skip9'),()=>answer4(null)));return}
  q.ready=true;q.clock=q.wait?null:Date.now();showQuestion9();storeQuiz8();
 }
-function begin9(items,kind=format9.value,scope=scope9.value){
+function begin9(items,kind=format9.value,scope=scope9.value,config={}){
  if(!items.length){setMsg4(tr('noQuestion9'));return}
  if(json8('atlas8-quiz')&&!confirm(tr('replaceDraft10')))return;
  if(resting8)enter8(true);
  stopStudy10();
- state4.id=null;state4.mode='scene';state4.quiz={uid:crypto.randomUUID(),started:new Date().toISOString(),elapsed:0,lang:lang4,system:scope==='total9'?null:systems10.get(state4.key)||sys5.value,region:regions10.get(state4.key)||(regional7?region7.value:null),body:window.body10,order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[]};
+ state4.id=null;state4.mode='scene';state4.quiz={uid:crypto.randomUUID(),started:new Date().toISOString(),elapsed:0,lang:lang4,system:scope==='total9'?null:systems10.get(state4.key)||sys5.value,region:regions10.get(state4.key)||(regional7?region7.value:null),body:window.body10,order:shuffle(items),n:0,score:0,wait:false,kind,scope,attempts:[],...config};
  examMenu5=true;$('left4').hidden=true;sheet8.hidden=true;
  resetClip6();return step9();
 }
@@ -172,7 +182,7 @@ function summary9(q){
 }
 finish4=function(){
  const q=state4.quiz;if(!q)return;tickExam10();
- for(const e of q.order.slice(q.attempts.length))q.attempts.push({...questionSnapshot10(e),correct:false,skipped:true});
+ for(const e of q.order.slice(q.attempts.length))q.attempts.push({...questionSnapshot10(e),kind:q.formats13?.[q.attempts.length]||q.kind,questionId:q.uid+'/'+q.attempts.length,body:q.body,lang:q.lang,date:new Date().toISOString(),ms:0,correct:false,skipped:true});
  state4.run++;state4.quiz=null;window.quizActive9=false;next4.hidden=true;save4('atlas8-quiz','null');
  saveResult5(q);refresh5();panel4();list4();summary9(q);
  visible=[];sel=null;free8();draw();
